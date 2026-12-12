@@ -1,0 +1,49 @@
+/* Extra styles for the SuperWellChess document pages (rules, interface):
+   sub-headings, numbered lists, tables and cross-references, which the shared
+   style.css does not have. Loaded after /style.css. */
+main {
+    h3 {
+        font-size: 1em;
+        margin: 0.9em 0 0.3em;
+    }
+    ol {
+        margin: 0.4em 0;
+        padding-left: 1.8em;
+        ol, ul {
+            margin: 0.2em 0;
+        }
+    }
+    li {
+        p {
+            margin: 0.3em 0;
+        }
+    }
+    table {
+        display: block;
+        width: max-content;
+        max-width: 100%;
+        overflow-x: auto;
+        border-collapse: collapse;
+        margin: 0.6em 0;
+        th, td {
+            border: 1px solid #bbb;
+            padding: 4px 10px;
+            text-align: left;
+            vertical-align: top;
+        }
+        th {
+            background: #ddd;
+        }
+        th:empty {
+            border: none;
+            background: none;
+        }
+    }
+    .aside {
+        color: #444;
+    }
+    .pages a {
+        margin-right: 1.5em;
+        display: inline-block;
+    }
+}

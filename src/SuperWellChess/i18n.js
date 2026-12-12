@@ -85,7 +85,7 @@ Object.assign(window.I18N, {
         'de': `Sind alle Zellen der neun normalen Blöcke belegt, ziehen die Spieler abwechselnd in den freien Zellen des Ultimativen Blocks.`,
         'en': `Once all cells of the nine regular blocks are filled, the players take turns in the empty cells of the ultimate block.`,
         'es': `Cuando se llenan todas las casillas de los nueve bloques normales, los jugadores turnan en las casillas libres del bloque definitivo.`,
-        'fr': `Une fois toutes les cases des neuf blocs normales remplies, les joueurs jouent à tour de rôle dans les cases libres du bloc ultime.`,
+        'fr': `Une fois toutes les cases des neuf blocs normaux remplies, les joueurs jouent à tour de rôle dans les cases libres du bloc ultime.`,
         'it': `Quando tutte le caselle dei nove blocchi normali sono occupate, i giocatori si alternano nelle caselle libere del blocco finale.`,
         'ja': `9 個の通常ブロックがすべて埋まると、プレイヤーは交互にアルティメットブロックの空きマスに打ちます。`,
         'ko': `일반 블록 아홉 개의 칸이 모두 차면, 플레이어는 번갈아 얼티밋 블록의 빈 칸에 둡니다.`,
@@ -142,7 +142,7 @@ Object.assign(window.I18N, {
         'ja': `打てるマスにカーソルを合わせると、連鎖反応の全体（駒・ライン・ブロックの枠・アルティメットブロックの駒）を半透明で先読み表示します。`,
         'ko': `둘 수 있는 칸에 마우스를 올리면 연쇄 반응 전체(말, 줄, 블록 테두리, 얼티밋 말)를 반투명하게 미리 보여 줍니다.`,
         'pt': `Passe o ponteiro sobre uma casa legal para pré-visualizar toda a reação em cadeia — peças, linhas, bordas de bloco e peças definitivas — com opacidade reduzida.`,
-        'ru': `Наведите указатель на допустимую клетку, чтобы заранее увидеть всю цепную реакцию — фишки, линии, рамки блоков и особые фишки — полупрозрачными.`,
+        'ru': `Наведите указатель на допустимую клетку, чтобы заранее увидеть всю цепную реакцию — фишки, линии, обводки блоков и особые фишки — полупрозрачными.`,
         'zh-cn': `鼠标悬停在一个可以落子的格子上时，这一手会引发的整条连锁反应都用半透明显示——棋子、连线、宫格的优势边框、终极子。`,
         'zh-tw': `滑鼠懸停在一個可以落子的格子上時，這一手會引發的整條連鎖反應都用半透明顯示——棋子、連線、宮格的優勢邊框、終極子。`
     },
@@ -155,7 +155,7 @@ Object.assign(window.I18N, {
         'ja': `分かりやすい表示：打てるブロックには緑の枠、アドバンテージブロックには赤または青の枠が付き、情報パネルには手番と両者の得点が表示されます。`,
         'ko': `알아보기 쉬운 표시: 둘 수 있는 블록에는 초록 테두리, 어드밴티지 블록에는 빨강 또는 파랑 테두리가 붙고, 정보 패널에는 차례와 양쪽 점수가 표시됩니다.`,
         'pt': `Marcas claras: uma moldura verde ao redor do bloco em que você pode jogar, uma borda vermelha ou azul em cada bloco de vantagem, e no painel de informações o turno e a pontuação dos dois.`,
-        'ru': `Понятные обозначения: зелёная рамка вокруг блока, в котором можно ходить, красная или синяя рамка у каждого блока преимущества, а на информационной панели — очередь хода и счёт обоих игроков.`,
+        'ru': `Понятные обозначения: зелёная рамка вокруг блока, в котором можно ходить, красная или синяя обводка у каждого блока преимущества, а на информационной панели — очередь хода и счёт обоих игроков.`,
         'zh-cn': `标记清楚：可以落子的宫格有绿框，每个优势宫格有红或蓝的边框，信息区显示当前执子方和双方得分。`,
         'zh-tw': `標記清楚：可以落子的宮格有綠框，每個優勢宮格有紅或藍的邊框，資訊區顯示目前執子方和雙方得分。`
     },
@@ -314,5 +314,44 @@ Object.assign(window.I18N, {
         'ru': `Играть онлайн`,
         'zh-cn': `在线游玩`,
         'zh-tw': `線上遊玩`
+    },
+    'play-netlify': {
+        'de': `Online spielen (Netlify-Spiegel)`,
+        'en': `Play online (Netlify mirror)`,
+        'es': `Jugar en línea (réplica en Netlify)`,
+        'fr': `Jouer en ligne (miroir Netlify)`,
+        'it': `Gioca online (mirror Netlify)`,
+        'ja': `ブラウザーで遊ぶ（Netlify ミラー）`,
+        'ko': `온라인으로 플레이 (Netlify 미러)`,
+        'pt': `Jogar online (espelho no Netlify)`,
+        'ru': `Играть онлайн (зеркало на Netlify)`,
+        'zh-cn': `在线游玩（Netlify 镜像）`,
+        'zh-tw': `線上遊玩（Netlify 鏡像）`
+    },
+    'rules-full': {
+        'de': `Vollständige Regeln`,
+        'en': `Complete rules`,
+        'es': `Reglas completas`,
+        'fr': `Règles complètes`,
+        'it': `Regole complete`,
+        'ja': `詳しいルール`,
+        'ko': `자세한 규칙`,
+        'pt': `Regras completas`,
+        'ru': `Полные правила`,
+        'zh-cn': `完整规则`,
+        'zh-tw': `完整規則`
+    },
+    'interface-full': {
+        'de': `Zur Oberfläche`,
+        'en': `Interface guide`,
+        'es': `Guía de la interfaz`,
+        'fr': `Guide de l'interface`,
+        'it': `Guida all'interfaccia`,
+        'ja': `画面と操作の説明`,
+        'ko': `화면과 조작 설명`,
+        'pt': `Guia da interface`,
+        'ru': `Описание интерфейса`,
+        'zh-cn': `界面说明`,
+        'zh-tw': `介面說明`
     },
 });

@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <base href="/SuperWellChess/interface/">
+    <link rel="stylesheet" href="/style.css">
+    <link rel="stylesheet" href="../docs.css">
+    <link rel="icon" type="image/svg+xml" href="../icon.svg">
+    <title>Interface · Super Well Chess</title>
+    <script src="/i18n.js"></script>
+    <script src="i18n.js"></script>
+    <script src="/components.js"></script>
+</head>
+<body>
+<header>
+    <a href="/" class="back" data-i18n="back">&leftarrow; Home</a>
+    <div class="title">
+        <img src="../icon.svg" alt="">
+        Super Well Chess
+    </div>
+    <lang-select></lang-select>
+</header>
+<main>
+    <h1 data-i18n="title">Interface</h1>
+    <p data-i18n="intro-1">This page is about the interface: how the board is drawn, what the marks mean, how forced moves and chain reactions are shown, and how to operate it.</p>
+    <p data-i18n="intro-2">The rules themselves are on the <a href="/SuperWellChess/rules/">Rules</a> page.</p>
+    <p data-i18n="intro-3">Rules and interface are kept apart. The rules only answer who is to move, which cells are playable, how many points each player has and whether the game is over. The interface reads those answers and decides how to show them, and how to save the player the clicks that are not needed. Documents and code are kept apart in the same way:</p>
+    <table>
+        <tr>
+            <th></th>
+            <th data-i18n="t-head-doc">Document</th>
+            <th data-i18n="t-head-code">Code</th>
+        </tr>
+        <tr>
+            <th data-i18n="t-rules">Rules</th>
+            <td data-i18n="t-rules-doc"><a href="/SuperWellChess/rules/">Rules</a></td>
+            <td data-i18n="t-rules-code"><code>src/game.js</code></td>
+        </tr>
+        <tr>
+            <th data-i18n="t-ui">Interface</th>
+            <td data-i18n="t-ui-doc">this page</td>
+            <td data-i18n="t-ui-code"><code>src/chain.js</code>, <code>src/layout.js</code>, <code>src/render.js</code>, <code>src/app.js</code>, <code>src/index.html</code>, <code>src/styles.css</code>, <code>electron/</code></td>
+        </tr>
+    </table>
+
+    <section>
+        <h2 data-i18n="s1">1. Layout</h2>
+        <ul>
+            <li data-i18n="s1-1"><strong>Board</strong>: the 9 regular blocks in a 3×3 arrangement, with a gap between them; each block is a 3×3 grid of cells.</li>
+            <li data-i18n="s1-2"><strong>Ultimate block and info panel</strong>: not part of the board. They sit beside it, on top by default, and can be moved to the right, the bottom or the left (see “Rotate” under 5. Controls).</li>
+            <li data-i18n="s1-3"><strong>Info panel</strong>: the side to move (the result once the game is over) and both scores, right next to the ultimate block.</li>
+            <li data-i18n="s1-4"><strong>Toolbar</strong>: New game, Rotate, Theme.</li>
+            <li data-i18n="s1-5"><strong>Cell size</strong>: follows the window size. Rotating keeps the cells the same size and changes the window's shape to fit; the picture is hidden while that happens, so you do not see the layout jump. When the new shape does not fit on the screen (a wide 60-cell window turning tall, for example), the window fills the work area and the cells shrink accordingly.</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2 data-i18n="s2">2. Marks on the screen</h2>
+        <table>
+            <tr>
+                <th data-i18n="m-head-mark">Mark</th>
+                <th data-i18n="m-head-meaning">Meaning</th>
+            </tr>
+            <tr>
+                <td data-i18n="m-1">Thin grid</td>
+                <td data-i18n="m-1-2">The 3×3 cell lines of each block, never transparent.</td>
+            </tr>
+            <tr>
+                <td data-i18n="m-2">Green frame</td>
+                <td data-i18n="m-2-2">The block you may play in right now.</td>
+            </tr>
+            <tr>
+                <td data-i18n="m-3">Red / blue border</td>
+                <td data-i18n="m-3-2">The block is already that player's advantage block.</td>
+            </tr>
+            <tr>
+                <td data-i18n="m-4">Red / blue ring</td>
+                <td data-i18n="m-4-2">A piece that has been placed (ultimate pieces in the ultimate block look the same).</td>
+            </tr>
+            <tr>
+                <td data-i18n="m-5">Thick red / blue line</td>
+                <td data-i18n="m-5-2">Three pieces in a line.</td>
+            </tr>
+            <tr>
+                <td data-i18n="m-6">Translucent rings, lines and borders</td>
+                <td data-i18n="m-6-2">The hover preview, at 55% opacity.</td>
+            </tr>
+            <tr>
+                <td data-i18n="m-7">Blinking piece</td>
+                <td data-i18n="m-7-2">The move that is about to be placed automatically.</td>
+            </tr>
+            <tr>
+                <td data-i18n="m-8">红: 00 / 蓝: 05</td>
+                <td data-i18n="m-8-2">The current score of both players.</td>
+            </tr>
+            <tr>
+                <td data-i18n="m-9">红方执子 / 蓝方执子 / 红胜 / 蓝胜 / 平局</td>
+                <td data-i18n="m-9-2">The side to move, or the final result.</td>
+            </tr>
+        </table>
+        <ol>
+            <li>
+                <span data-i18n="l-1"><strong>Block you may play in (green frame)</strong></span>
+                <ul>
+                    <li data-i18n="l-1-1">When only one block is allowed, the green frame surrounds that block.</li>
+                    <li data-i18n="l-1-2">When any regular block is allowed (the target block is full), it surrounds the whole 9×9 board.</li>
+                    <li data-i18n="l-1-3">In the ultimate phase it surrounds the ultimate block.</li>
+                    <li data-i18n="l-1-4">No green frame is drawn before the first move of a game or after the game is over.</li>
+                    <li data-i18n="l-1-5">The green frame is drawn outside the block (or the board); its inner edge lies on the block border and does not cover it.</li>
+                </ul>
+            </li>
+            <li>
+                <p data-i18n="l-2"><strong>Advantage block (red / blue border)</strong>: shown as soon as the advantage is decided; also shown when the ultimate block is an advantage block.</p>
+                <ul>
+                    <li data-i18n="l-2-2">The border lies on the block border and sticks out a little on both sides. It is in the same place with or without a green frame; it is drawn after the frame, so both the frame and the border stay visible.</li>
+                </ul>
+                <p data-i18n="l-2-3">“Block border” means the outer ring of grid lines of a block: white in the dark theme, dark in the light theme.</p>
+            </li>
+            <li data-i18n="l-3"><strong>Pieces and lines</strong>: Red's pieces are hollow red rings and Blue's hollow blue rings. Where three pieces of one colour form a line, a thick line is drawn: a horizontal one runs through the centres of the three pieces of that row, a vertical one through that column.</li>
+            <li data-i18n="l-4"><strong>Preview and blinking</strong>: translucent shapes are things that have not been placed yet (see below). A translucent advantage border is drawn over an erased background, so it looks like the opaque border dimmed. While a move blinks, it looks like a real piece when lit; in the dark phase everything it creates disappears with it: lines, ultimate pieces and advantage borders.</li>
+        </ol>
+    </section>
+
+    <section>
+        <h2 data-i18n="s3">3. Forced moves and chain reactions</h2>
+        <h3 data-i18n="s3-1">1. Forced moves</h3>
+        <p data-i18n="s3-1-1">When only one legal move is left, you need not click. The move blinks three times (on, off, on, off, on, 200 ms per phase) and is then placed automatically; the lines, ultimate pieces and advantage borders it brings blink with it.</p>
+        <h3 data-i18n="s3-2">2. What a chain reaction is</h3>
+        <p data-i18n="s3-2-1">A run of forced moves after you play a cell is called a chain reaction: if only one legal move is left after your move, that move is placed automatically; if again only one legal move is left after it, it goes on, until nothing is forced or the game is over.</p>
+        <p data-i18n="s3-2-2">The chain reaction belongs to the interface, not to the rules. The rules only say “this is now the only cell you may play in”; placing it for you, showing it in advance and letting you skip it is the interface's doing.</p>
+        <h3 data-i18n="s3-3">3. Preview</h3>
+        <p data-i18n="s3-3-1">When the mouse rests on a legal cell, the whole chain reaction appears translucent: the piece in this cell and in every forced cell after it, the lines they bring, the advantage borders of blocks, the ultimate pieces, and the lines and the advantage border of the ultimate block.</p>
+        <p data-i18n="s3-3-2">The preview is only a picture; the position does not change, and it disappears when the mouse leaves. The cursor is a hand over cells you may play in.</p>
+        <h3 data-i18n="s3-4">4. While it runs</h3>
+        <p data-i18n="s3-4-1">While a chain reaction runs, the move that is blinking is shown on and off; the forced moves not yet placed stay as the translucent preview.</p>
+        <h3 data-i18n="s3-5">5. Skip</h3>
+        <p data-i18n="s3-5-1">Click anywhere while forced moves are being played, and the rest of the chain reaction is placed at once; that click does not count as a move.</p>
+        <h3 data-i18n="s3-6">6. Interruption and recovery</h3>
+        <p data-i18n="s3-6-1">When the window goes to the background there are no frames, so the blinking pauses. If it was interrupted for a while, it starts again from the beginning when you come back, so that it is always seen in full.</p>
+        <h3 data-i18n="s3-7">7. Reduced motion</h3>
+        <p data-i18n="s3-7-1">With the system's “reduce motion” setting on, there is no blinking; the move is shown still for 0.6 s and then placed.</p>
+        <h3 data-i18n="s3-8">8. Touch screens</h3>
+        <p data-i18n="s3-8-1">Touch screens have no hover, and dragging leaves no preview behind; the blinking, automatic placing and skipping of forced moves work as usual.</p>
+    </section>
+
+    <section>
+        <h2 data-i18n="s4">4. Info panel</h2>
+        <ul>
+            <li data-i18n="s4-1"><strong>Side to move</strong>: during the game it shows “红方执子” (Red to move) or “蓝方执子” (Blue to move), in that side's colour.</li>
+            <li data-i18n="s4-2"><strong>Score</strong>: after “红:” (red) and “蓝:” (blue) come the current scores of both players. They always have two digits, padded with 0 in front when needed (<code>05</code>, <code>15</code>); a monospaced font is used, so the width does not jump when a score changes.</li>
+            <li data-i18n="s4-3"><strong>Result</strong>: after the game it shows “红胜” (Red wins), “蓝胜” (Blue wins) or “平局” (draw), slightly larger and bold.</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2 data-i18n="s5">5. Controls</h2>
+        <table>
+            <tr>
+                <th data-i18n="c-head-action">Action</th>
+                <th data-i18n="c-head-how">How</th>
+            </tr>
+            <tr>
+                <td data-i18n="c-1">Place a piece</td>
+                <td data-i18n="c-1-2">Click an empty cell in a block you may play in.</td>
+            </tr>
+            <tr>
+                <td data-i18n="c-2">Skip a chain reaction</td>
+                <td data-i18n="c-2-2">Click anywhere while forced moves are being played.</td>
+            </tr>
+            <tr>
+                <td data-i18n="c-3">New game</td>
+                <td data-i18n="c-3-2">Click 「重新开始」 (New game) or press <code>N</code>.</td>
+            </tr>
+            <tr>
+                <td data-i18n="c-4">Rotate</td>
+                <td data-i18n="c-4-2">Click 「旋转」 (Rotate) or press <code>R</code>; the ultimate block and the info panel move top → right → bottom → left.</td>
+            </tr>
+            <tr>
+                <td data-i18n="c-5">Switch theme</td>
+                <td data-i18n="c-5-2">Click 「主题」 (Theme) or press <code>T</code> to switch between the dark and the light theme.</td>
+            </tr>
+        </table>
+        <ul>
+            <li data-i18n="c-n-1">Starting a new game while one is running asks for confirmation first; if you cancel, the game goes on and an interrupted forced move blinks again.</li>
+            <li data-i18n="c-n-2">The shortcut keys do not work while Ctrl, Alt or the system key (⌘ / Win) is held down.</li>
+            <li data-i18n="c-n-3">Right-clicking on the page does not open the browser's menu.</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2 data-i18n="s6">6. Themes and settings</h2>
+        <ul>
+            <li data-i18n="s6-1"><strong>Themes</strong>: dark (white lines on black) and light (dark lines on white); you can switch at any time.</li>
+            <li data-i18n="s6-2"><strong>Desktop version</strong>: dark by default; the theme and the position of the ultimate block are saved automatically and restored at the next start.</li>
+            <li data-i18n="s6-3"><strong>Web version</strong>: the theme and the position of the ultimate block are kept in the browser; as long as nothing is saved, the theme follows the system.</li>
+            <li data-i18n="s6-4">The browser's address bar, and the title bar once the page is installed as an app, take their colour from the theme.</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2 data-i18n="s7">7. Differences between the two platforms</h2>
+        <table>
+            <tr>
+                <th></th>
+                <th data-i18n="p-head-web">Web version</th>
+                <th data-i18n="p-head-desktop">Desktop version (Electron)</th>
+            </tr>
+            <tr>
+                <td data-i18n="p-1">Interface</td>
+                <td data-i18n="p-1-2">The same.</td>
+                <td data-i18n="p-1-3">The same.</td>
+            </tr>
+            <tr>
+                <td data-i18n="p-2">Default theme</td>
+                <td data-i18n="p-2-2">Follows the system.</td>
+                <td data-i18n="p-2-3">Dark.</td>
+            </tr>
+            <tr>
+                <td data-i18n="p-3">Settings are kept</td>
+                <td data-i18n="p-3-2">In the browser.</td>
+                <td data-i18n="p-3-3">In a settings file (read and written by the main process).</td>
+            </tr>
+            <tr>
+                <td data-i18n="p-4">Confirmation of a new game</td>
+                <td data-i18n="p-4-2">The browser's confirm box.</td>
+                <td data-i18n="p-4-3">A system dialog.</td>
+            </tr>
+            <tr>
+                <td data-i18n="p-5">Window</td>
+                <td data-i18n="p-5-2">Decided by the browser.</td>
+                <td data-i18n="p-5-3">Created and resized by the program to fit the board.</td>
+            </tr>
+            <tr>
+                <td data-i18n="p-6">How it is used</td>
+                <td data-i18n="p-6-2">Ships an app manifest, so it can be installed as an app.</td>
+                <td data-i18n="p-6-3">Started with <code>npm start</code>.</td>
+            </tr>
+        </table>
+    </section>
+
+    <section>
+        <h2 data-i18n="see-also">See also</h2>
+        <p class="pages">
+            <a href="/SuperWellChess/">
+                <span data-i18n="see-overview">Super Well Chess</span>
+            </a>
+            <a href="/SuperWellChess/rules/">
+                <span data-i18n="see-rules">Rules</span>
+            </a>
+        </p>
+    </section>
+
+    <section>
+        <h2 data-i18n="issue-report">Report an issue</h2>
+        <p data-i18n="issue-note">No GitHub account needed — your report goes straight to the developer.</p>
+        <p>
+            <a href="https://iamfelix.netlify.app/new-issue?project=SuperWellChess&back=https://iamfelix1111.github.io/SuperWellChess/interface/">
+                <span data-i18n="issue-open-form">Open the issue form</span>
+            </a>
+        </p>
+    </section>
+</main>
+<footer>
+    <span>&copy; 2026 <a href="https://github.com/IamFelix1111">IamFelix</a>.</span>
+</footer>
+</body>
+</html>

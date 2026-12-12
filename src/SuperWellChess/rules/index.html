@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <base href="/SuperWellChess/rules/">
+    <link rel="stylesheet" href="/style.css">
+    <link rel="stylesheet" href="../docs.css">
+    <link rel="icon" type="image/svg+xml" href="../icon.svg">
+    <title>Rules · Super Well Chess</title>
+    <script src="/i18n.js"></script>
+    <script src="i18n.js"></script>
+    <script src="/components.js"></script>
+</head>
+<body>
+<header>
+    <a href="/" class="back" data-i18n="back">&leftarrow; Home</a>
+    <div class="title">
+        <img src="../icon.svg" alt="">
+        Super Well Chess
+    </div>
+    <lang-select></lang-select>
+</header>
+<main>
+    <h1 data-i18n="title">Rules</h1>
+    <p data-i18n="intro-1">This page holds only the rules: how pieces are placed, how points are scored and how the game is decided. How the board is drawn, the hover preview, automatic forced moves and chain reactions, and the controls are interface behaviour — see <a href="/SuperWellChess/interface/">Interface</a>.</p>
+    <p data-i18n="intro-2" class="aside">The rules have no “forced move” and no “chain reaction”: when only one legal move is left, the rules only say that this is now the only place to play. Playing that move for you, and previewing the run of forced moves that follows, is done by the interface.</p>
+
+    <section>
+        <h2 data-i18n="s1">1. Basics</h2>
+        <ul>
+            <li data-i18n="s1-1"><strong>Two players</strong>: Red moves first and Blue second; they take turns, one piece per turn.</li>
+            <li data-i18n="s1-2"><strong>Board</strong>: a 3×3 arrangement of blocks (9 blocks) plus 1 ultimate block — 10 blocks and 90 cells in all.</li>
+            <li data-i18n="s1-3"><strong>How to win</strong>: when the game is scored at the end, the player with more points from lines wins; equal points are a draw.</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2 data-i18n="s2">2. Placing pieces (normal phase)</h2>
+        <h3 data-i18n="s2-1">1. First move</h3>
+        <ul>
+            <li data-i18n="s2-1-1">Red moves first and may play in any cell of the 9 regular blocks.</li>
+        </ul>
+        <h3 data-i18n="s2-2">2. Later moves</h3>
+        <ul>
+            <li data-i18n="s2-2-1">The position of your opponent's last move inside its block decides which block you must play in.</li>
+        </ul>
+        <h3 data-i18n="s2-3">3. Free choice</h3>
+        <ul>
+            <li data-i18n="s2-3-1">If the target block already holds 9 pieces, you may play in any regular block that is not full.</li>
+        </ul>
+        <h3 data-i18n="s2-4">4. When a move is legal</h3>
+        <p data-i18n="s2-4-0">All of the following must hold:</p>
+        <ul>
+            <li data-i18n="s2-4-1">The cell is empty.</li>
+            <li data-i18n="s2-4-2">The move is in a block that is allowed right now (the forced target or, with free choice, any block that is not full).</li>
+            <li data-i18n="s2-4-3">The game is not over and the ultimate phase has not begun.</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2 data-i18n="s3">3. Advantage blocks</h2>
+        <h3 data-i18n="s3-1">1. What an advantage block is</h3>
+        <ul>
+            <li data-i18n="s3-1-1">One player already has a line in the block, and the other player can no longer make a line in it.</li>
+            <li data-i18n="s3-1-2">“Can no longer make a line” means: even if every empty cell of the block were filled with the other player's pieces, that player would still have no line. It comes to the same as this: the block is full, or the first player's pieces occupy at least one cell of every row and every column of the block.</li>
+            <li data-i18n="s3-1-3">If both players have a line, or neither does, the block is not an advantage block.</li>
+        </ul>
+        <h3 data-i18n="s3-2">2. What an advantage block does</h3>
+        <ul>
+            <li data-i18n="s3-2-1">The advantage takes effect as soon as it is decided, without waiting for the block to fill up: one ultimate piece of that player appears at once in the matching cell of the ultimate block.</li>
+            <li data-i18n="s3-2-2">If a new ultimate piece forms a line in the ultimate block, the line is marked and scored at once.</li>
+            <li data-i18n="s3-2-3">While the block is not full yet, its remaining cells stay playable: the player with the advantage can still make more lines there and score, the other player can no longer make a line.</li>
+        </ul>
+        <h3 data-i18n="s3-3">3. Advantage of the ultimate block</h3>
+        <ul>
+            <li data-i18n="s3-3-1">The ultimate block becomes an advantage block by the same rule, and can also be decided early.</li>
+            <li data-i18n="s3-3-2">The rule is the same as for a regular block.</li>
+            <li data-i18n="s3-3-3">No new piece is created.</li>
+            <li data-i18n="s3-3-4">It counts in the score: the player with the advantage gets 2 extra points.</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2 data-i18n="s4">4. Phases of the game</h2>
+        <h3 data-i18n="s4-1">1. Normal phase</h3>
+        <ul>
+            <li data-i18n="s4-1-1">Pieces are placed only in the 9 regular blocks, 81 cells in all.</li>
+            <li data-i18n="s4-1-2">The rules for the forced target block and for free choice apply.</li>
+            <li data-i18n="s4-1-3">Advantage blocks are decided and ultimate pieces created as the game goes along.</li>
+        </ul>
+        <h3 data-i18n="s4-2">2. Ultimate phase</h3>
+        <ul>
+            <li data-i18n="s4-2-1">It begins by itself as soon as all the regular blocks are full.</li>
+            <li data-i18n="s4-2-2">Players may only play in the cells of the ultimate block that no ultimate piece occupies yet; there is no forced target block, and they take turns.</li>
+            <li data-i18n="s4-2-3">If all 9 ultimate pieces were created early, the game is scored as soon as the regular blocks are full; there is no ultimate phase.</li>
+        </ul>
+        <h3 data-i18n="s4-3">3. End of the game</h3>
+        <ul>
+            <li data-i18n="s4-3-1">The game ends by itself when every cell is taken (by placed pieces and created ultimate pieces).</li>
+            <li data-i18n="s4-3-2">The final score is taken and no more moves are allowed.</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2 data-i18n="s5">5. Scoring and the result</h2>
+        <h3 data-i18n="s5-1">1. What counts as a line</h3>
+        <ul>
+            <li data-i18n="s5-1-1">Three pieces of the same colour in a row: 3 horizontal and 3 vertical lines, 6 in all. Diagonals do not count. In the ultimate block only ultimate pieces form lines.</li>
+        </ul>
+        <h3 data-i18n="s5-2">2. Counting the points</h3>
+        <ul>
+            <li data-i18n="s5-2-1">Each line in a regular block is worth 1 point.</li>
+            <li data-i18n="s5-2-2">Each line in the ultimate block is worth 2 points.</li>
+            <li data-i18n="s5-2-3">When the ultimate block is an advantage block (including one decided early), the player with the advantage gets 2 extra points.</li>
+            <li data-i18n="s5-2-4">Points are never lost, so the current score can be counted at any time during the game.</li>
+        </ul>
+        <h3 data-i18n="s5-3">3. Who wins</h3>
+        <ul>
+            <li data-i18n="s5-3-1">The player with more points wins; equal points are a draw.</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2 data-i18n="s6">6. A game from start to finish</h2>
+        <ol>
+            <li data-i18n="s6-1">Red moves first, anywhere.</li>
+            <li data-i18n="s6-2">The players take turns and place their pieces by the rules until the regular blocks are full; an ultimate piece is created as soon as an advantage is decided.</li>
+            <li data-i18n="s6-3">Then they take turns in the empty cells of the ultimate block.</li>
+            <li data-i18n="s6-4">When every cell is taken, the points are counted and the winner is decided.</li>
+        </ol>
+    </section>
+
+    <section>
+        <h2 data-i18n="see-also">See also</h2>
+        <p class="pages">
+            <a href="/SuperWellChess/">
+                <span data-i18n="see-overview">Super Well Chess</span>
+            </a>
+            <a href="/SuperWellChess/interface/">
+                <span data-i18n="see-interface">Interface</span>
+            </a>
+        </p>
+    </section>
+
+    <section>
+        <h2 data-i18n="issue-report">Report an issue</h2>
+        <p data-i18n="issue-note">No GitHub account needed — your report goes straight to the developer.</p>
+        <p>
+            <a href="https://iamfelix.netlify.app/new-issue?project=SuperWellChess&back=https://iamfelix1111.github.io/SuperWellChess/rules/">
+                <span data-i18n="issue-open-form">Open the issue form</span>
+            </a>
+        </p>
+    </section>
+</main>
+<footer>
+    <span>&copy; 2026 <a href="https://github.com/IamFelix1111">IamFelix</a>.</span>
+</footer>
+</body>
+</html>
