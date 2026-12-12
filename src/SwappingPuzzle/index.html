@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <base href="/SwappingPuzzle/">
+    <link rel="stylesheet" href="/style.css">
+    <link rel="icon" type="image/svg+xml" href="icon.svg">
+    <title>SwappingPuzzle</title>
+    <script src="/i18n.js"></script>
+    <script src="i18n.js"></script>
+    <script src="/components.js"></script>
+</head>
+<body>
+<header>
+    <a href="/" class="back" data-i18n="back">&leftarrow; Home</a>
+    <div class="title">
+        <img src="icon.svg" alt="">
+        SwappingPuzzle
+    </div>
+    <lang-select></lang-select>
+</header>
+<main>
+    <h1>SwappingPuzzle</h1>
+    <p data-i18n="intro">A maze whose walls keep moving. Every second, ten wall segments slide or rotate to new places while you steer a dot through the passages with WASD or the arrow keys.</p>
+    <p data-i18n="platforms">Runs as an Electron desktop app, in any browser, or installed as a progressive web app (PWA).</p>
+
+    <section>
+        <h2 data-i18n="features">Features</h2>
+        <ul>
+            <li data-i18n="feat-living"><strong>Living maze:</strong> every second, 10 wall segments slide or rotate to new positions. The maze stays a perfect maze — every cell reachable, exactly one path between any two — but the path you were about to take may be gone.</li>
+            <li data-i18n="feat-zone"><strong>Safe zone:</strong> walls never move in the 5 × 5 block of cells around the dot.</li>
+            <li data-i18n="feat-glide"><strong>Smooth moves:</strong> each move is a short glide; hold a key and the glides join into one continuous slide.</li>
+            <li data-i18n="feat-light"><strong>Lightweight:</strong> plain JavaScript and Canvas — no frameworks, no build step.</li>
+            <li data-i18n="feat-config"><strong>Configurable:</strong> maze size, swap count and speed, animation lengths and colors are set in a single file, <code>config.js</code>.</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2 data-i18n="controls">Controls</h2>
+        <ul>
+            <li><code>W</code> / <code>↑</code> <span data-i18n="key-up">— Move up.</span></li>
+            <li><code>S</code> / <code>↓</code> <span data-i18n="key-down">— Move down.</span></li>
+            <li><code>A</code> / <code>←</code> <span data-i18n="key-left">— Move left.</span></li>
+            <li><code>D</code> / <code>→</code> <span data-i18n="key-right">— Move right.</span></li>
+        </ul>
+        <p data-i18n="regenerate">For a new maze, choose <strong>Regenerate</strong> in the application menu (Electron) or reload the page (browser). The dot returns to the start.</p>
+    </section>
+
+    <section>
+        <h2 data-i18n="play">Play</h2>
+        <p>
+            <a href="https://iamfelix1111.github.io/Puzzle/">
+                <span data-i18n="play-online">Play online</span>
+            </a>
+        </p>
+        <p>
+            <a href="https://swapping-puzzle.netlify.app/">
+                <span data-i18n="play-netlify">Play online (Netlify mirror)</span>
+            </a>
+        </p>
+        <p data-i18n="play-pwa">To install the game as an app, open it in a browser that can install web apps (Chrome, Edge, …) and choose <strong>Install</strong> or <strong>Add to Home screen</strong> in the browser menu.</p>
+        <p data-i18n="play-electron">To run the desktop app you need Node.js and npm: download the source code, then run <code>npm install</code> and <code>npm start</code>.</p>
+    </section>
+
+    <section>
+        <h2 data-i18n="links">Links</h2>
+        <p>
+            <a href="https://github.com/IamFelix1111/Puzzle/wiki">
+                <span data-i18n="wiki">Wiki</span>
+            </a>
+        </p>
+        <p>
+            <a href="https://github.com/IamFelix1111/Puzzle.git">
+                <span data-i18n="source-code">Source code</span>
+            </a>
+        </p>
+        <p>
+            <a href="https://github.com/IamFelix1111/Puzzle/issues/new">
+                <span data-i18n="issues">Issues</span>
+            </a>
+        </p>
+    </section>
+</main>
+<footer>
+    <span>&copy; 2026 <a href="https://github.com/IamFelix1111">IamFelix</a>.</span>
+</footer>
+</body>
+</html>
