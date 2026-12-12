@@ -9,6 +9,20 @@
           </resourceRoots>
         </entryData>
       </entry>
+      <entry url="file://$USER_HOME$/WebstormProjects/netlify">
+        <entryData>
+          <resourceRoots>
+            <path value="file://$USER_HOME$/WebstormProjects/netlify/src" />
+          </resourceRoots>
+        </entryData>
+      </entry>
+      <entry url="file://$PROJECT_DIR$">
+        <entryData>
+          <resourceRoots>
+            <path value="file://$PROJECT_DIR$/src" />
+          </resourceRoots>
+        </entryData>
+      </entry>
     </contentEntries>
   </component>
 </project>
