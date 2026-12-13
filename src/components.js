@@ -33,6 +33,25 @@ function applyI18n(lang) {
 // page) have no language picker, so an empty list is fine.
 const LANGS = window.LANGS || [];
 
+// The language for a first visit: the first of the browser's preferred
+// languages (which follow the system language unless the visitor changed
+// them) that the site has. A regional variant counts as its language
+// ("pt-BR" → "pt"); Chinese is Traditional for Taiwan, Hong Kong, Macau
+// and the "Hant" script and Simplified otherwise.
+function detectedLang() {
+    const tags = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language];
+    for (const tag of tags) {
+        const code = String(tag).toLowerCase();
+        if (LANGS.some(l => l.code === code)) return code;
+        const parts = code.split('-');
+        const base = parts[0];
+        if (LANGS.some(l => l.code === base)) return base;
+        if (base === 'zh')
+            return parts.some(p => p === 'hant' || p === 'tw' || p === 'hk' || p === 'mo') ? 'zh-tw' : 'zh-cn';
+    }
+    return 'en';
+}
+
 class LangSelect extends HTMLElement {
     connectedCallback() {
         if (this._inited) return;
@@ -80,13 +99,15 @@ class LangSelect extends HTMLElement {
             btn.setAttribute('aria-expanded', 'false');
         };
 
-        let saved = 'en';
+        // A language chosen in the menu is remembered. On a first visit the
+        // browser's preferred languages decide; apply() remembers that too.
+        let saved = null;
         try {
-            const v = localStorage.getItem('lang');
-            if (LANGS.some(l => l.code === v)) saved = v;
+            saved = localStorage.getItem('lang');
         } catch (err) {
             console.error(err);
         }
+        if (!LANGS.some(l => l.code === saved)) saved = detectedLang();
 
         // Wait for the rest of the DOM ([data-i18n] elements) before applying.
         const init = () => apply(saved);
