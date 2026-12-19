@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <base href="/SuperWellChess/">
     <link rel="stylesheet" href="/style.css">
-    <link rel="stylesheet" href="../docs.css">
+    <link rel="stylesheet" href="/docs.css">
     <link rel="icon" type="image/svg+xml" href="icon.svg">
     <title>Super Well Chess</title>
     <script src="/i18n.js"></script>
@@ -23,14 +23,14 @@
 </header>
 <main>
     <h1>Super Well Chess</h1>
-    <p data-i18n="intro">A two-player, same-screen tic-tac-toe variant: nine 3×3 blocks form the board, plus one ultimate block. Your move's position inside its block selects the block your opponent must play in, and every block you win puts an ultimate piece on the board. When the board is full, the player with more points wins.</p>
+    <p data-i18n="intro">A same-screen tic-tac-toe variant for two players or for one player against the computer: nine 3&times;3 blocks form the board, plus one ultimate block. Your move's position inside its block selects the block your opponent must play in, and every block you win puts an ultimate piece on the board. When the board is full, the player with more points wins.</p>
     <p data-i18n="availability">Play it in the browser, or run it as a desktop app (Electron).</p>
 
     <section>
         <h2 data-i18n="rules">Rules</h2>
         <ul>
-            <li data-i18n="rule-board">The board is nine 3×3 blocks plus one ultimate block, 90 cells in all. Red moves first; the players take turns.</li>
-            <li data-i18n="rule-target">You must play in the block that matches your opponent's last move inside its block (top-right cell → top-right block). If that block is full, you may play in any block that still has an empty cell.</li>
+            <li data-i18n="rule-board">The board is nine 3&times;3 blocks plus one ultimate block, 90 cells in all. Red moves first; the players take turns.</li>
+            <li data-i18n="rule-target">You must play in the block that matches your opponent's last move inside its block (top-right cell &rightarrow; top-right block). If that block is full, you may play in any block that still has an empty cell.</li>
             <li data-i18n="rule-advantage">A block belongs to you (an advantage block) as soon as you have a line in it and your opponent can no longer make one — the block is full, or every row and column already contains one of your pieces. Your ultimate piece appears in the matching cell of the ultimate block at once; the remaining cells stay playable.</li>
             <li data-i18n="rule-final">Once all cells of the nine regular blocks are filled, the players take turns in the empty cells of the ultimate block.</li>
             <li data-i18n="rule-score">Each line in a regular block is worth 1 point, each line in the ultimate block 2 points, and the owner of the ultimate block gets 2 more. Rows and columns count, diagonals do not. When the board is full, the player with more points wins.</li>
@@ -52,6 +52,8 @@
             <li data-i18n="feat-preview">Hover over a legal cell to preview the whole chain reaction — pieces, lines, block borders and ultimate pieces — at reduced opacity.</li>
             <li data-i18n="feat-marks">Clear marks: a green frame around the block you may play in, a red or blue border on every advantage block, the side to move and both scores in the info panel.</li>
             <li data-i18n="feat-ui">Dark and light themes; the ultimate block and the info panel can sit on any side of the board; your settings are remembered.</li>
+            <li data-i18n="feat-computer">Play against the computer: it takes Red or Blue, with three levels of strength. The rules are exactly the same as between two players, and you can change the game mode or the level in the middle of a game.</li>
+            <li data-i18n="feat-lang">The interface has 11 languages; as long as you have not picked one in the toolbar, it follows your browser's preferred languages (the system language in the desktop version); your choice is remembered.</li>
             <li data-i18n="feat-pwa">The web version is a static folder with no build step and can be installed as an app; the desktop version wraps the same page in Electron.</li>
         </ul>
     </section>
@@ -62,8 +64,9 @@
             <li data-i18n="ctl-place">Click an empty cell to place a piece.</li>
             <li data-i18n="ctl-skip">Click anywhere while forced moves are being played to finish the chain at once (that click does not count as a move).</li>
             <li data-i18n="ctl-new"><code>N</code> — start a new game.</li>
-            <li data-i18n="ctl-rotate"><code>R</code> — move the ultimate block and the info panel: top → right → bottom → left.</li>
+            <li data-i18n="ctl-rotate"><code>R</code> — move the ultimate block and the info panel: top &rightarrow; right &rightarrow; bottom &rightarrow; left.</li>
             <li data-i18n="ctl-theme"><code>T</code> — switch between the dark and the light theme.</li>
+            <li data-i18n="ctl-mode">Game mode menu — two players, or the computer plays Blue or Red (Easy, Normal, Hard).</li>
         </ul>
     </section>
 
@@ -85,6 +88,16 @@
         <p>
             <a href="https://super-well-chess.netlify.app/">
                 <span data-i18n="play-netlify">Play online (Netlify mirror)</span>
+            </a>
+        </p>
+        <p>
+            <a href="https://iamfelix1111.github.io/Super_Well_Chess/?tutorial=1">
+                <span data-i18n="learn">Learn the rules in the game</span>
+            </a>
+        </p>
+        <p>
+            <a href="https://super-well-chess.netlify.app/?tutorial=1">
+                <span data-i18n="learn-netlify">Learn the rules in the game (Netlify mirror)</span>
             </a>
         </p>
         <p>

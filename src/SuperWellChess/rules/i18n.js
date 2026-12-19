@@ -69,17 +69,17 @@ Object.assign(window.I18N, {
         'zh-tw': `<strong>兩名玩家</strong>：紅方（先手）、藍方（後手），輪流落子，每回合僅落 1 子`
     },
     's1-2': {
-        'de': `<strong>Brett</strong>: Blöcke in 3×3-Anordnung (9 Blöcke) plus 1 Ultimativer Block — insgesamt 10 Blöcke und 90 Zellen.`,
-        'en': `<strong>Board</strong>: a 3×3 arrangement of blocks (9 blocks) plus 1 ultimate block — 10 blocks and 90 cells in all.`,
-        'es': `<strong>Tablero</strong>: una disposición de bloques de 3×3 (9 bloques) más 1 bloque definitivo; en total, 10 bloques y 90 casillas.`,
-        'fr': `<strong>Plateau</strong> : des blocs disposés en 3×3 (9 blocs) plus 1 bloc ultime — 10 blocs et 90 cases en tout.`,
-        'it': `<strong>Scacchiera</strong>: blocchi disposti in 3×3 (9 blocchi) più 1 blocco finale, cioè 10 blocchi e 90 caselle in tutto.`,
-        'ja': `<strong>盤</strong>：ブロックを 3×3 に並べたもの（9 個のブロック）に、アルティメットブロック 1 個を加えたもので、合わせて 10 個のブロック、90 マスです。`,
-        'ko': `<strong>판</strong>: 3×3으로 배치한 블록(9개)에 얼티밋 블록 1개를 더한 것으로, 모두 블록 10개, 칸 90개입니다.`,
-        'pt': `<strong>Tabuleiro</strong>: blocos dispostos em 3×3 (9 blocos) mais 1 bloco definitivo — 10 blocos e 90 casas no total.`,
-        'ru': `<strong>Доска</strong>: блоки, расставленные по схеме 3×3 (9 блоков), плюс 1 особый блок — всего 10 блоков и 90 клеток.`,
-        'zh-cn': `<strong>棋盘</strong>：3×3 九宫格（9 个小九宫格） + 1 个终极九宫格，共10 个小九宫格、90 个落子位`,
-        'zh-tw': `<strong>棋盤</strong>：3×3 九宮格（9 個小九宮格） + 1 個終極九宮格，共 10 個小九宮格、90 個落子位`
+        'de': `<strong>Brett</strong>: Blöcke in 3&times;3-Anordnung (9 Blöcke) plus 1 Ultimativer Block — insgesamt 10 Blöcke und 90 Zellen.`,
+        'en': `<strong>Board</strong>: a 3&times;3 arrangement of blocks (9 blocks) plus 1 ultimate block — 10 blocks and 90 cells in all.`,
+        'es': `<strong>Tablero</strong>: una disposición de bloques de 3&times;3 (9 bloques) más 1 bloque definitivo; en total, 10 bloques y 90 casillas.`,
+        'fr': `<strong>Plateau</strong> : des blocs disposés en 3&times;3 (9 blocs) plus 1 bloc ultime — 10 blocs et 90 cases en tout.`,
+        'it': `<strong>Scacchiera</strong>: blocchi disposti in 3&times;3 (9 blocchi) più 1 blocco finale, cioè 10 blocchi e 90 caselle in tutto.`,
+        'ja': `<strong>盤</strong>：ブロックを 3&times;3 に並べたもの（9 個のブロック）に、アルティメットブロック 1 個を加えたもので、合わせて 10 個のブロック、90 マスです。`,
+        'ko': `<strong>판</strong>: 3&times;3으로 배치한 블록(9개)에 얼티밋 블록 1개를 더한 것으로, 모두 블록 10개, 칸 90개입니다.`,
+        'pt': `<strong>Tabuleiro</strong>: blocos dispostos em 3&times;3 (9 blocos) mais 1 bloco definitivo — 10 blocos e 90 casas no total.`,
+        'ru': `<strong>Доска</strong>: блоки, расставленные по схеме 3&times;3 (9 блоков), плюс 1 особый блок — всего 10 блоков и 90 клеток.`,
+        'zh-cn': `<strong>棋盘</strong>：3&times;3 九宫格（9 个小九宫格） + 1 个终极九宫格，共10 个小九宫格、90 个落子位`,
+        'zh-tw': `<strong>棋盤</strong>：3&times;3 九宮格（9 個小九宮格） + 1 個終極九宮格，共 10 個小九宮格、90 個落子位`
     },
     's1-3': {
         'de': `<strong>So wird gewonnen</strong>: Bei der Schlusswertung gewinnt, wer mehr Punkte aus Linien hat; bei gleicher Punktzahl ist das Spiel unentschieden.`,

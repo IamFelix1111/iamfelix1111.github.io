@@ -4,17 +4,17 @@
 window.I18N = window.I18N || {};
 Object.assign(window.I18N, {
     'intro': {
-        'de': `Eine Tic-Tac-Toe-Variante für zwei Spieler an einem Bildschirm: Neun 3×3-Blöcke bilden das Brett, dazu ein Ultimativer Block. Die Position deines Zuges innerhalb des Blocks bestimmt, in welchem Block dein Gegner spielen muss, und jeder Block, den du gewinnst, bringt einen Ultimativen Stein aufs Brett. Ist das Brett voll, gewinnt, wer mehr Punkte hat.`,
-        'en': `A two-player, same-screen tic-tac-toe variant: nine 3×3 blocks form the board, plus one ultimate block. Your move's position inside its block selects the block your opponent must play in, and every block you win puts an ultimate piece on the board. When the board is full, the player with more points wins.`,
-        'es': `Una variante de tres en raya para dos jugadores en la misma pantalla: nueve bloques de 3×3 forman el tablero, más un bloque definitivo. La posición de tu movimiento dentro de su bloque decide en qué bloque debe jugar tu rival, y cada bloque que ganas pone una pieza definitiva en el tablero. Cuando el tablero está lleno, gana quien tiene más puntos.`,
-        'fr': `Une variante de morpion pour deux joueurs sur le même écran : neuf blocs de 3×3 forment le plateau, plus un bloc ultime. La position de votre coup dans son bloc détermine le bloc où votre adversaire doit jouer, et chaque bloc que vous remportez ajoute un pion ultime au plateau. Quand le plateau est plein, celui qui a le plus de points gagne.`,
-        'it': `Una variante del tris per due giocatori sullo stesso schermo: nove blocchi 3×3 formano la scacchiera, più un blocco finale. La posizione della tua mossa dentro il suo blocco decide in quale blocco deve giocare l'avversario, e ogni blocco che conquisti mette un gettone finale sulla scacchiera. A scacchiera piena vince chi ha più punti.`,
-        'ja': `同じ画面で二人で遊ぶ三目並べの変種です。3×3 のブロックが 9 個で盤を作り、そこに「アルティメットブロック」が 1 個加わります。自分の打った位置（ブロック内のどのマスか）が、次に相手が打たなければならないブロックを決めます。ブロックを勝ち取るたびにアルティメットブロックに駒が 1 個増え、盤が埋まった時点で得点の多い方が勝ちです。`,
-        'ko': `한 화면에서 둘이 즐기는 틱택토 변형 게임입니다. 3×3 블록 아홉 개가 판을 이루고, 여기에 얼티밋 블록 하나가 더해집니다. 내가 둔 위치(블록 안의 칸)가 상대가 다음에 두어야 할 블록을 정하고, 블록을 이길 때마다 얼티밋 블록에 말이 하나 놓입니다. 판이 다 차면 점수가 많은 쪽이 이깁니다.`,
-        'pt': `Uma variante do jogo da velha para dois jogadores na mesma tela: nove blocos 3×3 formam o tabuleiro, mais um bloco definitivo. A posição da sua jogada dentro do bloco decide em qual bloco o adversário precisa jogar, e cada bloco que você ganha coloca uma peça definitiva no tabuleiro. Quando o tabuleiro está cheio, vence quem tem mais pontos.`,
-        'ru': `Вариант крестиков-ноликов для двух игроков на одном экране: девять блоков 3×3 образуют доску, плюс один особый блок. Клетка, в которую вы походили внутри блока, определяет блок, в котором обязан ходить соперник, а каждый выигранный блок ставит на доску особую фишку. Когда доска заполнена, побеждает тот, у кого больше очков.`,
-        'zh-cn': `双人同屏的井字棋变体：9 个 3×3 的小九宫格拼成棋盘，外加一个终极宫格。你的落点决定对手下一手必须下在哪个宫格；每赢下一个宫格，终极宫格里就多出一枚终极子。棋盘下满后，得分高的一方获胜。`,
-        'zh-tw': `雙人同螢幕的井字棋變體：9 個 3×3 的小九宮格拼成棋盤，外加一個終極宮格。你的落點決定對手下一手必須下在哪個宮格；每贏下一個宮格，終極宮格裡就多出一枚終極子。棋盤下滿後，得分高的一方獲勝。`
+        'de': `Eine Tic-Tac-Toe-Variante für zwei Spieler an einem Bildschirm oder für einen Spieler gegen den Computer: Neun 3&times;3-Blöcke bilden das Brett, dazu ein Ultimativer Block. Die Position deines Zuges innerhalb des Blocks bestimmt, in welchen Block dein Gegner spielen muss, und jeder Block, den du gewinnst, bringt einen Ultimativen Stein aufs Brett. Ist das Brett voll, gewinnt, wer mehr Punkte hat.`,
+        'en': `A same-screen tic-tac-toe variant for two players or for one player against the computer: nine 3&times;3 blocks form the board, plus one ultimate block. Your move's position inside its block selects the block your opponent must play in, and every block you win puts an ultimate piece on the board. When the board is full, the player with more points wins.`,
+        'es': `Una variante de tres en raya para dos jugadores en la misma pantalla (también se puede jugar contra el ordenador): nueve bloques de 3&times;3 forman el tablero, más un bloque definitivo. La posición de tu movimiento dentro de su bloque decide en qué bloque debe jugar tu rival, y cada bloque que ganas pone una pieza definitiva en el tablero. Cuando el tablero está lleno, gana quien tiene más puntos.`,
+        'fr': `Une variante de morpion pour deux joueurs sur le même écran, ou pour un joueur contre l'ordinateur : neuf blocs de 3&times;3 forment le plateau, plus un bloc ultime. La position de votre coup dans son bloc détermine le bloc où votre adversaire doit jouer, et chaque bloc que vous remportez ajoute un pion ultime au plateau. Quand le plateau est plein, celui qui a le plus de points gagne.`,
+        'it': `Una variante del tris per due giocatori sullo stesso schermo o per un giocatore contro il computer: nove blocchi 3&times;3 formano la scacchiera, più un blocco finale. La posizione della tua mossa dentro il suo blocco decide in quale blocco deve giocare l'avversario, e ogni blocco che conquisti mette un gettone finale sulla scacchiera. A scacchiera piena vince chi ha più punti.`,
+        'ja': `同じ画面で 2 人で遊ぶ（コンピュータと対戦することもできる）三目並べの変種です。3&times;3 のブロックが 9 個で盤を作り、そこに「アルティメットブロック」が 1 個加わります。自分の打った位置（ブロック内のどのマスか）が、次に相手が打たなければならないブロックを決めます。ブロックを勝ち取るたびにアルティメットブロックに駒が 1 個増え、盤が埋まった時点で得点の多い方が勝ちです。`,
+        'ko': `한 화면에서 둘이 즐기거나 혼자서 컴퓨터와 두는 틱택토 변형 게임입니다: 3&times;3 블록 아홉 개가 판을 이루고, 여기에 얼티밋 블록 하나가 더해집니다. 내가 둔 위치(블록 안의 칸)가 상대가 다음에 두어야 할 블록을 정하고, 블록을 이길 때마다 얼티밋 블록에 말이 하나 놓입니다. 판이 다 차면 점수가 많은 쪽이 이깁니다.`,
+        'pt': `Uma variante do jogo da velha para dois jogadores na mesma tela ou para um jogador contra o computador: nove blocos 3&times;3 formam o tabuleiro, mais um bloco definitivo. A posição da sua jogada dentro do bloco decide em qual bloco o adversário precisa jogar, e cada bloco que você ganha coloca uma peça definitiva no tabuleiro. Quando o tabuleiro está cheio, vence quem tem mais pontos.`,
+        'ru': `Вариант крестиков-ноликов на одном экране для двух игроков или для одного игрока против компьютера: девять блоков 3&times;3 образуют доску, плюс один особый блок. Клетка, в которую вы походили внутри блока, определяет блок, в котором обязан ходить соперник, а каждый выигранный блок ставит на доску особую фишку. Когда доска заполнена, побеждает тот, у кого больше очков.`,
+        'zh-cn': `双人同屏（也可以和电脑下）的井字棋变体：9 个 3&times;3 的小九宫格拼成棋盘，外加一个终极宫格。你的落点决定对手下一手必须下在哪个宫格；每赢下一个宫格，终极宫格里就多出一枚终极子。棋盘下满后，得分高的一方获胜。`,
+        'zh-tw': `雙人同螢幕（也可以和電腦下）的井字棋變體：9 個 3&times;3 的小九宮格拼成棋盤，外加一個終極宮格。你的落點決定對手下一手必須下在哪個宮格；每贏下一個宮格，終極宮格裡就多出一枚終極子。棋盤下滿後，得分高的一方獲勝。`
     },
     'availability': {
         'de': `Spielbar im Browser oder als Desktop-App (Electron).`,
@@ -43,28 +43,28 @@ Object.assign(window.I18N, {
         'zh-tw': `規則`
     },
     'rule-board': {
-        'de': `Das Brett besteht aus neun 3×3-Blöcken und einem Ultimativen Block, insgesamt 90 Felder. Rot beginnt; die Spieler ziehen abwechselnd.`,
-        'en': `The board is nine 3×3 blocks plus one ultimate block, 90 cells in all. Red moves first; the players take turns.`,
-        'es': `El tablero son nueve bloques de 3×3 más un bloque definitivo, 90 casillas en total. Las rojas empiezan; los jugadores turnan.`,
-        'fr': `Le plateau compte neuf blocs de 3×3 et un bloc ultime, soit 90 cases. Rouge commence ; les joueurs jouent à tour de rôle.`,
-        'it': `La scacchiera è formata da nove blocchi 3×3 più un blocco finale, 90 caselle in tutto. Comincia il rosso; i giocatori si alternano.`,
-        'ja': `盤は 3×3 のブロック 9 個とアルティメットブロック 1 個、合わせて 90 マスです。赤が先手で、交互に打ちます。`,
-        'ko': `판은 3×3 블록 아홉 개와 얼티밋 블록 하나, 모두 90칸입니다. 빨강이 먼저 두고 번갈아 둡니다.`,
-        'pt': `O tabuleiro tem nove blocos 3×3 e um bloco definitivo, 90 casas no total. O vermelho começa; os jogadores se alternam.`,
-        'ru': `Доска — это девять блоков 3×3 и один особый блок, всего 90 клеток. Красные ходят первыми; игроки ходят по очереди.`,
-        'zh-cn': `棋盘由 9 个 3×3 的宫格和 1 个终极宫格组成，共 90 个位置。红方先手，双方轮流落子。`,
-        'zh-tw': `棋盤由 9 個 3×3 的宮格和 1 個終極宮格組成，共 90 個位置。紅方先手，雙方輪流落子。`
+        'de': `Das Brett besteht aus neun 3&times;3-Blöcken und einem Ultimativen Block, insgesamt 90 Felder. Rot beginnt; die Spieler ziehen abwechselnd.`,
+        'en': `The board is nine 3&times;3 blocks plus one ultimate block, 90 cells in all. Red moves first; the players take turns.`,
+        'es': `El tablero son nueve bloques de 3&times;3 más un bloque definitivo, 90 casillas en total. Las rojas empiezan; los jugadores turnan.`,
+        'fr': `Le plateau compte neuf blocs de 3&times;3 et un bloc ultime, soit 90 cases. Rouge commence ; les joueurs jouent à tour de rôle.`,
+        'it': `La scacchiera è formata da nove blocchi 3&times;3 più un blocco finale, 90 caselle in tutto. Comincia il rosso; i giocatori si alternano.`,
+        'ja': `盤は 3&times;3 のブロック 9 個とアルティメットブロック 1 個、合わせて 90 マスです。赤が先手で、交互に打ちます。`,
+        'ko': `판은 3&times;3 블록 아홉 개와 얼티밋 블록 하나, 모두 90칸입니다. 빨강이 먼저 두고 번갈아 둡니다.`,
+        'pt': `O tabuleiro tem nove blocos 3&times;3 e um bloco definitivo, 90 casas no total. O vermelho começa; os jogadores se alternam.`,
+        'ru': `Доска — это девять блоков 3&times;3 и один особый блок, всего 90 клеток. Красные ходят первыми; игроки ходят по очереди.`,
+        'zh-cn': `棋盘由 9 个 3&times;3 的宫格和 1 个终极宫格组成，共 90 个位置。红方先手，双方轮流落子。`,
+        'zh-tw': `棋盤由 9 個 3&times;3 的宮格和 1 個終極宮格組成，共 90 個位置。紅方先手，雙方輪流落子。`
     },
     'rule-target': {
-        'de': `Du musst in dem Block spielen, der der Position des letzten Zugs deines Gegners innerhalb seines Blocks entspricht (obere rechte Zelle → Block oben rechts). Ist dieser Block voll, darfst du in einen beliebigen Block mit freier Zelle spielen.`,
-        'en': `You must play in the block that matches your opponent's last move inside its block (top-right cell → top-right block). If that block is full, you may play in any block that still has an empty cell.`,
-        'es': `Debes jugar en el bloque que corresponde a la posición del último movimiento de tu rival dentro de su bloque (casilla superior derecha → bloque superior derecho). Si ese bloque está lleno, puedes jugar en cualquier bloque que aún tenga una casilla libre.`,
-        'fr': `Vous devez jouer dans le bloc qui correspond à la position du dernier coup de votre adversaire dans son bloc (case en haut à droite → bloc en haut à droite). Si ce bloc est plein, vous pouvez jouer dans n'importe quel bloc comportant encore une case libre.`,
-        'it': `Devi giocare nel blocco che corrisponde alla posizione dell'ultima mossa dell'avversario dentro il suo blocco (casella in alto a destra → blocco in alto a destra). Se quel blocco è pieno, puoi giocare in un blocco qualsiasi che abbia ancora una casella libera.`,
+        'de': `Du musst in dem Block spielen, der der Position des letzten Zugs deines Gegners innerhalb seines Blocks entspricht (obere rechte Zelle &rightarrow; Block oben rechts). Ist dieser Block voll, darfst du in einen beliebigen Block mit freier Zelle spielen.`,
+        'en': `You must play in the block that matches your opponent's last move inside its block (top-right cell &rightarrow; top-right block). If that block is full, you may play in any block that still has an empty cell.`,
+        'es': `Debes jugar en el bloque que corresponde a la posición del último movimiento de tu rival dentro de su bloque (casilla superior derecha &rightarrow; bloque superior derecho). Si ese bloque está lleno, puedes jugar en cualquier bloque que aún tenga una casilla libre.`,
+        'fr': `Vous devez jouer dans le bloc qui correspond à la position du dernier coup de votre adversaire dans son bloc (case en haut à droite &rightarrow; bloc en haut à droite). Si ce bloc est plein, vous pouvez jouer dans n'importe quel bloc comportant encore une case libre.`,
+        'it': `Devi giocare nel blocco che corrisponde alla posizione dell'ultima mossa dell'avversario dentro il suo blocco (casella in alto a destra &rightarrow; blocco in alto a destra). Se quel blocco è pieno, puoi giocare in un blocco qualsiasi che abbia ancora una casella libera.`,
         'ja': `相手が直前に打った位置（ブロック内のどのマスか）に対応するブロックで打たなければなりません（右上のマスなら右上のブロック）。そのブロックが埋まっているときは、空きのあるブロックならどこでも打てます。`,
         'ko': `상대가 직전에 둔 위치(블록 안의 칸)에 해당하는 블록에 두어야 합니다(오른쪽 위 칸이면 오른쪽 위 블록). 그 블록이 이미 다 찼다면, 아직 빈 칸이 있는 블록 어디에나 둘 수 있습니다.`,
-        'pt': `Você precisa jogar no bloco que corresponde à posição da última jogada do adversário dentro do bloco dele (casa superior direita → bloco superior direito). Se esse bloco estiver cheio, você pode jogar em qualquer bloco que ainda tenha uma casa livre.`,
-        'ru': `Нужно ходить в тот блок, который соответствует клетке последнего хода соперника внутри его блока (верхняя правая клетка → верхний правый блок). Если этот блок заполнен, можно ходить в любой блок, где ещё есть свободная клетка.`,
+        'pt': `Você precisa jogar no bloco que corresponde à posição da última jogada do adversário dentro do bloco dele (casa superior direita &rightarrow; bloco superior direito). Se esse bloco estiver cheio, você pode jogar em qualquer bloco que ainda tenha uma casa livre.`,
+        'ru': `Нужно ходить в тот блок, который соответствует клетке последнего хода соперника внутри его блока (верхняя правая клетка &rightarrow; верхний правый блок). Если этот блок заполнен, можно ходить в любой блок, где ещё есть свободная клетка.`,
         'zh-cn': `必须下在“对手上一手在宫内的位置”对应的宫格里——对手下在某宫的右上格，你就只能下在右上的宫格。目标宫格已满时，可以在任意还有空位的宫格里落子。`,
         'zh-tw': `必須下在「對手上一手在宮內的位置」對應的宮格裡——對手下在某宮的右上格，你就只能下在右上的宮格。目標宮格已滿時，可以在任意還有空位的宮格裡落子。`
     },
@@ -172,6 +172,32 @@ Object.assign(window.I18N, {
         'zh-cn': `深色与浅色两套主题；终极宫格和信息区可以放在棋盘的任意一侧；设置会被记住。`,
         'zh-tw': `深色與淺色兩套主題；終極宮格和資訊區可以放在棋盤的任意一側；設定會被記住。`
     },
+    'feat-computer': {
+        'de': `Gegen den Computer spielen: Er spielt Rot oder Blau, in drei Stärken. Die Regeln sind genau dieselben wie zwischen zwei Spielern, und den Spielmodus oder die Stärke kannst du mitten im Spiel jederzeit wechseln.`,
+        'en': `Play against the computer: it takes Red or Blue, with three levels of strength. The rules are exactly the same as between two players, and you can change the game mode or the level in the middle of a game.`,
+        'es': `Jugar contra el ordenador: el ordenador juega con rojos o con azules y tiene tres niveles de fuerza (Fácil, Normal, Difícil). Las reglas son exactamente las mismas que entre dos jugadores, y en medio de una partida puedes cambiar el modo de juego o el nivel en cualquier momento.`,
+        'fr': `Jouez contre l'ordinateur : il prend les rouges ou les bleus, avec trois niveaux de force. Les règles sont exactement les mêmes qu'à deux, et vous pouvez changer de mode de jeu ou de niveau à tout moment en cours de partie.`,
+        'it': `Gioca contro il computer: il computer prende il rosso o il blu, con tre livelli di forza. Le regole sono esattamente le stesse di una partita in due, e nel corso di una partita puoi cambiare in qualsiasi momento modalità di gioco o livello.`,
+        'ja': `コンピュータとの対戦：コンピュータは赤か青のどちらかを担当し、強さは入門・普通・上級の三段階です。ルールは二人対戦とまったく同じで、対局の途中でもいつでも対局モードや強さを変えられます。`,
+        'ko': `컴퓨터와 두기: 컴퓨터가 빨강 또는 파랑을 맡을 수 있고, 강함은 입문, 보통, 어려움 세 단계로 나뉩니다. 규칙은 두 사람 대국과 완전히 같으며, 대국 중간에 언제든지 대국 방식이나 강함을 바꿀 수 있습니다.`,
+        'pt': `Jogue contra o computador: ele joga com o vermelho ou com o azul, em três níveis de força (Fácil, Normal, Difícil). As regras são exatamente as mesmas de uma partida entre dois jogadores, e você pode trocar o modo de jogo ou o nível no meio de uma partida.`,
+        'ru': `Игра против компьютера: компьютер играет за красных или за синих, сила делится на три уровня &mdash; лёгкий, средний и сложный. Правила точно такие же, как при игре вдвоём, а посреди партии можно в любой момент сменить режим игры или уровень.`,
+        'zh-cn': `和电脑下：电脑可以执红或执蓝，棋力分入门、普通、较强三档；规则与双人对弈完全相同，对局中途可以随时换对局方式或棋力。`,
+        'zh-tw': `和電腦下：電腦可以執紅或執藍，棋力分入門、普通、較強三檔；規則與雙人對弈完全相同，對局中途可以隨時換對局方式或棋力。`
+    },
+    'feat-lang': {
+        'de': `Die Oberfläche gibt es in 11 Sprachen; solange du keine in der Werkzeugleiste wählst, folgt die Sprache den bevorzugten Sprachen deines Browsers (der Systemsprache in der Desktop-Version); deine Wahl wird gemerkt.`,
+        'en': `The interface has 11 languages; as long as you have not picked one in the toolbar, it follows your browser's preferred languages (the system language in the desktop version); your choice is remembered.`,
+        'es': `La interfaz está en 11 idiomas; mientras no elijas uno en la barra de herramientas, el idioma sigue los preferidos de tu navegador (el del sistema en la versión de escritorio); tu elección se recuerda.`,
+        'fr': `L'interface est disponible en 11 langues ; tant que vous n'en choisissez pas une dans la barre d'outils, la langue suit celles que votre navigateur préfère (la langue du système dans la version de bureau) ; votre choix est mémorisé.`,
+        'it': `L'interfaccia è disponibile in 11 lingue; finché non ne viene scelta una nella barra degli strumenti, la lingua segue quelle preferite del browser (la lingua di sistema nella versione desktop); la scelta viene ricordata.`,
+        'ja': `画面は 11 の言語に対応しています。ツールバーで選ぶまではブラウザーの優先言語（デスクトップ版ではシステムの言語）が使われ、選んだ言語は記憶されます。`,
+        'ko': `인터페이스는 11개의 언어를 지원합니다. 도구 모음에서 선택하기 전에는 브라우저의 선호 언어(데스크톱 버전에서는 시스템 언어)를 따르고, 선택한 언어는 저장됩니다.`,
+        'pt': `A interface está em 11 idiomas; enquanto você não escolhe um na barra de ferramentas, o idioma segue os preferidos do seu navegador (o idioma do sistema na versão de área de trabalho); sua escolha é lembrada.`,
+        'ru': `Интерфейс есть на 11 языках; пока вы не выберете язык на панели инструментов, он следует предпочитаемым языкам браузера (языку системы в настольной версии); выбор запоминается.`,
+        'zh-cn': `界面有 11 种语言；在工具栏里选择之前跟随浏览器的语言偏好（桌面版跟随系统语言），选择会被记住。`,
+        'zh-tw': `介面有 11 種語言；在工具列裡選擇之前跟隨瀏覽器的語言偏好（桌面版跟隨系統語言），選擇會被記住。`
+    },
     'feat-pwa': {
         'de': `Die Webversion ist ein statischer Ordner ohne Buildschnitt und lässt sich als App installieren; die Desktop-Version bettet dieselbe Seite in Electron ein.`,
         'en': `The web version is a static folder with no build step and can be installed as an app; the desktop version wraps the same page in Electron.`,
@@ -238,17 +264,17 @@ Object.assign(window.I18N, {
         'zh-tw': `<code>N</code> — 重新開始。`
     },
     'ctl-rotate': {
-        'de': `<code>R</code> — Ultimativen Block und Infobereich verschieben: oben → rechts → unten → links.`,
-        'en': `<code>R</code> — move the ultimate block and the info panel: top → right → bottom → left.`,
-        'es': `<code>R</code> — mover el bloque definitivo y el panel de información: arriba → derecha → abajo → izquierda.`,
-        'fr': `<code>R</code> — déplacer le bloc ultime et le panneau d'information : haut → droite → bas → gauche.`,
-        'it': `<code>R</code> — spostare il blocco finale e il pannello informazioni: alto → destra → basso → sinistra.`,
-        'ja': `<code>R</code> — アルティメットブロックと情報パネルの位置を変えます（上 → 右 → 下 → 左）。`,
-        'ko': `<code>R</code> — 얼티밋 블록과 정보 패널의 위치를 바꿉니다(위 → 오른쪽 → 아래 → 왼쪽).`,
-        'pt': `<code>R</code> — mover o bloco definitivo e o painel de informações: topo → direita → base → esquerda.`,
-        'ru': `<code>R</code> — переместить особый блок и информационную панель: сверху → справа → снизу → слева.`,
-        'zh-cn': `<code>R</code> — 切换终极宫格和信息区的位置：上 → 右 → 下 → 左。`,
-        'zh-tw': `<code>R</code> — 切換終極宮格和資訊區的位置：上 → 右 → 下 → 左。`
+        'de': `<code>R</code> — Ultimativen Block und Infobereich verschieben: oben &rightarrow; rechts &rightarrow; unten &rightarrow; links.`,
+        'en': `<code>R</code> — move the ultimate block and the info panel: top &rightarrow; right &rightarrow; bottom &rightarrow; left.`,
+        'es': `<code>R</code> — mover el bloque definitivo y el panel de información: arriba &rightarrow; derecha &rightarrow; abajo &rightarrow; izquierda.`,
+        'fr': `<code>R</code> — déplacer le bloc ultime et le panneau d'information : haut &rightarrow; droite &rightarrow; bas &rightarrow; gauche.`,
+        'it': `<code>R</code> — spostare il blocco finale e il pannello informazioni: alto &rightarrow; destra &rightarrow; basso &rightarrow; sinistra.`,
+        'ja': `<code>R</code> — アルティメットブロックと情報パネルの位置を変えます（上 &rightarrow; 右 &rightarrow; 下 &rightarrow; 左）。`,
+        'ko': `<code>R</code> — 얼티밋 블록과 정보 패널의 위치를 바꿉니다(위 &rightarrow; 오른쪽 &rightarrow; 아래 &rightarrow; 왼쪽).`,
+        'pt': `<code>R</code> — mover o bloco definitivo e o painel de informações: topo &rightarrow; direita &rightarrow; base &rightarrow; esquerda.`,
+        'ru': `<code>R</code> — переместить особый блок и информационную панель: сверху &rightarrow; справа &rightarrow; снизу &rightarrow; слева.`,
+        'zh-cn': `<code>R</code> — 切换终极宫格和信息区的位置：上 &rightarrow; 右 &rightarrow; 下 &rightarrow; 左。`,
+        'zh-tw': `<code>R</code> — 切換終極宮格和資訊區的位置：上 &rightarrow; 右 &rightarrow; 下 &rightarrow; 左。`
     },
     'ctl-theme': {
         'de': `<code>T</code> — zwischen dunklem und hellem Design wechseln.`,
@@ -262,6 +288,19 @@ Object.assign(window.I18N, {
         'ru': `<code>T</code> — переключить тёмную и светлую темы.`,
         'zh-cn': `<code>T</code> — 切换深色 / 浅色主题。`,
         'zh-tw': `<code>T</code> — 切換深色 / 淺色主題。`
+    },
+    'ctl-mode': {
+        'de': `Spielmodusmenü &mdash; zu zweit, oder der Computer spielt Blau oder Rot (Leicht, Mittel, Schwer).`,
+        'en': `Game mode menu &mdash; two players, or the computer plays Blue or Red (Easy, Normal, Hard).`,
+        'es': `Menú de modo de juego &mdash; Dos jugadores, o el ordenador juega con azules o con rojos (Fácil, Normal, Difícil).`,
+        'fr': `Menu de mode de jeu &mdash; à deux, ou l'ordinateur joue les bleus ou les rouges (Facile, Moyen, Difficile).`,
+        'it': `Menu della modalità di gioco &mdash; in due, oppure il computer gioca con i blu o con i rossi (Facile, Normale, Difficile).`,
+        'ja': `対局モードメニュー &mdash; 二人対戦、またはコンピュータが青・赤のどちらかを担当（入門・普通・上級）。`,
+        'ko': `대국 방식 메뉴 &mdash; 두 사람 대국, 또는 컴퓨터가 파랑이나 빨강을 맡음(입문, 보통, 어려움).`,
+        'pt': `Menu de modo de jogo &mdash; dois jogadores, ou o computador joga com o azul ou com o vermelho (Fácil, Normal, Difícil).`,
+        'ru': `Меню режима игры &mdash; игра вдвоём либо компьютер играет за синих или за красных (лёгкий, средний, сложный).`,
+        'zh-cn': `对局方式菜单 &mdash; 双人对弈，或电脑执蓝、执红（入门、普通、较强）。`,
+        'zh-tw': `對局方式選單 &mdash; 雙人對弈，或電腦執藍、執紅（入門、普通、較強）。`
     },
     'run': {
         'de': `Selbst ausführen`,
@@ -327,6 +366,32 @@ Object.assign(window.I18N, {
         'ru': `Играть онлайн (зеркало на Netlify)`,
         'zh-cn': `在线游玩（Netlify 镜像）`,
         'zh-tw': `線上遊玩（Netlify 鏡像）`
+    },
+    'learn': {
+        'de': `Die Regeln im Spiel lernen`,
+        'en': `Learn the rules in the game`,
+        'es': `Aprender las reglas en el juego`,
+        'fr': `Apprendre les règles dans le jeu`,
+        'it': `Impara le regole nel gioco`,
+        'ja': `ゲームの中でルールを学ぶ`,
+        'ko': `게임 안에서 규칙 배우기`,
+        'pt': `Aprender as regras no jogo`,
+        'ru': `Изучить правила в игре`,
+        'zh-cn': `在游戏里学规则`,
+        'zh-tw': `在遊戲裡學規則`
+    },
+    'learn-netlify': {
+        'de': `Die Regeln im Spiel lernen (Netlify-Spiegel)`,
+        'en': `Learn the rules in the game (Netlify mirror)`,
+        'es': `Aprender las reglas en el juego (réplica en Netlify)`,
+        'fr': `Apprendre les règles dans le jeu (miroir Netlify)`,
+        'it': `Impara le regole nel gioco (mirror Netlify)`,
+        'ja': `ゲームの中でルールを学ぶ（Netlify ミラー）`,
+        'ko': `게임 안에서 규칙 배우기 (Netlify 미러)`,
+        'pt': `Aprender as regras no jogo (espelho no Netlify)`,
+        'ru': `Изучить правила в игре (зеркало на Netlify)`,
+        'zh-cn': `在游戏里学规则（Netlify 镜像）`,
+        'zh-tw': `在遊戲裡學規則（Netlify 鏡像）`
     },
     'rules-full': {
         'de': `Vollständige Regeln`,
