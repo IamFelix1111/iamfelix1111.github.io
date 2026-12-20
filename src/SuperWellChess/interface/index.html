@@ -57,6 +57,7 @@
             <li data-i18n="s1-3"><strong>Info panel</strong>: the side to move (the result once the game is over) and both scores, right next to the ultimate block.</li>
             <li data-i18n="s1-4"><strong>Toolbar</strong>: New game, Rotate, Language, Game mode, Theme.</li>
             <li data-i18n="s1-7"><strong>Tutorial panel</strong>: shown only while the rules tutorial runs, in a row under the toolbar and above the board (see 8. Rules tutorial). Its height is fixed (less in a short window); text that does not fit scrolls inside it. The board computes its cell size from the space that is left (the cells may get smaller than usual so that the board always fits); the desktop version's window keeps its size. When the tutorial ends, the panel goes away and the board returns to its full size.</li>
+            <li data-i18n="s1-8"><strong>Review bar</strong>: shown only while you are reviewing a game, in a row under the toolbar and above the board just like the tutorial panel (see 10. Reviewing a finished game). Its contents are centred in one row and wrap into lines when they do not fit (in a narrow bar the title is left out); the board computes its cell size from the space that is left. When you go back to the end, the bar goes away and the board returns to its full size.</li>
             <li data-i18n="s1-5"><strong>Cell size</strong>: follows the window size. Rotating keeps the cells the same size and changes the window's shape to fit; the picture is hidden while that happens, so you do not see the layout jump. When the new shape does not fit on the screen (a wide 60-cell window turning tall, for example), the window fills the work area and the cells shrink accordingly.</li>
             <li data-i18n="s1-6"><strong>Narrow windows</strong> (the desktop version's minimum width, phones): both menus show only their icons (the game mode menu keeps the small dot that says which side the computer plays), and the buttons get slightly tighter spacing and a slightly smaller font, so that in every language the buttons fit and never wrap.</li>
         </ul>
@@ -86,6 +87,10 @@
                 <td data-i18n="m-4-2">A piece that has been placed (ultimate pieces in the ultimate block look the same).</td>
             </tr>
             <tr>
+                <td data-i18n="m-12">Red / blue double ring</td>
+                <td data-i18n="m-12-2">The last move a player chose (all the other pieces have one ring only).</td>
+            </tr>
+            <tr>
                 <td data-i18n="m-5">Thick red / blue line</td>
                 <td data-i18n="m-5-2">Three pieces in a line.</td>
             </tr>
@@ -98,8 +103,12 @@
                 <td data-i18n="m-7-2">The move that is about to be placed automatically.</td>
             </tr>
             <tr>
-                <td data-i18n="m-10">Amber fill and thick frame</td>
-                <td data-i18n="m-10-2">The block and the cell that the rules tutorial points out (see 8. Rules tutorial).</td>
+                <td data-i18n="m-10">Amber fill</td>
+                <td data-i18n="m-10-2">The cells of the last move and of the chain reaction it caused; also used for the blocks and cells the rules tutorial points out (see 8. Rules tutorial).</td>
+            </tr>
+            <tr>
+                <td data-i18n="m-13">Amber thick frame</td>
+                <td data-i18n="m-13-2">The cells the rules tutorial tells you to look at (see 8. Rules tutorial).</td>
             </tr>
             <tr>
                 <td data-i18n="m-8">Red: 00 / Blue: 05</td>
@@ -132,7 +141,12 @@
                 </ul>
                 <p data-i18n="l-2-3">“Block border” means the outer ring of grid lines of a block: white in the dark theme, dark in the light theme.</p>
             </li>
-            <li data-i18n="l-3"><strong>Pieces and lines</strong>: Red's pieces are hollow red rings and Blue's hollow blue rings. Where three pieces of one colour form a line, a thick line is drawn: a horizontal one runs through the centres of the three pieces of that row, a vertical one through that column.</li>
+            <li>
+                <span data-i18n="l-3"><strong>Pieces and lines</strong>: Red's pieces are hollow red rings and Blue's hollow blue rings. Where three pieces of one colour form a line, a thick line is drawn: a horizontal one runs through the centres of the three pieces of that row, a vertical one through that column.</span>
+                <ul>
+                    <li data-i18n="l-3-2">The last move a player chose is drawn as a double ring (one ring inside the other), and its cell and the cells of the chain reaction it caused get an amber fill. A chosen move is a move that is not a forced move; it counts whoever made it (the computer's moves too). A forced move is a move that is the only legal one left and is placed automatically. With each new move the marks move to that move; they stay after the game is over and are gone only when a new game is started. A game you continue shows them in the same way; a position the tutorial prepares shows nothing until you have made a move there. A forced move that is still blinking has not been placed yet, so it does not count, and neither does the hover preview.</li>
+                </ul>
+            </li>
             <li data-i18n="l-4"><strong>Preview and blinking</strong>: translucent shapes are things that have not been placed yet (see below). A translucent advantage border is drawn over an erased background, so it looks like the opaque border dimmed. While a move blinks, it looks like a real piece when lit; in the dark phase everything it creates disappears with it: lines, ultimate pieces and advantage borders.</li>
         </ol>
     </section>
@@ -165,7 +179,7 @@
             <li data-i18n="s4-1"><strong>Side to move</strong>: during the game it shows “Red to move” or “Blue to move”, in that side's colour.</li>
             <li data-i18n="s4-2"><strong>Score</strong>: after “Red:” and “Blue:” come the current scores of both players. They always have two digits, padded with 0 in front when needed (<code>05</code>, <code>15</code>); a monospaced font is used, so the width does not jump when a score changes.</li>
             <li data-i18n="s4-3"><strong>Result</strong>: after the game it shows “Red wins”, “Blue wins” or “Draw”, slightly larger and bold.</li>
-            <li data-i18n="s4-4"><strong>Language</strong>: these texts follow the interface language. In some languages a label is long; when it does not fit its cell, its font is scaled down until it does (both score lines stay the same size). The text is centred and may extend a little into the gaps beside the cell.</li>
+            <li data-i18n="s4-4"><strong>Language</strong>: these texts follow the interface language. In some languages a label is long; when it does not fit its cell, its font is scaled down until it does (both score lines stay the same size). The text is centred and may extend a little into the gaps beside the cell. The two small buttons under the result, &ldquo;Review game&rdquo; and &ldquo;Rules tutorial&rdquo;, are scaled down in the same way, and their text wraps into two lines when it still does not fit; when the result and the two buttons stacked below it are taller than the cell, the text and the buttons in that cell are scaled down together (at most to half their normal size).</li>
         </ul>
     </section>
 
@@ -208,13 +222,18 @@
                 <td data-i18n="c-7">Run the tutorial again</td>
                 <td data-i18n="c-7-2">After an ordinary game has ended, click &ldquo;Rules tutorial&rdquo; under the result.</td>
             </tr>
+            <tr>
+                <td data-i18n="c-9">Review the game</td>
+                <td data-i18n="c-9-2">After an ordinary game has ended, click &ldquo;Review game&rdquo; under the result; for how to step through it see 10. Reviewing a finished game.</td>
+            </tr>
         </table>
         <ul>
-            <li data-i18n="c-n-1">Starting a new game while one is running asks for confirmation first; if you cancel, the game goes on and an interrupted forced move blinks again.</li>
+            <li data-i18n="c-n-1">Starting a new game while one is running asks for confirmation first; if you cancel, the game goes on and an interrupted forced move blinks again. A game that is already over (including while you are reviewing it) starts a new one without asking.</li>
             <li data-i18n="c-n-2">The shortcut keys do not work while Ctrl, Alt or the system key (&#8984; / Win) is held down.</li>
             <li data-i18n="c-n-3">Right-clicking on the page does not open the browser's menu.</li>
             <li data-i18n="c-n-4">While the tutorial runs, &ldquo;New game&rdquo; and <code>N</code> do nothing: that game is decided by the buttons on the tutorial panel. Rotate, theme, the language menu and the game mode menu work as usual.</li>
             <li data-i18n="c-n-5">While the computer is thinking, you cannot place a piece (see 9. Playing against the computer).</li>
+            <li data-i18n="c-n-6">While you review a game, clicking the board places nothing; rotating, theme, the language menu, the game mode menu and <code>N</code> work as usual.</li>
         </ul>
     </section>
 
@@ -227,7 +246,8 @@
             <li data-i18n="s6-4">The browser's address bar, and the title bar once the page is installed as an app, take their colour from the theme.</li>
             <li data-i18n="s6-5"><strong>Interface language</strong>: 11 in all, in the same order and with the same names as on this site: German, English, Spanish, French, Italian, Japanese, Korean, Portuguese, Russian, Simplified Chinese, Traditional Chinese. As long as you have not chosen one, it follows the preferred languages the browser reports (the system language in the desktop version): the first of them that it has is used; a regional variant counts as its language (pt-BR &rightarrow; pt); Chinese is Traditional for Taiwan, Hong Kong, Macao and the Hant script and Simplified otherwise; English is used when none matches.</li>
             <li data-i18n="s6-6"><strong>Web app manifest</strong>: one per interface language (<code>manifest.webmanifest</code> is the English one, the others are <code>manifest.&lt;language code&gt;.webmanifest</code>); the name and the description shown when the game is installed as an app follow the interface language. The static text in the page is English (what would show if the script did not run); once the script starts, everything is replaced by the interface language.</li>
-            <li data-i18n="s6-7"><strong>Unfinished games</strong>: a game in which a piece has been placed and that has not ended is saved after every move as its list of moves (the cells in the order they were played); the next time you open the game, you continue it. It is cleared when the game ends or you start a new one. Closing the window or reloading the page loses nothing.</li>
+            <li data-i18n="s6-7"><strong>The game</strong>: a game in which a piece has been placed is saved after every move as its list of moves (the cells in the order they were played). A game that is not over is continued the next time you open the game; a finished game is not cleared: the next time you open the game it shows the final position and the result, with &ldquo;Review game&rdquo; and &ldquo;Rules tutorial&rdquo; under it, ready to be reviewed (see 10. Reviewing a finished game). Starting a new game replaces the previous one. Closing the window or reloading the page loses nothing.</li>
+            <li data-i18n="s6-9"><strong>Step reached in a review</strong>: the step you have reached while reviewing a game is saved too (0 is the start of the review, the empty board), after every step; the next time you open the game, it restores that game and goes on reviewing from there. Going back to the end or starting a new game no longer records a step.</li>
             <li data-i18n="s6-8"><strong>Tutorial progress</strong>: whether you have seen the tutorial, which situations it has explained to you, and a game you were exploring are saved automatically in the same way (see 8. Rules tutorial).</li>
         </ul>
     </section>
@@ -285,7 +305,7 @@
         <ul>
             <li data-i18n="s8-1-1"><strong>First time</strong>: it starts by itself as long as you have not seen it; once you have, it no longer starts by itself. Watching it to the end and clicking &ldquo;Exit tutorial&rdquo; both count as having seen it.</li>
             <li data-i18n="s8-1-2"><strong>Link on the overview page of this site</strong>: the address with <code>?tutorial=1</code> opens the whole tutorial at once (on the Netlify mirror as well). The parameter is removed from the address bar at once, so reloading does not start it again.</li>
-            <li data-i18n="s8-1-3"><strong>After a game</strong>: under the result of an ordinary game there is a small &ldquo;Rules tutorial&rdquo; button; clicking it starts the tutorial from a new game.</li>
+            <li data-i18n="s8-1-3"><strong>After a game</strong>: under the result of an ordinary game there are two small buttons, &ldquo;Review game&rdquo; and &ldquo;Rules tutorial&rdquo;; clicking &ldquo;Rules tutorial&rdquo; starts the tutorial from a new game.</li>
             <li data-i18n="s8-1-4"><strong>After a rule explanation changed</strong>: for someone who has seen the tutorial, the next time the game opens only the situations whose explanation was updated, or that were added later, are shown again; afterwards you return to the game you had not finished.</li>
         </ul>
         <h3 data-i18n="s8-2">2. How it goes</h3>
@@ -299,7 +319,7 @@
         <h3 data-i18n="s8-3">3. Panel and highlight</h3>
         <ul>
             <li data-i18n="s8-3-1">The panel's title is the name of the situation being explained (&ldquo;Rules tutorial&rdquo; when there is no card); the text explains it; the buttons are stacked to the right of the text and stay in the same place (they do not move with the length of the text or the number of buttons). However narrow the window, the buttons never wrap; text that does not fit scrolls in the body. The text follows the interface language; you can switch it in the toolbar's language menu.</li>
-            <li data-i18n="s8-3-2"><strong>Highlight</strong> (amber): the cell to click gets a translucent fill with a thick frame inside it; the block being explained gets a translucent fill. When you click wrong, the cells and blocks concerned are highlighted as well.</li>
+            <li data-i18n="s8-3-2"><strong>Highlight</strong> (amber): the cell to click gets a translucent fill with a thick frame inside it; the block being explained gets a translucent fill. When you click wrong, the cells and blocks concerned are highlighted as well. A cell that already carries the fill of the last move (see 2. Marks on the screen) gets both layers on top of each other, which makes the colour stronger.</li>
             <li data-i18n="s8-3-3">While a card is shown, a forced move does not blink yet; after &ldquo;Continue&rdquo; it blinks and is placed as usual. Skipping a chain reaction, rotating, switching the theme and switching the language work as usual.</li>
             <li data-i18n="s8-3-4">While the tutorial fast-forwards, while a prepared position is only shown, and while a card is displayed, the mouse shows no hover preview: the panel says what to look at.</li>
             <li data-i18n="s8-3-5"><strong>When you click wrong</strong>: no piece is placed. The panel gives the reason (for example that the cell already has a piece, or whose last move was in which cell of its block, so which block you must play in now) and highlights the cells and blocks concerned; your next click brings the previous explanation back.</li>
@@ -409,7 +429,59 @@
             <li data-i18n="s9-5-5">&ldquo;Played out to the end&rdquo;: from that position on, every move is played through, with neither side making a mistake, and that result is used.</li>
         </ul>
         <h3 data-i18n="s9-6">6. What is saved</h3>
-        <p data-i18n="s9-6-1">The game mode (which side the computer plays, and its level) is saved automatically like the theme and the language: in the settings file of the desktop version, in the browser for the web version. An unfinished game is still saved as its list of moves only (see 8. Rules tutorial, 4. What is saved) and nothing else; the next time you continue it, and when it is the computer's turn it starts thinking.</p>
+        <p data-i18n="s9-6-1">The game mode (which side the computer plays, and its level) is saved automatically like the theme and the language: in the settings file of the desktop version, in the browser for the web version. A game is still saved as its list of moves only (see 8. Rules tutorial, 4. What is saved) and nothing else; the next time you open the game, a game that is not over is continued and the computer starts thinking when it is its turn; a finished game is shown with its final position and can be reviewed (see 10. Reviewing a finished game).</p>
+    </section>
+
+    <section>
+        <h2 data-i18n="s10">10. Reviewing a finished game</h2>
+        <p data-i18n="s10-0">After a game is over you can look through it step by step: at each step the board shows the position after that step, with the move a player chose drawn as a double ring and it and the chain reaction it caused tinted amber (see 2. Marks on the screen). A finished game is not deleted: close the game and open it again and it is still there, ready to be reviewed again.</p>
+        <h3 data-i18n="s10-1">1. How to start it and the review bar</h3>
+        <ul>
+            <li data-i18n="s10-1-1">After an ordinary game has ended there is, besides &ldquo;Rules tutorial&rdquo;, a small &ldquo;Review game&rdquo; button under the result; click it to start the review, from the empty board before the first move.</li>
+            <li data-i18n="s10-1-2">While you review, a review bar appears above the board, taking one row between the toolbar and the board just like the tutorial panel, and the board shrinks its cells to fit the space left: the title &ldquo;Review game&rdquo;, &ldquo;‹ Previous&rdquo;, the step &ldquo;Move n of total&rdquo;, &ldquo;Next ›&rdquo; and &ldquo;Back to the end&rdquo;. When it does not fit it wraps into lines, and in a narrow bar the title is left out.</li>
+            <li data-i18n="s10-1-3">At the start &ldquo;‹ Previous&rdquo; is unavailable, and at the last step &ldquo;Next ›&rdquo; is; &ldquo;Back to the end&rdquo; hides the review bar, the board and the result return to how they were, and the two small buttons under the result appear again.</li>
+            <li data-i18n="s10-1-4">While you review, clicking the board places nothing (that game is already over); rotating, theme, language and game mode work as usual, and the texts of the review bar follow a language change.</li>
+        </ul>
+        <h3 data-i18n="s10-2">2. What a step is</h3>
+        <ul>
+            <li data-i18n="s10-2-1">A step is one move a player chose (not a forced move placed automatically) together with the chain reaction it caused: at step k the board is the position after the first k steps, with the move of that step drawn as a double ring and its cell and the cells of its chain reaction tinted amber.</li>
+            <li data-i18n="s10-2-2">Step 0 is the empty board before any move; the last step is the last step of the game, and the board shows the final position.</li>
+            <li data-i18n="s10-2-3">The score and the side to move in the info panel follow the step shown: the score is the score at that time (two digits, as during a game); if the game was not over at that step it shows whose turn it was, and if it was (the last step) it shows the result.</li>
+            <li data-i18n="s10-2-4">Pieces, lines, advantage borders and the green frame all belong to the position after that step; nothing blinks and nothing is previewed.</li>
+        </ul>
+        <h3 data-i18n="s10-3">3. Stepping through</h3>
+        <table>
+            <tr>
+                <th data-i18n="r-head-action">Action</th>
+                <th data-i18n="r-head-how">How</th>
+            </tr>
+            <tr>
+                <td data-i18n="r-1">Review the game</td>
+                <td data-i18n="r-1-2">After an ordinary game has ended, click &ldquo;Review game&rdquo; under the result.</td>
+            </tr>
+            <tr>
+                <td data-i18n="r-2">Previous / next step</td>
+                <td data-i18n="r-2-2">Click &ldquo;‹ Previous&rdquo; or &ldquo;Next ›&rdquo; on the review bar, or press ← / →.</td>
+            </tr>
+            <tr>
+                <td data-i18n="r-3">To the start / the end</td>
+                <td data-i18n="r-3-2">Press Home / End.</td>
+            </tr>
+            <tr>
+                <td data-i18n="r-4">Back to the end</td>
+                <td data-i18n="r-4-2">Click &ldquo;Back to the end&rdquo; on the review bar, or press Esc.</td>
+            </tr>
+        </table>
+        <ul>
+            <li data-i18n="s10-3-1">Pressing <code>N</code> (new game) while you review starts a new game at once (this game is over already, so there is nothing to confirm): the review closes and the record of the previous game is replaced by the new one.</li>
+        </ul>
+        <h3 data-i18n="s10-4">4. What is saved</h3>
+        <ul>
+            <li data-i18n="s10-4-1">A finished game is not deleted: the moves saved after every move (see 6. Themes and settings) are the game, and they stay when it is over; the next time you open the game it shows the final position and the result, with &ldquo;Review game&rdquo; and &ldquo;Rules tutorial&rdquo; under it.</li>
+            <li data-i18n="s10-4-2">The step you have reached is saved too (0 is the start of the review, the empty board), after every step; the next time you open the game, it restores that game and goes on reviewing from there. A step beyond the game stops at the last step.</li>
+            <li data-i18n="s10-4-3">Going back to the end, or starting a new game, no longer records a step.</li>
+            <li data-i18n="s10-4-4">While the rules tutorial runs, the record of this game is left alone as before (see 8. Rules tutorial, 6).</li>
+        </ul>
     </section>
 
     <section>
