@@ -88,7 +88,7 @@
             </tr>
             <tr>
                 <td data-i18n="m-12">Red / blue double ring</td>
-                <td data-i18n="m-12-2">The last move a player chose (all the other pieces have one ring only).</td>
+                <td data-i18n="m-12-2">The last move a player chose; when the same side moves several times in a row, each of those moves (all the other pieces have one ring only, see 3 below).</td>
             </tr>
             <tr>
                 <td data-i18n="m-5">Thick red / blue line</td>
@@ -104,7 +104,7 @@
             </tr>
             <tr>
                 <td data-i18n="m-10">Amber fill</td>
-                <td data-i18n="m-10-2">The cells of the last move and of the chain reaction it caused; also used for the blocks and cells the rules tutorial points out (see 8. Rules tutorial).</td>
+                <td data-i18n="m-10-2">The cells of those moves and of the chain reactions they caused; also used for the blocks and cells the rules tutorial points out (see 8. Rules tutorial).</td>
             </tr>
             <tr>
                 <td data-i18n="m-13">Amber thick frame</td>
@@ -144,7 +144,7 @@
             <li>
                 <span data-i18n="l-3"><strong>Pieces and lines</strong>: Red's pieces are hollow red rings and Blue's hollow blue rings. Where three pieces of one colour form a line, a thick line is drawn: a horizontal one runs through the centres of the three pieces of that row, a vertical one through that column.</span>
                 <ul>
-                    <li data-i18n="l-3-2">The last move a player chose is drawn as a double ring (one ring inside the other), and its cell and the cells of the chain reaction it caused get an amber fill. A chosen move is a move that is not a forced move; it counts whoever made it (the computer's moves too). A forced move is a move that is the only legal one left and is placed automatically. With each new move the marks move to that move; they stay after the game is over and are gone only when a new game is started. A game you continue shows them in the same way; a position the tutorial prepares shows nothing until you have made a move there. A forced move that is still blinking has not been placed yet, so it does not count, and neither does the hover preview.</li>
+                    <li data-i18n="l-3-2">The last move a player chose is drawn as a double ring (one ring inside the other), and its cell and the cells of the chain reaction it caused get an amber fill. A chosen move is a move that is not a forced move; it counts whoever made it (the computer's moves too). A forced move is a move that is the only legal one left and is placed automatically. When the same side moves several times in a row, each of those moves is marked like this: a side makes a move, the chain reaction follows and it is that side's turn again, so each move it makes next gets the double ring and the fill as well; once the other side chooses a move, the earlier ones are no longer marked, only the new move. So most of the time only the last move is marked; when a side moves several times in a row, you can see which moves it made in a row. The marks stay after the game is over and are gone only when a new game is started. A game you continue shows them in the same way; a position the tutorial prepares shows nothing until you have made a move there. A forced move that is still blinking has not been placed yet, so it does not count, and neither does the hover preview.</li>
                 </ul>
             </li>
             <li data-i18n="l-4"><strong>Preview and blinking</strong>: translucent shapes are things that have not been placed yet (see below). A translucent advantage border is drawn over an erased background, so it looks like the opaque border dimmed. While a move blinks, it looks like a real piece when lit; in the dark phase everything it creates disappears with it: lines, ultimate pieces and advantage borders.</li>
@@ -319,7 +319,7 @@
         <h3 data-i18n="s8-3">3. Panel and highlight</h3>
         <ul>
             <li data-i18n="s8-3-1">The panel's title is the name of the situation being explained (&ldquo;Rules tutorial&rdquo; when there is no card); the text explains it; the buttons are stacked to the right of the text and stay in the same place (they do not move with the length of the text or the number of buttons). However narrow the window, the buttons never wrap; text that does not fit scrolls in the body. The text follows the interface language; you can switch it in the toolbar's language menu.</li>
-            <li data-i18n="s8-3-2"><strong>Highlight</strong> (amber): the cell to click gets a translucent fill with a thick frame inside it; the block being explained gets a translucent fill. When you click wrong, the cells and blocks concerned are highlighted as well. A cell that already carries the fill of the last move (see 2. Marks on the screen) gets both layers on top of each other, which makes the colour stronger.</li>
+            <li data-i18n="s8-3-2"><strong>Highlight</strong> (amber): the cell to click gets a translucent fill with a thick frame inside it; the block being explained gets a translucent fill. When you click wrong, the cells and blocks concerned are highlighted as well. A cell that already carries the fill of the marked moves (see 2. Marks on the screen) gets both layers on top of each other, which makes the colour stronger.</li>
             <li data-i18n="s8-3-3">While a card is shown, a forced move does not blink yet; after &ldquo;Continue&rdquo; it blinks and is placed as usual. Skipping a chain reaction, rotating, switching the theme and switching the language work as usual.</li>
             <li data-i18n="s8-3-4">While the tutorial fast-forwards, while a prepared position is only shown, and while a card is displayed, the mouse shows no hover preview: the panel says what to look at.</li>
             <li data-i18n="s8-3-5"><strong>When you click wrong</strong>: no piece is placed. The panel gives the reason (for example that the cell already has a piece, or whose last move was in which cell of its block, so which block you must play in now) and highlights the cells and blocks concerned; your next click brings the previous explanation back.</li>
@@ -362,7 +362,7 @@
         </table>
         <ul>
             <li data-i18n="s9-2-1"><strong>When it is the computer's turn</strong>, the info panel's &ldquo;Red to move&rdquo; or &ldquo;Blue to move&rdquo; gives way to the two lines &ldquo;Computer (Red) is thinking&hellip;&rdquo; or &ldquo;Computer (Blue) is thinking&hellip;&rdquo;, still in the colour of the side the computer plays; the usual text comes back once it has moved.</li>
-            <li data-i18n="s9-2-2"><strong>&ldquo;Is thinking&rdquo; shows for at least 0.5 seconds</strong>: even when the move is found quickly, you can see that the computer made a move.</li>
+            <li data-i18n="s9-2-2"><strong>The computer takes at least 1 second over a move</strong>: from the moment it is its turn until it places its piece, at least 1 second passes, so &ldquo;Is thinking&rdquo; shows at least that long and you can see that the computer made a move even when it is found quickly. When it moves several times in a row (with only forced moves placed automatically in between), there is time to see each of them. The times in the &ldquo;Levels of strength&rdquo; table below are the time it spends computing, without this second.</li>
             <li data-i18n="s9-2-3"><strong>While the computer thinks, you cannot place a piece</strong>: clicking does nothing, hovering shows no preview and the pointer is not a hand. Everything else works as usual: new game, rotate, theme, language, game mode.</li>
             <li data-i18n="s9-2-4"><strong>Forced moves as usual</strong>: when only one legal move is left, it blinks and is placed by itself, whoever's move it is; the computer is not involved.</li>
             <li data-i18n="s9-2-5"><strong>The final phase as usual</strong>: you click a cell of the ultimate block, and on its turn the computer picks a cell of the ultimate block too.</li>
@@ -434,7 +434,7 @@
 
     <section>
         <h2 data-i18n="s10">10. Reviewing a finished game</h2>
-        <p data-i18n="s10-0">After a game is over you can look through it step by step: at each step the board shows the position after that step, with the move a player chose drawn as a double ring and it and the chain reaction it caused tinted amber (see 2. Marks on the screen). A finished game is not deleted: close the game and open it again and it is still there, ready to be reviewed again.</p>
+        <p data-i18n="s10-0">After a game is over you can look through it step by step: at each step the board shows the position after that step, and the marks are the ones the game had when it got that far: the move a player chose is drawn as a double ring, it and the chain reaction it caused are tinted amber, and so is every earlier move in a row that the same side chose (see 2. Marks on the screen). A finished game is not deleted: close the game and open it again and it is still there, ready to be reviewed again.</p>
         <h3 data-i18n="s10-1">1. How to start it and the review bar</h3>
         <ul>
             <li data-i18n="s10-1-1">After an ordinary game has ended there is, besides &ldquo;Rules tutorial&rdquo;, a small &ldquo;Review game&rdquo; button under the result; click it to start the review, from the empty board before the first move.</li>
@@ -444,7 +444,7 @@
         </ul>
         <h3 data-i18n="s10-2">2. What a step is</h3>
         <ul>
-            <li data-i18n="s10-2-1">A step is one move a player chose (not a forced move placed automatically) together with the chain reaction it caused: at step k the board is the position after the first k steps, with the move of that step drawn as a double ring and its cell and the cells of its chain reaction tinted amber.</li>
+            <li data-i18n="s10-2-1">A step is one move a player chose (not a forced move placed automatically) together with the chain reaction it caused: at step k the board is the position after the first k steps, with the move of that step drawn as a double ring and its cell and the cells of its chain reaction tinted amber; every earlier move in a row that the same side chose is marked in the same way, as the game had it at that point.</li>
             <li data-i18n="s10-2-2">Step 0 is the empty board before any move; the last step is the last step of the game, and the board shows the final position.</li>
             <li data-i18n="s10-2-3">The score and the side to move in the info panel follow the step shown: the score is the score at that time (two digits, as during a game); if the game was not over at that step it shows whose turn it was, and if it was (the last step) it shows the result.</li>
             <li data-i18n="s10-2-4">Pieces, lines, advantage borders and the green frame all belong to the position after that step; nothing blinks and nothing is previewed.</li>
