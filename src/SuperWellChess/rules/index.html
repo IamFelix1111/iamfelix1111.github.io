@@ -23,7 +23,7 @@
 </header>
 <main>
     <h1 data-i18n="title">Rules</h1>
-    <p data-i18n="intro-1">This page holds only the rules: how pieces are placed, how points are scored and how the game is decided. How the board is drawn, the hover preview, automatic forced moves and chain reactions, and the controls are interface behaviour — see <a href="/SuperWellChess/interface/">Interface</a>.</p>
+    <p data-i18n="intro-1">This page holds only the rules: how pieces are placed, how points are scored, how the game is decided, and the results the rules make inevitable. How the board is drawn, how inevitable results are shown, the hover preview, automatic forced moves and chain reactions, and the controls are interface behaviour &mdash; see <a href="/SuperWellChess/interface/">Interface</a>.</p>
     <p data-i18n="intro-2" class="aside">The rules have no “forced move” and no “chain reaction”: when only one legal move is left, the rules only say that this is now the only place to play. Playing that move for you, and previewing the run of forced moves that follows, is done by the interface.</p>
 
     <section>
@@ -62,13 +62,14 @@
         <h2 data-i18n="s3">3. Advantage blocks</h2>
         <h3 data-i18n="s3-1">1. What an advantage block is</h3>
         <ul>
-            <li data-i18n="s3-1-1">One player already has a line in the block, and the other player can no longer make a line in it.</li>
-            <li data-i18n="s3-1-2">“Can no longer make a line” means: even if every empty cell of the block were filled with the other player's pieces, that player would still have no line. It comes to the same as this: the block is full, or the first player's pieces occupy at least one cell of every row and every column of the block.</li>
-            <li data-i18n="s3-1-3">If both players have a line, or neither does, the block is not an advantage block.</li>
+            <li data-i18n="s3-1-1">When the block is full, only one player has a line in it: the block is that player's advantage block.</li>
+            <li data-i18n="s3-1-2">If both players have a line, or neither does, the block is not an advantage block.</li>
+            <li data-i18n="s3-1-3"><strong>A certain advantage block</strong>: the block is not full yet, but it is already settled that once it is full it can only be one player's advantage block — that player already has a line in the block, and the other player can no longer make a line in it.</li>
+            <li data-i18n="s3-1-4">“Can no longer make a line” means: even if every empty cell of the block were filled with the other player's pieces, that player would still have no line. It comes to the same as this: the block is full, or the first player's pieces occupy at least one cell of every row and every column of the block.</li>
         </ul>
         <h3 data-i18n="s3-2">2. What an advantage block does</h3>
         <ul>
-            <li data-i18n="s3-2-1">The advantage takes effect as soon as it is decided, without waiting for the block to fill up: one ultimate piece of that player appears at once in the matching cell of the ultimate block.</li>
+            <li data-i18n="s3-2-1">A certain advantage block takes effect as soon as it is decided, without waiting for the block to fill up: one ultimate piece of that player appears at once in the matching cell of the ultimate block.</li>
             <li data-i18n="s3-2-2">If a new ultimate piece forms a line in the ultimate block, the line is marked and scored at once.</li>
             <li data-i18n="s3-2-3">While the block is not full yet, its remaining cells stay playable: the player with the advantage can still make more lines there and score, the other player can no longer make a line.</li>
         </ul>
@@ -129,6 +130,24 @@
             <li data-i18n="s6-3">Then they take turns in the empty cells of the ultimate block.</li>
             <li data-i18n="s6-4">When every cell is taken, the points are counted and the winner is decided.</li>
         </ol>
+    </section>
+
+    <section>
+        <h2 data-i18n="s7">7. Inevitable results</h2>
+        <ul>
+            <li data-i18n="s7-1"><strong>Definition</strong>: &ldquo;inevitable&rdquo; means a result that cannot change, whatever both players play from here on (even moves they know are bad). It is not an extra rule but a fact that follows from the rules above.</li>
+            <li>
+                <span data-i18n="s7-2"><strong>What it covers</strong>:</span>
+                <ul>
+                    <li data-i18n="s7-2-1">The result: at the end of the game it is bound to be one of the three: Red wins, Blue wins or a draw.</li>
+                    <li data-i18n="s7-2-2">Points: how many more points a player scores at least, or at most.</li>
+                    <li data-i18n="s7-2-3">Pieces: which player's piece a cell is bound to hold in the end, ultimate pieces in the ultimate block included.</li>
+                    <li data-i18n="s7-2-4">Advantage blocks: which player's advantage block a block is bound to become in the end. Before the block is full, a certain advantage block is a kind the rules show directly: that player has a line already and the other player can no longer make one.</li>
+                </ul>
+            </li>
+            <li data-i18n="s7-3"><strong>How it is settled</strong>: the rules only say what things are like now. To know which results are inevitable, every possible continuation of the position has to be played through to see whether they all end the same way.</li>
+            <li data-i18n="s7-4"><strong>What can be seen and what has to be worked out</strong>: certain advantage blocks, the ultimate pieces they create and the lines these form in the ultimate block can be read straight off the rules, at any time during a game; everything else has to be worked out, which can be done only while not much of the game is left (roughly while about 20 regular cells are still free at most).</li>
+        </ul>
     </section>
 
     <section>
