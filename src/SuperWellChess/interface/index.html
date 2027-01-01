@@ -40,7 +40,7 @@
         <tr>
             <th data-i18n="t-ui">Interface</th>
             <td data-i18n="t-ui-doc">this page</td>
-            <td data-i18n="t-ui-code"><code>src/chain.js</code>, <code>src/layout.js</code>, <code>src/render.js</code>, <code>src/i18n.js</code>, <code>src/tutorial.js</code>, <code>src/settings.js</code>, <code>src/app.js</code>, <code>src/index.html</code>, <code>src/styles.css</code>, <code>electron/</code></td>
+            <td data-i18n="t-ui-code"><code>src/chain.js</code>, <code>src/layout.js</code>, <code>src/render.js</code>, <code>src/theme.js</code>, <code>src/i18n.js</code>, <code>src/tutorial.js</code>, <code>src/settings.js</code>, <code>src/app.js</code>, <code>src/index.html</code>, <code>src/styles.css</code>, <code>electron/</code></td>
         </tr>
         <tr>
             <th data-i18n="t-ai">Computer</th>
@@ -237,8 +237,8 @@
                 <td data-i18n="c-1-2">Click an empty cell in a block you may play in.</td>
             </tr>
             <tr>
-                <td data-i18n="c-2">Skip a chain reaction</td>
-                <td data-i18n="c-2-2">Click anywhere while forced moves are being played.</td>
+                <td data-i18n="c-2">Skip the blinking</td>
+                <td data-i18n="c-2-2">Click anywhere while a forced move or the undo is blinking.</td>
             </tr>
             <tr>
                 <td data-i18n="c-3">New game</td>
@@ -275,7 +275,7 @@
         </table>
         <ul>
             <li data-i18n="c-n-1">Starting a new game while one is running asks for confirmation first; if you cancel, the game goes on and an interrupted forced move blinks again. A game that is already over (including while you are reviewing it) starts a new one without asking.</li>
-            <li data-i18n="c-n-7">Undo takes back the last move a player chose, together with its chain reaction and everything after it — against the computer, the computer's reply is taken back too. After the click, the doomed pieces, lines and advantage borders blink together first; once the blinking ends, the position rolls back and the rest of the change appears at once. The game goes on; a finished game is no longer over after an undo. The button is grey when there is nothing to take back or while the undo is running: no move placed yet (against the computer: none of yours), a chain reaction still being placed, the rules tutorial or a review running.</li>
+            <li data-i18n="c-n-7">Undo takes back the last move a player chose, together with its chain reaction and everything after it — against the computer, the computer's reply is taken back too. After the click, the doomed pieces, lines and advantage borders blink together first; click anywhere during the blinking to skip it and take the move back at once (that click does not count as a move); otherwise, once the blinking ends, the position rolls back and the rest of the change appears at once. The game goes on; a finished game is no longer over after an undo. The button is grey when there is nothing to take back or while the undo is running: no move placed yet (against the computer: none of yours), a chain reaction still being placed, the rules tutorial or a review running.</li>
             <li data-i18n="c-n-2">The shortcut keys do not work while Ctrl, Alt or the system key (&#8984; / Win) is held down.</li>
             <li data-i18n="c-n-3">Right-clicking on the page does not open the browser's menu.</li>
             <li data-i18n="c-n-4">While the tutorial runs, &ldquo;New game&rdquo; and <code>N</code> do nothing: that game is decided by the buttons on the tutorial panel. Rotate, theme, the language menu and the game mode menu work as usual.</li>
