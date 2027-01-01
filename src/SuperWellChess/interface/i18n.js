@@ -290,17 +290,17 @@ Object.assign(window.I18N, {
         'zh-tw': `<strong>資訊區</strong>：目前執子方（對局結束後是結果；勝負已定時執子方後面半透明地顯示結果）與雙方得分（後面是半透明的「+n」：必然還能再得的分），緊鄰終極宮格`
     },
     's1-4': {
-        'de': `<strong>Werkzeugleiste</strong>: Neues Spiel, Drehen, Sprache, Spielmodus, Design.`,
-        'en': `<strong>Toolbar</strong>: New game, Rotate, Language, Game mode, Theme.`,
-        'es': `<strong>Barra de herramientas</strong>: Partida nueva, Rotar, Idioma, Modo de juego, Tema.`,
-        'fr': `<strong>Barre d'outils</strong> : Nouvelle partie, Rotation, Langue, Mode de jeu, Thème.`,
-        'it': `<strong>Barra degli strumenti</strong>: Nuova partita, Ruotare, Lingua, Modalità di gioco, Tema.`,
-        'ja': `<strong>ツールバー</strong>：「新しい対局」「回転」「言語」「対局モード」「テーマ」があります。`,
-        'ko': `<strong>도구 모음</strong>: 새 게임, 위치 바꾸기, 언어 메뉴, 대국 방식 메뉴, 테마`,
-        'pt': `<strong>Barra de ferramentas</strong>: Novo jogo, Girar, Idioma, Modo de jogo, Tema.`,
-        'ru': `<strong>Панель инструментов</strong>: &laquo;Новая партия&raquo;, &laquo;Переместить&raquo;, меню языка, меню режима игры, &laquo;Тема&raquo;.`,
-        'zh-cn': `<strong>工具栏</strong>：重新开始、旋转、语言菜单、对局方式菜单、主题`,
-        'zh-tw': `<strong>工具列</strong>：重新開始、旋轉、語言選單、對局方式選單、主題`
+        'de': `<strong>Werkzeugleiste</strong>: Neues Spiel, Drehen, Rückgängig, Sprache, Spielmodus, Design.`,
+        'en': `<strong>Toolbar</strong>: New game, Rotate, Undo, Language, Game mode, Theme.`,
+        'es': `<strong>Barra de herramientas</strong>: Partida nueva, Rotar, Deshacer, Idioma, Modo de juego, Tema.`,
+        'fr': `<strong>Barre d'outils</strong> : Nouvelle partie, Rotation, Annuler, Langue, Mode de jeu, Thème.`,
+        'it': `<strong>Barra degli strumenti</strong>: Nuova partita, Ruotare, Annulla, Lingua, Modalità di gioco, Tema.`,
+        'ja': `<strong>ツールバー</strong>：「新しい対局」「回転」「取り消す」「言語」「対局モード」「テーマ」があります。`,
+        'ko': `<strong>도구 모음</strong>: 새 게임, 위치 바꾸기, 무르기, 언어 메뉴, 대국 방식 메뉴, 테마`,
+        'pt': `<strong>Barra de ferramentas</strong>: Novo jogo, Girar, Desfazer, Idioma, Modo de jogo, Tema.`,
+        'ru': `<strong>Панель инструментов</strong>: &laquo;Новая партия&raquo;, &laquo;Переместить&raquo;, &laquo;Отменить&raquo;, меню языка, меню режима игры, &laquo;Тема&raquo;.`,
+        'zh-cn': `<strong>工具栏</strong>：重新开始、旋转、悔棋、语言菜单、对局方式菜单、主题`,
+        'zh-tw': `<strong>工具列</strong>：重新開始、旋轉、悔棋、語言選單、對局方式選單、主題`
     },
     's1-7': {
         'de': `<strong>Panel der Regelanleitung</strong>: Es wird nur angezeigt, solange die Regelanleitung läuft, und nimmt eine Zeile unter der Werkzeugleiste und über dem Brett ein (siehe 8. Regelanleitung). Seine Höhe ist fest (in einem niedrigen Fenster etwas geringer); Text, der nicht hineinpasst, wird im Panel gescrollt. Das Brett berechnet seine Zellgröße aus dem Platz, der übrig bleibt (die Zellen dürfen kleiner werden als sonst, damit das Brett immer hineinpasst); das Fenster der Desktop-Version behält seine Größe. Endet die Anleitung, verschwindet das Panel, und das Brett nimmt wieder seine volle Größe ein.`,
@@ -342,17 +342,17 @@ Object.assign(window.I18N, {
         'zh-tw': `<strong>格子大小</strong>：隨視窗大小自動調整。旋轉時格子大小保持不變，視窗隨之調整形狀，調整期間畫面暫時隱藏，免得看到版面跳動；螢幕放不下新形狀時（例如橫向的 60 格視窗轉成直向），視窗貼滿工作區，格子相應縮小`
     },
     's1-6': {
-        'de': `<strong>Schmale Fenster</strong> (die Mindestbreite der Desktop-Version, Smartphones): Beide Menüs zeigen nur ihre Symbole (beim Spielmodusmenü bleibt der kleine Punkt erhalten, der anzeigt, welche Seite der Computer spielt), und die Schaltflächen bekommen einen etwas engeren Abstand und eine etwas kleinere Schrift, damit die Schaltflächen in jeder Sprache Platz haben und nie umbrechen.`,
-        'en': `<strong>Narrow windows</strong> (the desktop version's minimum width, phones): both menus show only their icons (the game mode menu keeps the small dot that says which side the computer plays), and the buttons get slightly tighter spacing and a slightly smaller font, so that in every language the buttons fit and never wrap.`,
-        'es': `<strong>Ventanas estrechas</strong> (la anchura mínima de la versión de escritorio, los teléfonos): los dos menús muestran solo sus iconos (el menú de modo de juego conserva el pequeño punto que indica con qué bando juega el ordenador) y los botones pasan a tener un espaciado ligeramente más ajustado y una fuente ligeramente más pequeña, de modo que en todos los idiomas los botones caben y su texto nunca se parte en varias líneas.`,
-        'fr': `<strong>Fenêtres étroites</strong> (la largeur minimale de la version de bureau, les téléphones) : les deux menus n'affichent que leurs icônes (le menu de mode de jeu garde le petit rond qui indique le camp joué par l'ordinateur), et les boutons ont un espacement légèrement plus serré et une police légèrement plus petite, afin que, dans toutes les langues, les boutons tiennent et ne passent jamais à la ligne.`,
-        'it': `<strong>Finestre strette</strong> (la larghezza minima della versione desktop, i telefoni): entrambi i menu mostrano solo le loro icone (il menu della modalità di gioco mantiene il puntino che indica con quale colore gioca il computer), e i pulsanti hanno una spaziatura leggermente più stretta e un carattere leggermente più piccolo, così che in ogni lingua i pulsanti ci stiano e non andino mai a capo.`,
-        'ja': `<strong>狭いウィンドウ</strong>（デスクトップ版の最小幅、スマートフォン）：どちらのメニューにもアイコンだけが表示され（対局モードメニューには、コンピュータがどちら側を担当しているかを示す小さな丸が残ります）、ボタンの間隔が少し狭くなり、文字も少し小さくなります。こうして、どの言語でもボタンが収まり、折り返されることはありません。`,
-        'ko': `<strong>좁은 창</strong>(데스크톱 버전의 최소 너비, 휴대전화): 두 메뉴에는 아이콘만 표시되고(대국 방식 메뉴에는 컴퓨터가 어느 쪽을 맡는지 나타내는 작은 점이 그대로 남습니다), 버튼의 간격은 조금 더 좁아지며 글꼴 크기도 조금 더 작아져서 어느 언어에서든 버튼이 자리에 맞게 들어가고 줄바꿈되지 않습니다.`,
-        'pt': `<strong>Janelas estreitas</strong> (a largura mínima da versão de área de trabalho, celulares): os dois menus mostram apenas seus ícones (o menu de modo de jogo mantém o pequeno ponto que indica com qual lado o computador joga), e os botões ficam com um espaçamento um pouco mais fechado e uma fonte um pouco menor, para que, em todos os idiomas, os botões caibam e nunca quebrem de linha.`,
-        'ru': `<strong>Узкие окна</strong> (минимальная ширина окна настольной версии, телефоны): оба меню показывают только свои значки (у меню режима игры остаётся маленькая точка, показывающая, за какую сторону играет компьютер), а расстояние между кнопками становится чуть меньше и шрифт &mdash; чуть мельче, чтобы на любом языке кнопки помещались и надписи на них никогда не переносились на новую строку.`,
-        'zh-cn': `<strong>窗口窄时</strong>（桌面版的最小宽度、手机）：两个菜单只显示图标（对局方式菜单还留着表示电脑执哪一方的小圆点），按钮的间距和字号略微收紧，保证每种语言的按钮都放得下、不折行`,
-        'zh-tw': `<strong>視窗較窄時</strong>（桌面版的最小寬度、手機）：兩個選單只顯示圖示（對局方式選單還留著表示電腦執哪一方的小圓點），按鈕的間距與字級略微收緊，確保每種語言的按鈕都放得下、不換行`
+        'de': `<strong>Schmale Fenster</strong> (die Mindestbreite der Desktop-Version, Smartphones): Beide Menüs zeigen nur ihre Symbole (beim Spielmodusmenü bleibt der kleine Punkt erhalten, der anzeigt, welche Seite der Computer spielt), und die Schaltflächen bekommen einen etwas engeren Abstand und eine etwas kleinere Schrift, und in der schmalsten Stufe zeigt die Schaltfläche &bdquo;Rückgängig&ldquo; nur ihr Symbol, damit die Schaltflächen in jeder Sprache Platz haben und nie umbrechen.`,
+        'en': `<strong>Narrow windows</strong> (the desktop version's minimum width, phones): both menus show only their icons (the game mode menu keeps the small dot that says which side the computer plays), and the buttons get slightly tighter spacing and a slightly smaller font, and in the narrowest tier the Undo button shows only its icon, so that in every language the buttons fit and never wrap.`,
+        'es': `<strong>Ventanas estrechas</strong> (la anchura mínima de la versión de escritorio, los teléfonos): los dos menús muestran solo sus iconos (el menú de modo de juego conserva el pequeño punto que indica con qué bando juega el ordenador) y los botones pasan a tener un espaciado ligeramente más ajustado y una fuente ligeramente más pequeña, y en el escalón más estrecho el botón &laquo;Deshacer&raquo; muestra solo su icono, de modo que en todos los idiomas los botones caben y su texto nunca se parte en varias líneas.`,
+        'fr': `<strong>Fenêtres étroites</strong> (la largeur minimale de la version de bureau, les téléphones) : les deux menus n'affichent que leurs icônes (le menu de mode de jeu garde le petit rond qui indique le camp joué par l'ordinateur), et les boutons ont un espacement légèrement plus serré et une police légèrement plus petite, et dans le palier le plus étroit le bouton &laquo; Annuler &raquo; n'affiche que son icône, afin que, dans toutes les langues, les boutons tiennent et ne passent jamais à la ligne.`,
+        'it': `<strong>Finestre strette</strong> (la larghezza minima della versione desktop, i telefoni): entrambi i menu mostrano solo le loro icone (il menu della modalità di gioco mantiene il puntino che indica con quale colore gioca il computer), e i pulsanti hanno una spaziatura leggermente più stretta e un carattere leggermente più piccolo, e nella fascia più stretta il pulsante &ldquo;Annulla&rdquo; mostra solo la sua icona, così che in ogni lingua i pulsanti ci stiano e non andino mai a capo.`,
+        'ja': `<strong>狭いウィンドウ</strong>（デスクトップ版の最小幅、スマートフォン）：どちらのメニューにもアイコンだけが表示され（対局モードメニューには、コンピュータがどちら側を担当しているかを示す小さな丸が残ります）、ボタンの間隔が少し狭くなり、文字も少し小さくなります。いちばん狭い段階では、「取り消す」ボタンにはアイコンだけが表示されます。こうして、どの言語でもボタンが収まり、折り返されることはありません。`,
+        'ko': `<strong>좁은 창</strong>(데스크톱 버전의 최소 너비, 휴대전화): 두 메뉴에는 아이콘만 표시되고(대국 방식 메뉴에는 컴퓨터가 어느 쪽을 맡는지 나타내는 작은 점이 그대로 남습니다), 버튼의 간격은 조금 더 좁아지며 글꼴 크기도 조금 더 작아지고, 가장 좁은 단계에서는 &lsquo;무르기&rsquo; 버튼이 아이콘만 표시되어서, 어느 언어에서든 버튼이 자리에 맞게 들어가고 줄바꿈되지 않습니다.`,
+        'pt': `<strong>Janelas estreitas</strong> (a largura mínima da versão de área de trabalho, celulares): os dois menus mostram apenas seus ícones (o menu de modo de jogo mantém o pequeno ponto que indica com qual lado o computador joga), os botões ficam com um espaçamento um pouco mais fechado e uma fonte um pouco menor, e na faixa mais estreita o botão &ldquo;Desfazer&rdquo; mostra apenas seu ícone, para que, em todos os idiomas, os botões caibam e nunca quebrem de linha.`,
+        'ru': `<strong>Узкие окна</strong> (минимальная ширина окна настольной версии, телефоны): оба меню показывают только свои значки (у меню режима игры остаётся маленькая точка, показывающая, за какую сторону играет компьютер), расстояние между кнопками становится чуть меньше и шрифт &mdash; чуть мельче, а в самой узкой ступени кнопка &laquo;Отменить&raquo; показывает только свой значок, чтобы на любом языке кнопки помещались и надписи на них никогда не переносились на новую строку.`,
+        'zh-cn': `<strong>窗口窄时</strong>（桌面版的最小宽度、手机）：两个菜单只显示图标（对局方式菜单还留着表示电脑执哪一方的小圆点），按钮的间距和字号略微收紧，最窄的一档里「悔棋」只显示图标（提示里仍有文字说明），保证每种语言的按钮都放得下、不折行`,
+        'zh-tw': `<strong>視窗窄時</strong>（桌面版的最小寬度、手機）：兩個選單只顯示圖示（對局方式選單還留著表示電腦執哪一方的小圓點），按鈕的間距和字號略微收緊，最窄的一檔裡「悔棋」只顯示圖示（提示裡仍有文字說明），保證每種語言的按鈕都放得下、不折行`
     },
     's2': {
         'de': `2. Markierungen auf dem Bildschirm`,
@@ -550,30 +550,30 @@ Object.assign(window.I18N, {
         'zh-tw': `連成一線的三子。半透明的是必然的線：這三格最後一定是同一方的子`
     },
     'm-6': {
-        'de': `Halbtransparente Ringe, Linien und Ränder`,
-        'en': `Translucent rings, lines and borders`,
-        'es': `Anillos, líneas y bordes semitransparentes`,
-        'fr': `Ronds, lignes et bordures translucides`,
-        'it': `Cerchi, linee e bordi in trasparenza`,
-        'ja': `半透明の輪・線・枠`,
-        'ko': `반투명한 원, 선, 테두리`,
-        'pt': `Círculos, linhas e bordas translúcidos`,
-        'ru': `Полупрозрачные кольца, линии и обводки`,
-        'zh-cn': `半透明的圈、线、边框`,
-        'zh-tw': `半透明的圈、線、邊框`
+        'de': `Halbtransparente Ringe, Linien, Ränder und grüner Rahmen`,
+        'en': `Translucent rings, lines, borders and green frame`,
+        'es': `Anillos, líneas, bordes y marco verde semitransparentes`,
+        'fr': `Ronds, lignes, bordures et cadre vert translucides`,
+        'it': `Cerchi, linee, bordi e cornice verde in trasparenza`,
+        'ja': `半透明の輪・線・枠・緑の枠`,
+        'ko': `반투명한 원, 선, 테두리, 초록 테두리`,
+        'pt': `Círculos, linhas, bordas e moldura verde translúcidos`,
+        'ru': `Полупрозрачные кольца, линии, обводки и зелёная рамка`,
+        'zh-cn': `半透明的圈、线、边框、绿框`,
+        'zh-tw': `半透明的圈、線、邊框、綠框`
     },
     'm-6-2': {
-        'de': `Die Vorschau beim Überfahren mit dem Mauszeiger, mit 55% Deckkraft; unausweichliche Ergebnisse mit 40% Deckkraft.`,
-        'en': `The hover preview, at 55% opacity; inevitable results, at 40% opacity.`,
-        'es': `La previsualización al pasar el puntero, con una opacidad del 55%; los resultados inevitables, con una opacidad del 40%.`,
-        'fr': `L'aperçu au survol, à 55 % d'opacité ; les résultats inéluctables, à 40 % d'opacité.`,
-        'it': `L'anteprima al passaggio del puntatore, con opacità al 55%; i risultati inevitabili, con opacità al 40%.`,
-        'ja': `カーソルを合わせたときの先読み表示（不透明度 55%）と、必然の結果（不透明度 40%）です。`,
-        'ko': `마우스를 올렸을 때의 미리 보기는 불투명도 55%, 필연적인 결과는 불투명도 40%입니다.`,
-        'pt': `A pré-visualização ao pairar o ponteiro, com 55% de opacidade; os resultados inevitáveis, com 40% de opacidade.`,
-        'ru': `Предпросмотр при наведении, непрозрачность 55%; неизбежные результаты, непрозрачность 40%.`,
-        'zh-cn': `悬停预览，不透明度 55%；必然的结果，不透明度 40%`,
-        'zh-tw': `懸停預覽，不透明度 55%；必然的結果，不透明度 40%`
+        'de': `Die Vorschau beim Überfahren mit dem Mauszeiger, mit 55% Deckkraft. Ringe, Linien und Ränder können auch unausweichliche Ergebnisse sein (40% Deckkraft, siehe 11. Unausweichliche Ergebnisse); den grünen Rahmen gibt es nur in der Vorschau beim Überfahren mit dem Mauszeiger.`,
+        'en': `The hover preview, at 55% opacity. Rings, lines and borders can also be inevitable results (40% opacity, see 11. Inevitable results); the green frame appears only in the hover preview.`,
+        'es': `La previsualización al pasar el puntero, con una opacidad del 55%. Los anillos, las líneas y los bordes también pueden ser resultados inevitables (con una opacidad del 40%, véase 11. Resultados inevitables); el marco verde aparece solo en la previsualización al pasar el puntero.`,
+        'fr': `L'aperçu au survol, à 55 % d'opacité. Les ronds, les lignes et les bordures peuvent aussi être des résultats inéluctables (40 % d'opacité, voir 11. Résultats inéluctables) ; le cadre vert n'apparaît que dans l'aperçu au survol.`,
+        'it': `L'anteprima al passaggio del puntatore, con opacità al 55%. Cerchi, linee e bordi possono essere anche risultati inevitabili (opacità al 40%, vedi 11. Risultati inevitabili); la cornice verde compare solo nell'anteprima al passaggio del puntatore.`,
+        'ja': `先読み表示で、不透明度は 55% です。輪・線・枠は必然の結果にもなります（不透明度 40%、「11. 必然の結果」を参照）。緑の枠は先読み表示にだけ現れます。`,
+        'ko': `마우스를 올렸을 때의 미리 보기이며 불투명도는 55%입니다. 원, 선, 테두리는 필연적인 결과일 수도 있습니다(불투명도 40%, 11. 필연적인 결과 참고). 초록 테두리는 마우스를 올렸을 때의 미리 보기에만 나타납니다.`,
+        'pt': `A pré-visualização ao pairar o ponteiro, com 55% de opacidade. Círculos, linhas e bordas também podem ser resultados inevitáveis (40% de opacidade, veja 11. Resultados inevitáveis); a moldura verde aparece apenas na pré-visualização ao pairar o ponteiro.`,
+        'ru': `Предпросмотр при наведении, непрозрачность 55%. Кольца, линии и обводки могут быть и неизбежными результатами (непрозрачность 40%, см. раздел 11. Неизбежные результаты); зелёная рамка появляется только в предпросмотре при наведении.`,
+        'zh-cn': `悬停预览，不透明度 55%。其中圈、线、边框也有必然的结果（不透明度 40%，见&ldquo;十一、必然的结果&rdquo;），绿框只有悬停预览`,
+        'zh-tw': `懸停預覽，不透明度 55%。其中圈、線、邊框也有必然的結果（不透明度 40%，見「十一、必然的結果」），綠框只有懸停預覽`
     },
     'm-7': {
         'de': `Blinkender Stein`,
@@ -679,6 +679,32 @@ Object.assign(window.I18N, {
         'zh-cn': `双方当前的得分，只算已经落实的`,
         'zh-tw': `雙方目前的得分，只算已經落實的`
     },
+    'm-8-3': {
+        'de': `Rot: 03 −1`,
+        'en': `Red: 03 &minus;1`,
+        'es': `Rojo: 03 −1`,
+        'fr': `Rouge : 03 −1`,
+        'it': `Rosso: 03 −1`,
+        'ja': `赤：03 −1`,
+        'ko': `빨강: 03 −1`,
+        'pt': `Vermelho: 03 −1`,
+        'ru': `Красные: 03 −1`,
+        'zh-cn': `红: 03 −1`,
+        'zh-tw': `紅: 03 −1`
+    },
+    'm-8-4': {
+        'de': `Ruht der Mauszeiger auf der Schaltfläche &bdquo;Rückgängig&ldquo;, sagt ein halbtransparentes &bdquo;−1&ldquo; hinter der Punktzahl, wie viele Punkte diese Seite verlieren würde, wenn der Zug zurückgenommen wird (siehe 2.5).`,
+        'en': `While the mouse rests on the Undo button, a translucent &ldquo;&minus;1&rdquo; after the score says how many points this side would lose if the move were taken back (see 2.5).`,
+        'es': `Cuando mantienes el puntero sobre el botón &laquo;Deshacer&raquo;, el &laquo;−1&raquo; semitransparente que aparece después de la puntuación indica cuántos puntos perdería ese bando si se retirara el movimiento (véase 2.5).`,
+        'fr': `Quand la souris reste posée sur le bouton &laquo; Annuler &raquo;, le &laquo; −1 &raquo; translucide après le score indique combien de points ce camp perdrait si le coup était repris (voir 2.5).`,
+        'it': `Quando il puntatore si ferma sul pulsante &ldquo;Annulla&rdquo;, un &ldquo;−1&rdquo; in trasparenza dopo il punteggio dice quanti punti perderebbe quella parte se la mossa venisse ritirata (vedi 2.5).`,
+        'ja': `マウスを「取り消す」ボタンの上に置いている間、得点の後ろの半透明の「−1」は、この手を取り消したときにこの側が失う得点です（2.5 を参照）。`,
+        'ko': `&lsquo;무르기&rsquo; 버튼에 마우스를 올려 두면 점수 뒤에 반투명하게 표시되는 &lsquo;−1&rsquo;은 이 수를 무르면 그쪽이 잃게 되는 점수입니다(2.5 참고).`,
+        'pt': `Enquanto o ponteiro fica sobre o botão &ldquo;Desfazer&rdquo;, um &ldquo;−1&rdquo; translúcido depois da pontuação diz quantos pontos esse lado perderia se a jogada fosse retirada (veja 2.5).`,
+        'ru': `Когда указатель мыши стоит на кнопке &laquo;Отменить&raquo;, полупрозрачное &laquo;−1&raquo; после счёта показывает, сколько очков потеряет эта сторона, если этот ход будет возвращён (см. 2.5).`,
+        'zh-cn': `鼠标悬停在「悔棋」按钮上时，得分后面半透明的&ldquo;−1&rdquo;是这一手撤掉之后这一方要失掉的分（见&ldquo;二、画面上的标记&rdquo;的 5）`,
+        'zh-tw': `滑鼠懸停在「悔棋」按鈕上時，得分後面半透明的「−1」是這一手撤掉之後這一方要失掉的分（見「二、畫面上的標記」的 5）`
+    },
     'm-14': {
         'de': `Rot: 03 +2`,
         'en': `Red: 03 +2`,
@@ -756,6 +782,58 @@ Object.assign(window.I18N, {
         'ru': `Полупрозрачный результат после надписи об очереди хода &mdash; это неизбежный результат: он уже не может измениться, но партия ещё не окончена.`,
         'zh-cn': `执子方后面半透明的是必然的结果：胜负已经不会变，对局还没有结束`,
         'zh-tw': `執子方後面半透明的是必然的結果：勝負已經不會變，對局還沒有結束`
+    },
+    'm-16': {
+        'de': `Rot am Zug &rightarrow; Blau`,
+        'en': `Red to move &rightarrow; Blue`,
+        'es': `Turno de las rojas &rightarrow; azules`,
+        'fr': `Rouge a le trait &rightarrow; Bleu`,
+        'it': `Turno del rosso &rightarrow; blu`,
+        'ja': `赤の手番 &rightarrow; 青`,
+        'ko': `빨강 차례 &rightarrow; 파랑`,
+        'pt': `Turno do vermelho &rightarrow; azul`,
+        'ru': `Ход красных &rightarrow; Синие`,
+        'zh-cn': `红方执子 &rightarrow; 蓝方`,
+        'zh-tw': `紅方執子 &rightarrow; 藍方`
+    },
+    'm-16-2': {
+        'de': `Ruht der Mauszeiger auf einer erlaubten Zelle, ist das halbtransparente &bdquo;&rightarrow; Blau&ldquo; neben der Farbe am Zug die Seite, die am Zug ist, sobald dieser Zug und seine Kettenreaktion gesetzt sind (es kann in derselben Zeile stehen wie das unausweichliche Ergebnis); ruht der Mauszeiger auf der Schaltfläche &bdquo;Rückgängig&ldquo;, ist es die Seite, die nach dem Zurücknehmen am Zug ist.`,
+        'en': `While the mouse rests on a cell you may play in, the translucent &ldquo;&rightarrow; Blue&rdquo; after the side to move is the side whose turn it is once this move and its chain reaction have landed (it can share the line with the inevitable result); while the mouse rests on the Undo button, it is the side whose turn it is after the undo.`,
+        'es': `Cuando mantienes el puntero sobre una casilla en la que puedes jugar, el &laquo;&rightarrow; azules&raquo; semitransparente que aparece después de quién tiene el turno es el bando al que le toca una vez que este movimiento y su reacción en cadena se han colocado (puede compartir línea con el resultado inevitable); cuando mantienes el puntero sobre el botón &laquo;Deshacer&raquo;, es el bando al que le toca después de deshacer.`,
+        'fr': `Quand la souris reste posée sur une case jouable, le &laquo; &rightarrow; Bleu &raquo; translucide à la suite du trait est le camp dont ce sera le tour une fois ce coup et sa réaction en chaîne posés (il peut être sur la même ligne que le résultat inéluctable) ; quand la souris reste posée sur le bouton &laquo; Annuler &raquo;, c'est le camp dont ce sera le tour après l'annulation.`,
+        'it': `Quando il puntatore si ferma su una casella in cui puoi giocare, il &ldquo;&rightarrow; blu&rdquo; in trasparenza dopo chi è di turno è la parte di cui sarà il turno una volta posata questa mossa insieme alla reazione a catena che provoca (può stare sulla stessa riga del risultato inevitabile); quando il puntatore si ferma sul pulsante &ldquo;Annulla&rdquo;, è la parte di cui sarà il turno dopo l'annullamento.`,
+        'ja': `マウスを打てるマスの上に置いている間、手番の後ろの半透明の「&rightarrow; 青」は、この一手と連鎖反応が打ち終わったあとに手番になる側です（必然の結果と同じ行に並ぶこともあります）。マウスを「取り消す」ボタンの上に置いている間は、取り消しのあとに手番になる側です。`,
+        'ko': `둘 수 있는 칸에 마우스를 올리면 차례인 쪽 뒤에 반투명하게 표시되는 &lsquo;&rightarrow; 파랑&rsquo;은 이 수와 연쇄 반응이 모두 놓인 뒤 차례인 쪽입니다(필연적인 결과와 같은 줄에 표시될 수도 있습니다). &lsquo;무르기&rsquo; 버튼에 마우스를 올려 두면 무른 뒤 차례인 쪽입니다.`,
+        'pt': `Enquanto o ponteiro fica sobre uma casa em que você pode jogar, o &ldquo;&rightarrow; azul&rdquo; translúcido depois do texto do turno é o lado de quem será a vez assim que esta jogada e a reação em cadeia que ela provoca tiverem sido feitas (pode ficar na mesma linha que o resultado inevitável); enquanto o ponteiro fica sobre o botão &ldquo;Desfazer&rdquo;, é o lado de quem será a vez depois do desfazer.`,
+        'ru': `Когда указатель мыши стоит на клетке, в которой можно ходить, полупрозрачное &laquo;&rightarrow; Синие&raquo; после надписи об очереди хода &mdash; это сторона, чья очередь наступит, когда этот ход и его цепная реакция будут сделаны (оно может стоять в одной строке с неизбежным результатом); когда указатель мыши стоит на кнопке &laquo;Отменить&raquo;, это сторона, чья очередь наступит после отмены.`,
+        'zh-cn': `鼠标悬停在一个可以落的格子上时，执子方旁边半透明的&ldquo;&rightarrow; 蓝方&rdquo;是这一步连同连锁反应落完之后轮到的一方（可以与必然的结果排在同一行）；悬停在「悔棋」按钮上时是悔棋之后轮到的一方`,
+        'zh-tw': `滑鼠懸停在一個可以落的格子上時，執子方旁邊半透明的「&rightarrow; 藍方」是這一步連同連鎖反應落完之後輪到的一方（可以與必然的結果排在同一行）；懸停在「悔棋」按鈕上時是悔棋之後輪到的一方`
+    },
+    'm-17': {
+        'de': `Halbtransparente Steine, Linien, Ränder, Füllungen, grüner Rahmen, Doppelring`,
+        'en': `Translucent pieces, lines, borders, fills, green frame, double ring`,
+        'es': `Piezas, líneas, bordes, rellenos, marco verde y anillo doble semitransparentes`,
+        'fr': `Pions, lignes, bordures, fonds, cadre vert et rond double translucides`,
+        'it': `Gettoni, linee, bordi, riempimenti, cornice verde, cerchio doppio in trasparenza`,
+        'ja': `半透明の駒・線・枠・塗り・緑の枠・二重の輪`,
+        'ko': `반투명한 말, 선, 테두리, 바탕색, 초록 테두리, 이중 원`,
+        'pt': `Peças, linhas, bordas, preenchimentos, moldura verde e círculo duplo translúcidos`,
+        'ru': `Полупрозрачные фишки, линии, обводки, заливки, зелёная рамка, двойное кольцо`,
+        'zh-cn': `半透明的子、连线、边框、底色、绿框、双环`,
+        'zh-tw': `半透明的子、連線、邊框、底色、綠框、雙環`
+    },
+    'm-17-2': {
+        'de': `Die Vorschau des Zurücknehmens: Ruht der Mauszeiger auf der Schaltfläche &bdquo;Rückgängig&ldquo;, verblasst, was das Zurücknehmen beseitigen würde, und wie es danach aussehen wird, wird halbtransparent angezeigt (siehe 2.5).`,
+        'en': `The undo preview: while the mouse rests on the Undo button, what the undo would do away with fades, and what it will be then is shown translucent (see 2.5).`,
+        'es': `La previsualización al deshacer: cuando mantienes el puntero sobre el botón &laquo;Deshacer&raquo;, lo que se va a quitar se atenúa y lo que habrá entonces se muestra semitransparente (véase 2.5).`,
+        'fr': `L'aperçu de l'annulation : quand la souris reste posée sur le bouton &laquo; Annuler &raquo;, ce que l'annulation fera disparaître s'estompe, et ce à quoi le plateau ressemblera alors s'affiche en transparence (voir 2.5).`,
+        'it': `L'anteprima dell'annullamento: quando il puntatore si ferma sul pulsante &ldquo;Annulla&rdquo;, ciò che l'annullamento farebbe sparire sbiadisce, e come sarà allora viene mostrato in trasparenza (vedi 2.5).`,
+        'ja': `取り消しの先読み表示：マウスを「取り消す」ボタンの上に置いている間、取り消しで消えることになるものは薄くなり、取り消したあとの姿が半透明で表示されます（2.5 を参照）。`,
+        'ko': `무르기 미리 보기: &lsquo;무르기&rsquo; 버튼에 마우스를 올려 두면 없어지게 될 내용이 옅어지고 무른 뒤의 모습이 반투명하게 표시됩니다(2.5 참고).`,
+        'pt': `A pré-visualização do desfazer: enquanto o ponteiro fica sobre o botão &ldquo;Desfazer&rdquo;, o que o desfazer eliminaria esmaece, e como o tabuleiro ficará então é mostrado em translúcido (veja 2.5).`,
+        'ru': `Предпросмотр отмены: когда указатель мыши стоит на кнопке &laquo;Отменить&raquo;, то, что исчезнет после отмены, бледнеет, а то, что будет тогда, показывается полупрозрачным (см. 2.5).`,
+        'zh-cn': `悔棋的预览：鼠标悬停在「悔棋」按钮上时，将失效的内容按预览的不透明度变淡；还有预览的绿框、最后一颗子的半透明双环、得分后面的&ldquo;−n&rdquo;（见下文 5）`,
+        'zh-tw': `悔棋的預覽：滑鼠懸停在「悔棋」按鈕上時，將失效的內容按預覽的不透明度變淡；還有預覽的綠框、最後一顆子的半透明雙環、得分後面的「−n」（見下文 5）`
     },
     'm-11': {
         'de': `Computer (Rot) denkt nach &hellip; / Computer (Blau) denkt nach &hellip;`,
@@ -848,6 +926,19 @@ Object.assign(window.I18N, {
         'zh-cn': `开局第一手之前、对局结束后不画绿框`,
         'zh-tw': `開局第一手之前、對局結束後不畫綠框`
     },
+    'l-1-4-2': {
+        'de': `Ruht der Mauszeiger auf einer erlaubten Zelle, bekommt der Block, in dem ein Zug erlaubt sein wird, sobald dieser Zug und die Kettenreaktion, die er auslöst, gesetzt sind (oder das ganze Brett), einen zweiten, halbtransparenten grünen Rahmen; der jetzige grüne Rahmen bleibt, und wo die beiden zusammenfallen, wird kein zweiter gezeichnet.`,
+        'en': `While the mouse rests on a cell you may play in, the block where a move will be allowed once this move and the chain reaction it causes have landed (or the whole board) gets a second, translucent green frame; the current green frame stays, and where the two coincide no second one is drawn.`,
+        'es': `Cuando mantienes el puntero sobre una casilla en la que puedes jugar, el bloque en el que se podrá jugar una vez que este movimiento y la reacción en cadena que provoca se han colocado (o el tablero entero) recibe un segundo marco verde semitransparente; el marco verde actual se queda como está, y donde los dos coinciden no se dibuja el segundo.`,
+        'fr': `Quand la souris reste posée sur une case jouable, le bloc (ou le plateau entier) où un coup sera autorisé une fois ce coup et la réaction en chaîne qu'il provoque posés reçoit un second cadre vert translucide ; le cadre vert actuel reste tel quel, et aucun second cadre n'est dessiné là où les deux coïncident.`,
+        'it': `Quando il puntatore si ferma su una casella in cui puoi giocare, il blocco in cui si potrà giocare una volta posata questa mossa insieme alla reazione a catena che provoca (o l'intera scacchiera) riceve una seconda cornice verde in trasparenza; la cornice verde attuale resta com'è, e dove le due coincidono non ne viene disegnata una seconda.`,
+        'ja': `マウスを打てるマスの上に置いている間、この一手とそれによる連鎖反応が打ち終わったあとに打てるブロック（または盤全体）には、もう一つの半透明の緑の枠が描かれます。今の緑の枠はそのままで、二つの枠が重なるところには二つ目は描かれません。`,
+        'ko': `둘 수 있는 칸에 마우스를 올리면 이 수와 그 수가 일으키는 연쇄 반응이 모두 놓인 뒤 둘 수 있는 블록(또는 판 전체)에 반투명한 초록 테두리가 하나 더 그려집니다. 현재의 초록 테두리는 그대로이며, 두 곳이 겹치면 하나 더 그리지 않습니다.`,
+        'pt': `Enquanto o ponteiro fica sobre uma casa em que você pode jogar, o bloco em que será permitido jogar assim que esta jogada e a reação em cadeia que ela provoca tiverem sido feitas (ou todo o tabuleiro) ganha uma segunda moldura verde translúcida; a moldura verde atual continua como estava, e quando as duas coincidem não é desenhada uma segunda.`,
+        'ru': `Когда указатель мыши стоит на клетке, в которой можно ходить, блок, в котором можно будет ходить, когда этот ход и вызванная им цепная реакция будут сделаны (или вся доска), получает вторую, полупрозрачную зелёную рамку; текущая зелёная рамка остаётся, а там, где они совпадают, вторая не рисуется.`,
+        'zh-cn': `鼠标悬停在一个可以落的格子上时，这一步连同它引起的连锁反应落完之后允许落子的宫格（或整个棋盘）另画一个半透明的绿框；现在的绿框照旧，两处重合时不另画`,
+        'zh-tw': `滑鼠懸停在一個可以落的格子上時，這一步連同它引起的連鎖反應落完之後允許落子的宮格（或整個棋盤）另畫一個半透明的綠框；現在的綠框照舊，兩處重合時不另畫`
+    },
     'l-1-5': {
         'de': `Der grüne Rahmen wird außerhalb des Blocks (oder des Bretts) gezeichnet; seine Innenkante liegt an der Blockumrandung an und verdeckt sie nicht.`,
         'en': `The green frame is drawn outside the block (or the board); its inner edge lies on the block border and does not cover it.`,
@@ -927,17 +1018,108 @@ Object.assign(window.I18N, {
         'zh-tw': `最近一手自己選的著畫成雙環（裡外兩圈），它的格子和它引起的連鎖反應落子的格子鋪琥珀色的底色。自己選的著指不是強制落子的一手，哪一方下的都算（電腦下的也算）；強制落子是只剩一個合法位置、自動落下的那一手。同一方連著下時，它連著下的每一手都這樣標著：一方下完一步，連鎖反應過後又輪到它，它接著下的每一步都是雙環、都鋪底色；換了另一方選的著，前面的不再標，只標新的這一步。所以多數時候只標最近這一手；同一方連著下時，看得出它連著下了哪幾手。對局結束後留著，重新開始才沒有。接著下的一局同樣標出；引導裡擺好的局面，你在那裡下過一手之後才標。還在閃爍、還沒落下的強制落子和懸停預覽不算`
     },
     'l-4': {
-        'de': `<strong>Vorschau und Blinken</strong>: Halbtransparente Formen sind Dinge, die noch nicht gesetzt wurden (siehe unten). Ein halbtransparenter Vorteilsrand wird auf einem vorher gelöschten Hintergrund gezeichnet, deshalb sieht er aus wie der deckende Rand, nur abgedunkelt. Während ein Zug blinkt, sieht er, solange er leuchtet, wie ein echter Stein aus; in dem Takt, in dem er erloschen ist, verschwindet mit ihm alles, was er erzeugt: Linien, Ultimative Steine und Vorteilsränder.`,
-        'en': `<strong>Preview and blinking</strong>: translucent shapes are things that have not been placed yet (see below). A translucent advantage border is drawn over an erased background, so it looks like the opaque border dimmed. While a move blinks, it looks like a real piece when lit; in the dark phase everything it creates disappears with it: lines, ultimate pieces and advantage borders.`,
-        'es': `<strong>Previsualización y parpadeo</strong>: las formas semitransparentes son cosas que aún no se han colocado (véase más abajo). Un borde de ventaja semitransparente se dibuja sobre un fondo que se ha borrado antes, de modo que se ve como el borde opaco atenuado. Mientras un movimiento parpadea, cuando está encendido se ve como una pieza de verdad; en la fase apagada desaparece con él todo lo que crea: líneas, piezas definitivas y bordes de ventaja.`,
-        'fr': `<strong>Aperçu et clignotement</strong> : les formes translucides sont des éléments qui ne sont pas encore posés (voir ci-dessous). Une bordure d'avantage translucide est dessinée sur un fond préalablement effacé, de sorte qu'elle ressemble à la bordure opaque atténuée. Pendant qu'un coup clignote, il a l'aspect d'un vrai pion quand il est allumé ; pendant la phase où il est éteint, tout ce qu'il crée disparaît avec lui : lignes, pions ultimes et bordures d'avantage.`,
-        'it': `<strong>Anteprima e lampeggiamento</strong>: le forme in trasparenza sono elementi che non sono ancora stati posati (vedi sotto). Un bordo di vantaggio in trasparenza viene disegnato su uno sfondo prima cancellato, quindi sembra il bordo opaco con la luminosità abbassata. Mentre una mossa lampeggia, quando è accesa ha l'aspetto di un gettone vero; nella fase in cui è spenta tutto ciò che crea sparisce insieme a lei: linee, gettoni finali e bordi di vantaggio.`,
-        'ja': `<strong>先読み表示と点滅</strong>：半透明の図形は、まだ打たれていないものを表します（下を参照）。半透明の優位の枠は、下地を消してからその上に描かれるので、不透明な枠を暗くしたように見えます。手が点滅している間、点いているときは本物の駒と同じに見え、消えている間は、その手がもたらすライン、アルティメット駒、優位の枠も一緒に消えます。`,
-        'ko': `<strong>미리 보기와 깜빡임</strong>: 반투명한 도형은 아직 놓이지 않은 내용입니다(아래 참고). 반투명한 어드밴티지 테두리는 밑을 먼저 깨끗이 지운 뒤 그 위에 그리므로, 불투명한 테두리를 어둡게 한 것처럼 보입니다. 깜빡이는 수는 켜졌을 때 실제 말과 똑같이 보이고, 꺼져 있는 박자에는 그 수가 가져오는 줄, 얼티밋 말, 어드밴티지 테두리가 모두 그 수와 함께 사라집니다.`,
-        'pt': `<strong>Pré-visualização e piscar</strong>: as formas translúcidas são o que ainda não foi colocado (veja abaixo). Uma borda de vantagem translúcida é desenhada sobre um fundo previamente apagado, então ela parece a borda opaca com o brilho diminuído. No piscar de uma jogada, ela fica igual a uma peça de verdade quando está acesa; na fase apagada, tudo o que ela cria desaparece junto com ela: linhas, peças definitivas e bordas de vantagem.`,
-        'ru': `<strong>Предпросмотр и мигание</strong>: полупрозрачные фигуры &mdash; это то, что ещё не поставлено (см. ниже). Полупрозрачная обводка блока преимущества рисуется поверх очищенного фона, поэтому выглядит как затемнённая непрозрачная обводка. Пока ход мигает, в горящем состоянии он выглядит как настоящая фишка, а когда гаснет, вместе с ним исчезает всё, что он создаёт: линии, особые фишки и обводки блоков преимущества.`,
-        'zh-cn': `<strong>预览与闪烁</strong>：半透明的图形是还没落下的内容（见下文），半透明的优势边框底下先擦干净再画，看起来就是不透明的边框调暗了；正在闪烁的那一手亮的时候与实际的子一样，灭的那一拍连它带来的连线、终极子、优势边框一起消失`,
-        'zh-tw': `<strong>預覽與閃爍</strong>：半透明的圖形是還沒落下的內容（見下文），半透明的優勢邊框底下先擦乾淨再畫，看起來就是不透明的邊框調暗了；正在閃爍的那一手亮的時候與實際的子一樣，滅的那一拍連它帶來的連線、終極子、優勢邊框一起消失`
+        'de': `<strong>Vorschau und Blinken</strong>: Halbtransparente Formen sind Dinge, die noch nicht gesetzt wurden (siehe unten): die Kettenreaktion, über der der Mauszeiger ruht, und der Block, in dem der grüne Rahmen sein wird, sobald dieser Zug gesetzt ist (ein halbtransparenter grüner Rahmen). Ein halbtransparenter Vorteilsrand wird auf einem vorher gelöschten Hintergrund gezeichnet, deshalb sieht er aus wie der deckende Rand, nur abgedunkelt. Während ein Zug blinkt, sieht er, solange er leuchtet, wie ein echter Stein aus; in dem Takt, in dem er erloschen ist, verschwindet mit ihm alles, was er erzeugt: Linien, Ultimative Steine und Vorteilsränder.`,
+        'en': `<strong>Preview and blinking</strong>: translucent shapes are things that have not been placed yet (see below): the chain reaction you are hovering over, and the block where the green frame will be once this move has landed (a translucent green frame). A translucent advantage border is drawn over an erased background, so it looks like the opaque border dimmed. While a move blinks, it looks like a real piece when lit; in the dark phase everything it creates disappears with it: lines, ultimate pieces and advantage borders.`,
+        'es': `<strong>Previsualización y parpadeo</strong>: las formas semitransparentes son cosas que aún no se han colocado (véase más abajo): la reacción en cadena sobre la que mantienes el puntero y el bloque en el que estará el marco verde una vez que este movimiento se ha colocado (un marco verde semitransparente). Un borde de ventaja semitransparente se dibuja sobre un fondo que se ha borrado antes, de modo que se ve como el borde opaco atenuado. Mientras un movimiento parpadea, cuando está encendido se ve como una pieza de verdad; en la fase apagada desaparece con él todo lo que crea: líneas, piezas definitivas y bordes de ventaja.`,
+        'fr': `<strong>Aperçu et clignotement</strong> : les formes translucides sont des éléments qui ne sont pas encore posés (voir ci-dessous) : la réaction en chaîne que vous survolez, et le bloc où se trouvera le cadre vert une fois ce coup posé (un cadre vert translucide). Une bordure d'avantage translucide est dessinée sur un fond préalablement effacé, de sorte qu'elle ressemble à la bordure opaque atténuée. Pendant qu'un coup clignote, il a l'aspect d'un vrai pion quand il est allumé ; pendant la phase où il est éteint, tout ce qu'il crée disparaît avec lui : lignes, pions ultimes et bordures d'avantage.`,
+        'it': `<strong>Anteprima e lampeggiamento</strong>: le forme in trasparenza sono elementi che non sono ancora stati posati (vedi sotto): la reazione a catena su cui è fermo il puntatore, e il blocco in cui si troverà la cornice verde una volta posata questa mossa (una cornice verde in trasparenza). Un bordo di vantaggio in trasparenza viene disegnato su uno sfondo prima cancellato, quindi sembra il bordo opaco con la luminosità abbassata. Mentre una mossa lampeggia, quando è accesa ha l'aspetto di un gettone vero; nella fase in cui è spenta tutto ciò che crea sparisce insieme a lei: linee, gettoni finali e bordi di vantaggio.`,
+        'ja': `<strong>先読み表示と点滅</strong>：半透明の図形は、まだ打たれていないものを表します（下を参照）：カーソルを合わせている連鎖反応と、この一手が打ち終わったあとに緑の枠が付くブロック（半透明の緑の枠）です。半透明の優位の枠は、下地を消してからその上に描かれるので、不透明な枠を暗くしたように見えます。手が点滅している間、点いているときは本物の駒と同じに見え、消えている間は、その手がもたらすライン、アルティメット駒、優位の枠も一緒に消えます。`,
+        'ko': `<strong>미리 보기와 깜빡임</strong>: 반투명한 도형은 아직 놓이지 않은 내용입니다(아래 참고): 마우스를 올려 둔 연쇄 반응과, 이 수가 놓인 뒤 초록 테두리가 있게 될 블록(반투명한 초록 테두리). 반투명한 어드밴티지 테두리는 밑을 먼저 깨끗이 지운 뒤 그 위에 그리므로, 불투명한 테두리를 어둡게 한 것처럼 보입니다. 깜빡이는 수는 켜졌을 때 실제 말과 똑같이 보이고, 꺼져 있는 박자에는 그 수가 가져오는 줄, 얼티밋 말, 어드밴티지 테두리가 모두 그 수와 함께 사라집니다.`,
+        'pt': `<strong>Pré-visualização e piscar</strong>: as formas translúcidas são o que ainda não foi colocado (veja abaixo): a reação em cadeia sob o ponteiro e o bloco em que a moldura verde estará assim que esta jogada tiver sido feita (uma moldura verde translúcida). Uma borda de vantagem translúcida é desenhada sobre um fundo previamente apagado, então ela parece a borda opaca com o brilho diminuído. No piscar de uma jogada, ela fica igual a uma peça de verdade quando está acesa; na fase apagada, tudo o que ela cria desaparece junto com ela: linhas, peças definitivas e bordas de vantagem.`,
+        'ru': `<strong>Предпросмотр и мигание</strong>: полупрозрачные фигуры &mdash; это то, что ещё не поставлено (см. ниже): цепная реакция, на которую наведён указатель, и блок, в котором окажется зелёная рамка, когда этот ход будет сделан (полупрозрачная зелёная рамка). Полупрозрачная обводка блока преимущества рисуется поверх очищенного фона, поэтому выглядит как затемнённая непрозрачная обводка. Пока ход мигает, в горящем состоянии он выглядит как настоящая фишка, а когда гаснет, вместе с ним исчезает всё, что он создаёт: линии, особые фишки и обводки блоков преимущества.`,
+        'zh-cn': `<strong>预览与闪烁</strong>：半透明的图形是还没落下的内容（见下文）：悬停的连锁反应，和这一步落完之后绿框所在的宫格（半透明的绿框）；半透明的优势边框底下先擦干净再画，看起来就是不透明的边框调暗了；正在闪烁的那一手亮的时候与实际的子一样，灭的那一拍连它带来的连线、终极子、优势边框一起消失`,
+        'zh-tw': `<strong>預覽與閃爍</strong>：半透明的圖形是還沒落下的內容（見下文）：懸停的連鎖反應，和這一步落完之後綠框所在的宮格（半透明的綠框）；半透明的優勢邊框底下先擦乾淨再畫，看起來就是不透明的邊框調暗了；正在閃爍的那一手亮的時候與實際的子一樣，滅的那一拍連它帶來的連線、終極子、優勢邊框一起消失`
+    },
+    'l-5': {
+        'de': `<strong>Die Vorschau des Zurücknehmens</strong>: Ruht der Mauszeiger auf der Schaltfläche &bdquo;Rückgängig&ldquo; in der Werkzeugleiste, zeigt das Brett vorab, wie es ist, wenn der Zug zurückgenommen ist (wie das Zurücknehmen funktioniert: siehe 5. Steuerung).`,
+        'en': `<strong>Undo preview</strong>: while the mouse rests on the Undo button in the toolbar, the board previews what it will be like after the move is taken back (how the undo works: see 5. Controls).`,
+        'es': `<strong>Previsualización al deshacer</strong>: cuando mantienes el puntero sobre el botón &laquo;Deshacer&raquo; de la barra de herramientas, el tablero previsualiza cómo estará una vez que el movimiento se ha retirado (cómo se deshace un movimiento: véase 5. Controles).`,
+        'fr': `<strong>Aperçu de l'annulation</strong> : quand la souris reste posée sur le bouton &laquo; Annuler &raquo; de la barre d'outils, le plateau prévisualise ce à quoi il ressemblera une fois le coup repris (comment fonctionne l'annulation : voir 5. Commandes).`,
+        'it': `<strong>Anteprima dell'annullamento</strong>: quando il puntatore si ferma sul pulsante &ldquo;Annulla&rdquo; nella barra degli strumenti, la scacchiera mostra in anticipo come sarà dopo che la mossa è stata ritirata (come funziona l'annullamento: vedi 5. Comandi).`,
+        'ja': `<strong>取り消しの先読み表示</strong>：マウスをツールバーの「取り消す」ボタンの上に置いている間、盤はこの手を取り消したあとの姿を先読み表示します（取り消し方については「5. 操作方法」を参照）。`,
+        'ko': `<strong>무르기 미리 보기</strong>: 도구 모음의 &lsquo;무르기&rsquo; 버튼에 마우스를 올려 두면 판에서 이 수를 무른 뒤의 모습을 미리 보여 줍니다(무르는 법: 5. 조작법 참고).`,
+        'pt': `<strong>Pré-visualização do desfazer</strong>: enquanto o ponteiro fica sobre o botão &ldquo;Desfazer&rdquo; na barra de ferramentas, o tabuleiro pré-visualiza como ficará depois que a jogada for retirada (como o desfazer funciona: veja 5. Controles).`,
+        'ru': `<strong>Предпросмотр отмены</strong>: когда указатель мыши стоит на кнопке &laquo;Отменить&raquo; на панели инструментов, доска заранее показывает в виде предпросмотра, какой она станет, когда ход будет возвращён (как работает отмена: см. раздел 5. Управление).`,
+        'zh-cn': `<strong>悔棋的预览</strong>：鼠标悬停在工具栏的「悔棋」按钮上时，棋盘上预览悔掉这一手之后的样子（怎么悔见&ldquo;五、操作&rdquo;）`,
+        'zh-tw': `<strong>悔棋的預覽</strong>：滑鼠懸停在工具列的「悔棋」按鈕上時，棋盤上預覽悔掉這一手之後的樣子（怎麼悔見「五、操作」）`
+    },
+    'l-5-1': {
+        'de': `Was das Zurücknehmen beseitigen würde, verblasst auf die Deckkraft der Vorschau (55%): die Steine des Zugs, der zurückgenommen wird, und der Kettenreaktion, die er ausgelöst hat, die Linien, die sie gebracht haben, die Ultimativen Steine und Vorteilsränder, die sie erzeugt haben; von den bernsteinfarbenen Füllungen werden die, die beim Zurücknehmen verschwinden, blasser. Alles andere bleibt, wie es ist.`,
+        'en': `What the undo would do away with fades to the preview opacity (55%): the pieces of the move being taken back and of the chain reaction it caused, the lines they brought, the ultimate pieces and advantage borders they created; of the amber fills, the ones being undone become fainter. Everything else stays as it is.`,
+        'es': `Lo que se va a quitar al deshacer se atenúa hasta la opacidad de la previsualización (55%): las piezas del movimiento que se retira y de la reacción en cadena que provocó, las líneas que trajeron, las piezas definitivas y los bordes de ventaja que crearon; de los rellenos ámbar, los que se van a quitar se vuelven más tenues. Todo lo demás se queda como está.`,
+        'fr': `Ce que l'annulation fera disparaître s'estompe jusqu'à l'opacité de l'aperçu (55 %) : les pions du coup repris et ceux de la réaction en chaîne qu'il a provoquée, les lignes qu'ils ont apportées, les pions ultimes et les bordures d'avantage qu'ils ont créés ; parmi les fonds ambrés, ceux des coups repris deviennent plus pâles. Tout le reste reste tel quel.`,
+        'it': `Ciò che l'annullamento farebbe sparire sbiadisce fino all'opacità dell'anteprima (55%): i gettoni della mossa che viene ritirata e della reazione a catena che ha provocato, le linee che hanno formato, i gettoni finali e i bordi di vantaggio che hanno creato; dei riempimenti color ambra, quelli che verranno tolti diventano più tenui. Il resto resta com'è.`,
+        'ja': `取り消しで消えることになるものは、先読み表示の不透明度（55%）まで薄くなります：取り消すその手（自分で選んだ手）の駒と、その手が引き起こした連鎖反応で打たれた駒、それらがもたらしたライン、それらがつくったアルティメット駒と優位の枠です。琥珀色の塗りが付いているマスでは、取り消される塗りはさらに薄くなります。それ以外はそのままです。`,
+        'ko': `무르면 없어지게 될 내용은 미리 보기의 불투명도(55%)로 옅어집니다: 무르려는 수의 말과 그 수가 일으킨 연쇄 반응으로 놓인 말, 그것들이 가져온 줄, 그것들이 만들어 낸 얼티밋 말과 어드밴티지 테두리. 호박색 바탕이 깔린 칸 가운데 무르게 될 바탕은 더 옅어집니다. 나머지는 그대로입니다.`,
+        'pt': `O que o desfazer eliminaria esmaece até a opacidade da pré-visualização (55%): as peças da jogada que está sendo retirada e da reação em cadeia que ela provocou, as linhas que elas formaram, as peças definitivas e as bordas de vantagem que elas criaram; dentre os preenchimentos âmbar, os que serão desfeitos ficam mais fracos. Todo o resto continua como está.`,
+        'ru': `То, что исчезнет после отмены, бледнеет до непрозрачности предпросмотра (55%): фишки возвращаемого хода и вызванной им цепной реакции, линии, которые они принесли, особые фишки и обводки блоков преимущества, которые они создали; из янтарных заливок бледнее делаются те, которые отменяются. Всё остальное остаётся как есть.`,
+        'zh-cn': `将失效的内容按预览的不透明度（55%）变淡：要撤掉的那一手自己选的着和它引起的连锁反应落下的子、它们连成的线、它们带来的终极子与优势边框；铺着底色的那几格里，要撤销的底色变得更淡。其余照旧`,
+        'zh-tw': `將失效的內容按預覽的不透明度（55%）變淡：要撤掉的那一手自己選的著和它引起的連鎖反應落下的子、它們連成的線、它們帶來的終極子與優勢邊框；鋪著底色的那幾格裡，要撤銷的底色變得更淡。其餘照舊`
+    },
+    'l-5-2': {
+        'de': `Ein halbtransparenter grüner Rahmen markiert den Block, in dem nach dem Zurücknehmen ein Zug erlaubt sein wird (oder das ganze Brett); wo er mit dem jetzigen grünen Rahmen zusammenfällt, wird kein zweiter gezeichnet. Wird das ganze Spiel zurückgenommen, wird keiner gezeichnet.`,
+        'en': `A translucent green frame marks the block where a move will be allowed after the undo (or the whole board); where it coincides with the current green frame, no second one is drawn. When the undo would take the whole game back, none is drawn.`,
+        'es': `Un marco verde semitransparente señala el bloque en el que se podrá jugar después de deshacer (o el tablero entero); donde coincide con el marco verde actual, no se dibuja un segundo. Si al deshacer se retirara la partida entera, no se dibuja ninguno.`,
+        'fr': `Un cadre vert translucide marque le bloc où un coup sera autorisé après l'annulation (ou le plateau entier) ; là où il coïncide avec le cadre vert actuel, aucun second cadre n'est dessiné. Quand l'annulation reprendrait la partie entière, aucun n'est dessiné.`,
+        'it': `Una cornice verde in trasparenza segna il blocco in cui si potrà giocare dopo l'annullamento (o l'intera scacchiera); dove coincide con la cornice verde attuale, non ne viene disegnata una seconda. Quando l'annullamento ritirerebbe l'intera partita, non ne viene disegnata nessuna.`,
+        'ja': `半透明の緑の枠は、取り消しのあとに打てるブロック（または盤全体）を示します。今の緑の枠と重なるところには、二つ目は描かれません。取り消しで対局のすべての手が取り消されることになるときは、枠は描かれません。`,
+        'ko': `반투명한 초록 테두리는 무른 뒤에 둘 수 있는 블록(또는 판 전체)을 표시하며, 현재의 초록 테두리와 겹치면 하나 더 그리지 않습니다. 무르면 판 전체가 되돌아가게 될 때는 그리지 않습니다.`,
+        'pt': `Uma moldura verde translúcida marca o bloco em que será permitido jogar depois do desfazer (ou todo o tabuleiro); onde ela coincide com a moldura verde atual, não é desenhada uma segunda. Quando o desfazer levaria o jogo inteiro de volta, nenhuma é desenhada.`,
+        'ru': `Полупрозрачная зелёная рамка отмечает блок, в котором после отмены будет можно ходить (или всю доску); там, где она совпадает с текущей зелёной рамкой, вторая не рисуется. Когда отмена вернула бы всю партию целиком, рамка не рисуется.`,
+        'zh-cn': `半透明的绿框是悔棋之后允许落子的宫格（或整个棋盘），与现在的绿框重合时不另画；悔棋会把这一局全撤光时不画`,
+        'zh-tw': `半透明的綠框是悔棋之後允許落子的宮格（或整個棋盤），與現在的綠框重合時不另畫；悔棋會把這一局全撤光時不畫`
+    },
+    'l-5-3': {
+        'de': `Der letzte Stein nach dem Zurücknehmen wird als halbtransparenter Doppelring gezeichnet: Hat der Zug, der zurückgenommen wird, eine Kettenreaktion ausgelöst, ist es der letzte erzwungene Zug dieser Kettenreaktion; gibt es keine, ist es der selbst gewählte Zug selbst. Ist nichts mehr übrig, gibt es keinen.`,
+        'en': `The last piece after the undo is drawn as a translucent double ring: when the move being taken back caused a chain reaction, that is the last forced move of that chain reaction; without one, it is the chosen move itself. When nothing is left, there is none.`,
+        'es': `La última pieza después de deshacer se dibuja como un anillo doble semitransparente: cuando el movimiento que se retira provocó una reacción en cadena, es el último movimiento forzado de esa reacción en cadena; si no la hay, es el propio movimiento elegido. Cuando no queda nada, no lo hay.`,
+        'fr': `Le dernier pion après l'annulation est dessiné comme un rond double translucide : quand le coup repris a provoqué une réaction en chaîne, c'est le dernier coup forcé de cette réaction en chaîne ; sans elle, c'est le coup choisi lui-même. Quand il ne reste rien, il n'y en a pas.`,
+        'it': `L'ultimo gettone dopo l'annullamento viene disegnato come un cerchio doppio in trasparenza: quando la mossa che viene ritirata ha provocato una reazione a catena, è l'ultima mossa forzata di quella reazione a catena; senza reazione a catena, è la mossa scelta stessa. Quando non resta niente, non c'è.`,
+        'ja': `取り消しのあとの最後の駒は、半透明の二重の輪で描かれます。取り消すその手が連鎖反応を引き起こしたときは、それはその連鎖反応の最後の強制手で、連鎖反応がないときは、自分で選んだその手そのものです。何も残らないときは、二重の輪は描かれません。`,
+        'ko': `무른 뒤의 마지막 말은 반투명한 이중 원으로 그려집니다: 무르려는 수가 연쇄 반응을 일으킨 경우 그 연쇄 반응의 마지막 강제 수이고, 연쇄 반응이 없을 때는 스스로 선택한 수 그 자체입니다. 아무것도 남지 않으면 그리지 않습니다.`,
+        'pt': `A última peça depois do desfazer é desenhada como um círculo duplo translúcido: quando a jogada que está sendo retirada provocou uma reação em cadeia, é a última jogada forçada dessa reação em cadeia; sem reação em cadeia, é a própria jogada escolhida. Quando não sobra nada, não há nenhum.`,
+        'ru': `Последняя фишка после отмены рисуется полупрозрачным двойным кольцом: если возвращаемый ход вызвал цепную реакцию, это последняя фишка её вынужденных ходов; без цепной реакции &mdash; сама выбранная фишка. Когда после отмены не остаётся ничего, кольца нет.`,
+        'zh-cn': `悔棋之后最后一颗子画成半透明的双环：那一步引起连锁反应时是连锁反应的最后一颗强制落子，没有连锁就是自己选的那一颗；全撤光时没有`,
+        'zh-tw': `悔棋之後最後一顆子畫成半透明的雙環：那一步引起連鎖反應時是連鎖反應的最後一顆強制落子，沒有連鎖就是自己選的那一顆；全撤光時沒有`
+    },
+    'l-5-4': {
+        'de': `Ein halbtransparentes &bdquo;−n&ldquo; hinter der Punktzahl: die Punkte, die diese Seite verlieren würde, wenn der Zug zurückgenommen wird; wird nichts verloren, wird es nicht angezeigt.`,
+        'en': `A translucent &ldquo;&minus;n&rdquo; after the score: the points this side would lose when the move is taken back; there is none when nothing is lost.`,
+        'es': `Un &laquo;−n&raquo; semitransparente después de la puntuación: los puntos que perdería ese bando cuando se retira el movimiento; cuando no se pierde nada, no se muestra.`,
+        'fr': `Un &laquo; −n &raquo; translucide après le score : les points que ce camp perdrait une fois le coup repris ; il n'y en a pas quand rien n'est perdu.`,
+        'it': `Un &ldquo;−n&rdquo; in trasparenza dopo il punteggio: i punti che quella parte perderebbe quando la mossa viene ritirata; quando non si perde niente, non c'è.`,
+        'ja': `得点の後ろの半透明の「−n」は、この手を取り消したときにこの側が失う得点です。失う得点がないときは、表示されません。`,
+        'ko': `점수 뒤에 반투명하게 표시되는 &lsquo;−n&rsquo;: 이 수를 무르면 그쪽이 잃게 되는 점수이며, 잃을 점수가 없으면 표시하지 않습니다.`,
+        'pt': `Um &ldquo;−n&rdquo; translúcido depois da pontuação: os pontos que esse lado perderia quando a jogada é retirada; não há nenhum quando nada é perdido.`,
+        'ru': `Полупрозрачное &laquo;−n&raquo; после счёта: очки, которые потеряет эта сторона, когда ход будет возвращён; когда терять нечего, его нет.`,
+        'zh-cn': `得分后面半透明的&ldquo;−n&rdquo;：这一手撤掉之后这一方要失掉的分；没有失分时没有`,
+        'zh-tw': `得分後面半透明的「−n」：這一手撤掉之後這一方要失掉的分；沒有失分時沒有`
+    },
+    'l-5-5': {
+        'de': `Ein halbtransparentes &bdquo;&rightarrow; Rot&ldquo; oder &bdquo;&rightarrow; Blau&ldquo; hinter der Farbe am Zug: die Seite, die nach dem Zurücknehmen am Zug ist (an derselben Stelle wie bei der Vorschau beim Überfahren mit dem Mauszeiger).`,
+        'en': `A translucent &ldquo;&rightarrow; Red&rdquo; or &ldquo;&rightarrow; Blue&rdquo; after the side to move: the side whose turn it is after the undo (the same place as the hover preview's).`,
+        'es': `Un &laquo;&rightarrow; rojas&raquo; o &laquo;&rightarrow; azules&raquo; semitransparente después de quién tiene el turno: el bando al que le toca después de deshacer (en el mismo lugar que en la previsualización al pasar el puntero).`,
+        'fr': `Un &laquo; &rightarrow; Rouge &raquo; ou &laquo; &rightarrow; Bleu &raquo; translucide à la suite du trait : le camp dont ce sera le tour après l'annulation (au même endroit que dans l'aperçu au survol).`,
+        'it': `Un &ldquo;&rightarrow; rosso&rdquo; o &ldquo;&rightarrow; blu&rdquo; in trasparenza dopo chi è di turno: la parte di cui sarà il turno dopo l'annullamento (lo stesso posto dell'anteprima al passaggio del puntatore).`,
+        'ja': `手番の後ろの半透明の「&rightarrow; 赤」または「&rightarrow; 青」は、取り消しのあとに手番になる側です（先読み表示と同じ場所です）。`,
+        'ko': `차례인 쪽 뒤에 반투명하게 표시되는 &lsquo;&rightarrow; 빨강&rsquo; 또는 &lsquo;&rightarrow; 파랑&rsquo;: 무른 뒤 차례인 쪽입니다(마우스를 올렸을 때의 미리 보기와 같은 자리).`,
+        'pt': `Um &ldquo;&rightarrow; vermelho&rdquo; ou &ldquo;&rightarrow; azul&rdquo; translúcido depois do texto do turno: o lado de quem será a vez depois do desfazer (no mesmo lugar em que fica o da pré-visualização ao pairar o ponteiro).`,
+        'ru': `Полупрозрачное &laquo;&rightarrow; Красные&raquo; или &laquo;&rightarrow; Синие&raquo; после надписи об очереди хода: сторона, чья очередь наступит после отмены (на том же месте, что и в предпросмотре при наведении).`,
+        'zh-cn': `执子方旁边半透明的&ldquo;&rightarrow; 某一方&rdquo;：悔棋之后轮到的一方（与悬停预览的同一处）`,
+        'zh-tw': `執子方旁邊半透明的「&rightarrow; 某一方」：悔棋之後輪到的一方（與懸停預覽的同一處）`
+    },
+    'l-5-6': {
+        'de': `Nach dem Zurücknehmen werden die hintereinander gemachten Züge nicht mehr markiert: Nur der letzte Stein bekommt einen Doppelring, ohne Füllung; die gewohnte Markierung kommt zurück, sobald der nächste Zug gesetzt ist.`,
+        'en': `After the undo the moves made in a row are no longer marked: only the last piece gets a double ring, with no fill; the usual marking returns once the next move is placed.`,
+        'es': `Después de deshacer, los movimientos hechos seguidos ya no están marcados: solo la última pieza recibe un anillo doble, sin relleno; las marcas habituales vuelven en cuanto se coloca el siguiente movimiento.`,
+        'fr': `Après l'annulation, les coups joués à la suite ne sont plus marqués : seul le dernier pion reçoit un rond double, sans fond ; les marques habituelles reviennent dès que le coup suivant est posé.`,
+        'it': `Dopo l'annullamento le mosse fatte di seguito non sono più segnate: solo l'ultimo gettone riceve un cerchio doppio, senza riempimento; la segnatura consueta torna appena viene posata la mossa successiva.`,
+        'ja': `取り消しのあと、同じ側が続けて打った手はもう表示されません。最後の駒だけが二重の輪で描かれ、塗りは付きません。次の一手が打たれると、元の表示に戻ります。`,
+        'ko': `무른 뒤에는 같은 쪽이 연달아 둔 수들을 더 표시하지 않습니다. 마지막 말만 이중 원으로 그리고 바탕은 깔지 않으며, 다음 수가 놓이면 원래 표시로 돌아갑니다.`,
+        'pt': `Depois do desfazer, as jogadas feitas em sequência deixam de ser marcadas: só a última peça recebe um círculo duplo, sem preenchimento; a marcação habitual volta assim que a próxima jogada for colocada.`,
+        'ru': `После отмены сделанные подряд ходы больше не отмечены: только последняя фишка получает двойное кольцо, без заливки; обычные отметки возвращаются, как только сделан следующий ход.`,
+        'zh-cn': `悔棋之后不标原来的那几步：只把最后一颗子画成双环、不铺底色；落下下一手就恢复原来的标法`,
+        'zh-tw': `悔棋之後不標原來的那幾步：只把最後一顆子畫成雙環、不鋪底色；落下下一手就恢復原來的標法`
     },
     's3': {
         'de': `3. Erzwungene Züge und Kettenreaktionen`,
@@ -1042,6 +1224,19 @@ Object.assign(window.I18N, {
         'ru': `Когда указатель мыши останавливается на допустимой клетке, вся цепная реакция отображается полупрозрачной: фишки в этой клетке и в каждой следующей за ней клетке вынужденного хода, линии, которые они приносят, обводки блоков преимущества, особые фишки, а также линии и обводка преимущества особого блока.`,
         'zh-cn': `鼠标悬停在某一合法格上时，整条狭义连锁反应以半透明显示：这一格与之后每个强制落子格中的棋子、它们带来的连线、宫格的优势边框、终极子、终极宫格连线与终极宫格的优势边框。`,
         'zh-tw': `滑鼠懸停在某個合法格上時，整條狹義連鎖反應以半透明顯示：這一格與之後每個強制落子格中的棋子、它們帶來的連線、宮格的優勢邊框、終極子、終極宮格連線與終極宮格的優勢邊框。`
+    },
+    's3-3-1-2': {
+        'de': `Sobald dieser Zug und die Kettenreaktion gesetzt sind, bekommt der Block, in dem dann ein Zug erlaubt sein wird (oder das ganze Brett), einen zweiten, halbtransparenten grünen Rahmen, während der jetzige grüne Rahmen bleibt; im Infobereich wird neben der Farbe am Zug halbtransparent die Seite angezeigt, die dann am Zug ist (&bdquo;&rightarrow; Blau&ldquo;, siehe 4. Infobereich). Endet die Kettenreaktion das Spiel, wird keines von beiden angezeigt.`,
+        'en': `Once this move and the chain reaction have landed, the block where a move will be allowed then (or the whole board) gets a second, translucent green frame while the current green frame stays; in the info panel the side whose turn it is then is shown translucent after the side to move (&ldquo;&rightarrow; Blue&rdquo;, see 4. Info panel). When the chain reaction ends the game, neither is shown.`,
+        'es': `Una vez que este movimiento y la reacción en cadena se han colocado, el bloque en el que se podrá jugar entonces (o el tablero entero) recibe un segundo marco verde semitransparente, mientras el marco verde actual se queda como está; en el panel de información, después de quién tiene el turno se muestra semitransparente el bando al que le toca entonces (&laquo;&rightarrow; azules&raquo;, véase 4. Panel de información). Cuando la reacción en cadena termina la partida, no se muestra ninguno de los dos.`,
+        'fr': `Une fois ce coup et la réaction en chaîne posés, le bloc (ou le plateau entier) où un coup sera autorisé alors reçoit un second cadre vert translucide, tandis que le cadre vert actuel reste tel quel ; dans le panneau d'information, le camp dont ce sera le tour alors s'affiche en transparence à la suite du trait (&laquo; &rightarrow; Bleu &raquo;, voir 4. Panneau d'information). Quand la réaction en chaîne met fin à la partie, aucun des deux ne s'affiche.`,
+        'it': `Una volta posata questa mossa insieme alla reazione a catena, il blocco in cui si potrà giocare allora (o l'intera scacchiera) riceve una seconda cornice verde in trasparenza, mentre la cornice verde attuale resta com'è; nel pannello informazioni la parte di cui sarà il turno allora viene mostrata in trasparenza dopo chi è di turno (&ldquo;&rightarrow; blu&rdquo;, vedi 4. Pannello informazioni). Quando la reazione a catena mette fine alla partita, non viene mostrato né l'uno né l'altro.`,
+        'ja': `この一手と連鎖反応が打ち終わると、そのあとに打てるブロック（または盤全体）にはもう一つの半透明の緑の枠が描かれ、今の緑の枠はそのままです。情報パネルでは、そのあと手番になる側が、手番の後ろに半透明で表示されます（「&rightarrow; 青」、「4. 情報パネル」を参照）。連鎖反応で対局が終わるときは、どちらも表示されません。`,
+        'ko': `이 수와 연쇄 반응이 모두 놓인 뒤에는 그때 둘 수 있는 블록(또는 판 전체)에 반투명한 초록 테두리가 하나 더 그려지고 현재의 초록 테두리는 그대로입니다. 정보 패널에서는 차례인 쪽 뒤에 다음에 차례인 쪽이 반투명하게 표시됩니다(&lsquo;&rightarrow; 파랑&rsquo;, 4. 정보 패널 참고). 연쇄 반응으로 게임이 끝나는 경우에는 둘 다 표시되지 않습니다.`,
+        'pt': `Assim que esta jogada e a reação em cadeia tiverem sido feitas, o bloco em que será permitido jogar então (ou todo o tabuleiro) ganha uma segunda moldura verde translúcida, enquanto a moldura verde atual continua como estava; no painel de informações, o lado de quem será a vez em seguida é mostrado em translúcido depois do texto do turno (&ldquo;&rightarrow; azul&rdquo;, veja 4. Painel de informações). Quando a reação em cadeia termina a partida, nenhum dos dois é mostrado.`,
+        'ru': `Когда этот ход и цепная реакция будут сделаны, блок, в котором тогда можно будет ходить (или вся доска), получает вторую, полупрозрачную зелёную рамку, а текущая зелёная рамка остаётся; на информационной панели после надписи об очереди хода полупрозрачной показывается сторона, чья очередь наступит тогда (&laquo;&rightarrow; Синие&raquo;, см. раздел 4. Информационная панель). Когда цепная реакция оканчивает партию, не показывается ни то, ни другое.`,
+        'zh-cn': `这一步和连锁反应落完之后允许落子的宫格（或整个棋盘）另画一个半透明的绿框，现在的绿框照旧；信息区执子方旁边半透明地显示接下来轮到的一方（&ldquo;&rightarrow; 蓝方&rdquo;，见&ldquo;四、信息区&rdquo;）。连锁完了对局就结束时这两样都不显示`,
+        'zh-tw': `這一步和連鎖反應落完之後允許落子的宮格（或整個棋盤）另畫一個半透明的綠框，現在的綠框照舊；資訊區執子方旁邊半透明地顯示接下來輪到的一方（「&rightarrow; 藍方」，見「四、資訊區」）。連鎖完了對局就結束時這兩樣都不顯示`
     },
     's3-3-2': {
         'de': `Die Vorschau ist nur ein Bild; die Stellung ändert sich nicht, und sie verschwindet, sobald der Mauszeiger die Zelle verlässt. Über Zellen, in denen du setzen darfst, wird der Cursor zur Hand.`,
@@ -1238,6 +1433,19 @@ Object.assign(window.I18N, {
         'zh-cn': `<strong>必然还能再得的分</strong>：得分后面半透明的&ldquo;+n&rdquo;：无论双方怎么下，这一方至少还能再得 n 分。分数真的得了，就加进得分里、从&ldquo;+n&rdquo;里减去；没有了就不显示`,
         'zh-tw': `<strong>必然還能再得的分</strong>：得分後面半透明的「+n」：無論雙方怎麼下，這一方至少還能再得 n 分。分數真的得了，就加進得分裡、從「+n」裡減去；沒有了就不顯示`
     },
+    's4-5-2': {
+        'de': `<strong>Punkte, die das Zurücknehmen kosten würde</strong>: Ruht der Mauszeiger auf der Schaltfläche &bdquo;Rückgängig&ldquo;, zeigt diese Stelle stattdessen ein halbtransparentes &bdquo;−n&ldquo;: die Punkte, die diese Seite verlieren würde, wenn der Zug zurückgenommen wird (siehe 2. Markierungen auf dem Bildschirm, 5).`,
+        'en': `<strong>Points the undo would lose</strong>: while the mouse rests on the Undo button, this place shows a translucent &ldquo;&minus;n&rdquo; instead: the points this side would lose when the move is taken back (see 2. Marks on the screen, 5).`,
+        'es': `<strong>Puntos que se perderían al deshacer</strong>: cuando mantienes el puntero sobre el botón &laquo;Deshacer&raquo;, aquí se muestra en su lugar un &laquo;−n&raquo; semitransparente: los puntos que perdería ese bando cuando se retira el movimiento (véase 2. Marcas en la pantalla, 5).`,
+        'fr': `<strong>Points que l'annulation ferait perdre</strong> : quand la souris reste posée sur le bouton &laquo; Annuler &raquo;, c'est un &laquo; −n &raquo; translucide qui s'affiche ici à la place : les points que ce camp perdrait une fois le coup repris (voir 2. Repères à l'écran, 5).`,
+        'it': `<strong>Punti che l'annullamento farebbe perdere</strong>: quando il puntatore si ferma sul pulsante &ldquo;Annulla&rdquo;, questo posto mostra invece un &ldquo;−n&rdquo; in trasparenza: i punti che quella parte perderebbe quando la mossa viene ritirata (vedi 2. Segnaposti sullo schermo, 5).`,
+        'ja': `<strong>取り消しで失う得点</strong>：マウスを「取り消す」ボタンの上に置いている間、得点の後ろには代わりに半透明の「−n」が表示されます。これは、この手を取り消したときにこの側が失う得点です（「2. 画面上のマーク」の 5 を参照）。`,
+        'ko': `<strong>무르면 잃게 되는 점수</strong>: &lsquo;무르기&rsquo; 버튼에 마우스를 올려 두면 이 자리에 대신 반투명한 &lsquo;−n&rsquo;이 표시됩니다: 이 수를 무르면 그쪽이 잃게 되는 점수입니다(2. 화면의 표시의 5 참고).`,
+        'pt': `<strong>Pontos que o desfazer perderia</strong>: enquanto o ponteiro fica sobre o botão &ldquo;Desfazer&rdquo;, este lugar mostra um &ldquo;−n&rdquo; translúcido em vez disso: os pontos que esse lado perderia quando a jogada é retirada (veja 2. Marcas na tela, 5).`,
+        'ru': `<strong>Очки, которые будут потеряны при отмене</strong>: когда указатель мыши стоит на кнопке &laquo;Отменить&raquo;, на этом месте вместо этого показывается полупрозрачное &laquo;−n&raquo;: очки, которые потеряет эта сторона, когда ход будет возвращён (см. раздел 2. Обозначения на экране, 5).`,
+        'zh-cn': `<strong>悔棋要失掉的分</strong>：鼠标悬停在「悔棋」按钮上时，得分后面半透明的&ldquo;−n&rdquo;是这一手撤掉之后这一方要失掉的分（见&ldquo;二、画面上的标记&rdquo;的 5）`,
+        'zh-tw': `<strong>悔棋要失掉的分</strong>：滑鼠懸停在「悔棋」按鈕上時，得分後面半透明的「−n」是這一手撤掉之後這一方要失掉的分（見「二、畫面上的標記」的 5）`
+    },
     's4-6': {
         'de': `<strong>Unausweichliches Ergebnis</strong>: Kann sich das Ergebnis nicht mehr ändern, ist das Spiel aber noch nicht zu Ende, wird hinter der Farbe am Zug halbtransparent &bdquo;Rot gewinnt&ldquo;, &bdquo;Blau gewinnt&ldquo; oder &bdquo;Unentschieden&ldquo; angezeigt, in derselben Farbe wie das Endergebnis; passt es nicht, bricht es in die nächste Zeile um.`,
         'en': `<strong>Inevitable result</strong>: when the result can no longer change but the game is not over yet, &ldquo;Red wins&rdquo;, &ldquo;Blue wins&rdquo; or &ldquo;Draw&rdquo; is shown translucent after the side to move, in the same colour as the final result; it wraps onto the next line when it does not fit.`,
@@ -1250,6 +1458,19 @@ Object.assign(window.I18N, {
         'ru': `<strong>Неизбежный результат</strong>: когда результат уже не может измениться, но партия ещё не окончена, после надписи об очереди хода полупрозрачным показывается &laquo;Победа красных&raquo;, &laquo;Победа синих&raquo; или &laquo;Ничья&raquo; &mdash; тем же цветом, что и итоговый результат; если он не помещается, он переносится на следующую строку.`,
         'zh-cn': `<strong>必然的结果</strong>：胜负已经不会变、而对局还没有结束时，执子方后面半透明地显示&ldquo;红胜&rdquo;&ldquo;蓝胜&rdquo;或&ldquo;平局&rdquo;，颜色与终局的结果相同，放不下时折到下一行`,
         'zh-tw': `<strong>必然的結果</strong>：勝負已經不會變、而對局還沒有結束時，執子方後面半透明地顯示「紅勝」「藍勝」或「平局」，顏色與終局的結果相同，放不下時折到下一行`
+    },
+    's4-6-2': {
+        'de': `<strong>Wer als Nächstes am Zug ist</strong>: Ruht der Mauszeiger auf einer erlaubten Zelle, wird neben der Farbe am Zug halbtransparent &bdquo;&rightarrow; Rot&ldquo; oder &bdquo;&rightarrow; Blau&ldquo; angezeigt: die Seite, die am Zug ist, sobald dieser Zug und die Kettenreaktion, die er auslöst, gesetzt sind, in der Farbe dieser Seite. Es teilt seine Zeile mit dem unausweichlichen Ergebnis: die beiden werden zusammen verkleinert, bis sie hineinpassen, und passen sie nicht, brechen sie zusammen in die nächste Zeile um; wenn die Kettenreaktion das Spiel beendet, wird es nicht angezeigt.`,
+        'en': `<strong>Whose turn it is next</strong>: while the mouse rests on a cell you may play in, &ldquo;&rightarrow; Red&rdquo; or &ldquo;&rightarrow; Blue&rdquo; is shown translucent after the side to move: the side whose turn it is once this move and the chain reaction it causes have landed, in that side's colour. It shares its line with the inevitable result: the two are scaled down together to fit, and when they do not fit they wrap onto the next line together; it is not shown when the chain reaction ends the game.`,
+        'es': `<strong>De quién es el turno a continuación</strong>: cuando mantienes el puntero sobre una casilla en la que puedes jugar, después de quién tiene el turno se muestra semitransparente &laquo;&rightarrow; rojas&raquo; o &laquo;&rightarrow; azules&raquo;: el bando al que le toca una vez que este movimiento y la reacción en cadena que provoca se han colocado, en el color de ese bando. Comparte línea con el resultado inevitable: los dos se reducen juntos para que quepan, y cuando no caben pasan juntos a la línea siguiente; no se muestra cuando la reacción en cadena termina la partida.`,
+        'fr': `<strong>À qui ce sera le tour ensuite</strong> : quand la souris reste posée sur une case jouable, &laquo; &rightarrow; Rouge &raquo; ou &laquo; &rightarrow; Bleu &raquo; s'affiche en transparence à la suite du trait : le camp dont ce sera le tour une fois ce coup et la réaction en chaîne qu'il provoque posés, dans la couleur de ce camp. Il est sur la même ligne que le résultat inéluctable : les deux sont réduits ensemble pour pouvoir tenir, et quand ils ne tiennent pas, ils passent ensemble à la ligne suivante ; il ne s'affiche pas quand la réaction en chaîne met fin à la partie.`,
+        'it': `<strong>Di chi sarà il turno dopo</strong>: quando il puntatore si ferma su una casella in cui puoi giocare, &ldquo;&rightarrow; rosso&rdquo; o &ldquo;&rightarrow; blu&rdquo; viene mostrato in trasparenza dopo chi è di turno: la parte di cui sarà il turno una volta posata questa mossa insieme alla reazione a catena che provoca, nel colore di quella parte. Sta sulla stessa riga del risultato inevitabile: i due vengono rimpiccioliti insieme per starci, e quando non ci stanno vanno a capo insieme alla riga successiva; non viene mostrato quando la reazione a catena mette fine alla partita.`,
+        'ja': `<strong>次の手番は誰か</strong>：マウスを打てるマスの上に置いている間、手番の後ろに半透明で「&rightarrow; 赤」または「&rightarrow; 青」が表示されます。これは、この一手とそれによる連鎖反応が打ち終わったあとに手番になる側を、その側の色で表したものです。必然の結果と同じ行に並び、収まるように一緒に縮小され、収まらないときは一緒に次の行に折り返します。連鎖反応で対局が終わるときは表示されません。`,
+        'ko': `<strong>다음에 차례인 쪽</strong>: 둘 수 있는 칸에 마우스를 올리면 차례인 쪽 뒤에 &lsquo;&rightarrow; 빨강&rsquo; 또는 &lsquo;&rightarrow; 파랑&rsquo;이 반투명하게 표시됩니다: 이 수와 그 수가 일으키는 연쇄 반응이 모두 놓인 뒤 차례인 쪽이며, 색은 그쪽의 색입니다. 필연적인 결과와 같은 줄에 표시되며, 둘은 들어가도록 함께 줄어들며 들어가지 않으면 함께 다음 줄로 접힙니다. 연쇄 반응으로 게임이 끝나는 경우에는 표시하지 않습니다.`,
+        'pt': `<strong>De quem será a vez em seguida</strong>: enquanto o ponteiro fica sobre uma casa em que você pode jogar, &ldquo;&rightarrow; vermelho&rdquo; ou &ldquo;&rightarrow; azul&rdquo; é mostrado em translúcido depois do texto do turno: o lado de quem será a vez assim que esta jogada e a reação em cadeia que ela provoca tiverem sido feitas, na cor desse lado. Ele fica na mesma linha que o resultado inevitável: os dois são reduzidos juntos até caber, e quando não cabem passam juntos para a linha seguinte; ele não é mostrado quando a reação em cadeia termina a partida.`,
+        'ru': `<strong>Чей ход будет следующим</strong>: когда указатель мыши стоит на клетке, в которой можно ходить, после надписи об очереди хода полупрозрачным показывается &laquo;&rightarrow; Красные&raquo; или &laquo;&rightarrow; Синие&raquo;: сторона, чья очередь наступит, когда этот ход и вызванная им цепная реакция будут сделаны, &mdash; цветом этой стороны. Надпись стоит в одной строке с неизбежным результатом: обе уменьшаются вместе, чтобы поместиться, а когда не помещаются, вместе переносятся на следующую строку; когда цепная реакция оканчивает партию, надпись не показывается.`,
+        'zh-cn': `<strong>接下来轮到谁</strong>：鼠标悬停在一个可以落的格子上时，执子方旁边半透明地显示&ldquo;&rightarrow; 红方&rdquo;或&ldquo;&rightarrow; 蓝方&rdquo;：这一步和它引起的连锁反应落完之后轮到的一方，颜色是那一方的。它与必然的结果排在同一行，一起按放不放得下缩小，放不下时一起折到下一行；连锁完了对局就结束时不显示`,
+        'zh-tw': `<strong>接下來輪到誰</strong>：滑鼠懸停在一個可以落的格子上時，執子方旁邊半透明地顯示「&rightarrow; 紅方」或「&rightarrow; 藍方」：這一步和它引起的連鎖反應落完之後輪到的一方，顏色是那一方的。它與必然的結果排在同一行，一起按放不放得下縮小，放不下時一起折到下一行；連鎖完了對局就結束時不顯示`
     },
     's4-3': {
         'de': `<strong>Ergebnis</strong>: Nach dem Spiel zeigt er &bdquo;Rot gewinnt&ldquo;, &bdquo;Blau gewinnt&ldquo; oder &bdquo;Unentschieden&ldquo;, etwas größer und fett.`,
@@ -1393,6 +1614,32 @@ Object.assign(window.I18N, {
         'ru': `Нажмите &laquo;Новая партия&raquo; или клавишу <code>N</code>.`,
         'zh-cn': `点击「重新开始」或按 <code>N</code>`,
         'zh-tw': `點擊「重新開始」或按 <code>N</code>`
+    },
+    'c-10': {
+        'de': `Rückgängig`,
+        'en': `Undo`,
+        'es': `Deshacer`,
+        'fr': `Annuler`,
+        'it': `Annulla`,
+        'ja': `取り消す`,
+        'ko': `무르기`,
+        'pt': `Desfazer`,
+        'ru': `Отменить`,
+        'zh-cn': `悔棋`,
+        'zh-tw': `悔棋`
+    },
+    'c-10-2': {
+        'de': `Klicke in der Werkzeugleiste auf &bdquo;Rückgängig&ldquo;; ruht der Mauszeiger auf der Schaltfläche, siehst du als Vorschau, wie es ist, nachdem der Zug zurückgenommen wurde (siehe 2. Markierungen auf dem Bildschirm, 5).`,
+        'en': `Click &ldquo;Undo&rdquo; in the toolbar; resting the mouse on the button previews what it will be like after the move is taken back (see 2. Marks on the screen, 5).`,
+        'es': `Haz clic en &laquo;Deshacer&raquo; en la barra de herramientas; al mantener el puntero sobre el botón se previsualiza cómo estará una vez que el movimiento se ha retirado (véase 2. Marcas en la pantalla, 5).`,
+        'fr': `Cliquez sur &laquo; Annuler &raquo; dans la barre d'outils ; quand la souris reste posée sur le bouton, le plateau prévisualise ce à quoi il ressemblera une fois le coup repris (voir 2. Repères à l'écran, 5).`,
+        'it': `Fai clic su &ldquo;Annulla&rdquo; nella barra degli strumenti; fermare il puntatore sul pulsante mostra in anticipo come sarà dopo che la mossa è stata ritirata (vedi 2. Segnaposti sullo schermo, 5).`,
+        'ja': `ツールバーの「取り消す」をクリックします。マウスをボタンの上に置いている間、この手を取り消したあとの姿が先読み表示されます（「2. 画面上のマーク」の 5 を参照）。`,
+        'ko': `도구 모음의 &lsquo;무르기&rsquo;를 클릭합니다. 버튼에 마우스를 올려 두면 이 수를 무른 뒤의 모습을 미리 보여 줍니다(2. 화면의 표시의 5 참고).`,
+        'pt': `Clique em &ldquo;Desfazer&rdquo; na barra de ferramentas; deixar o ponteiro sobre o botão pré-visualiza como ficará depois que a jogada for retirada (veja 2. Marcas na tela, 5).`,
+        'ru': `Нажмите &laquo;Отменить&raquo; на панели инструментов; когда указатель мыши стоит на кнопке, показывается предпросмотр того, что будет после возврата хода (см. раздел 2. Обозначения на экране, 5).`,
+        'zh-cn': `点击工具栏的「悔棋」；悬停在按钮上时预览悔掉这一手之后的样子（见&ldquo;二、画面上的标记&rdquo;的 5）`,
+        'zh-tw': `點擊工具列的「悔棋」；懸停在按鈕上時預覽悔掉這一手之後的樣子（見「二、畫面上的標記」的 5）`
     },
     'c-4': {
         'de': `Drehen`,
@@ -1562,6 +1809,19 @@ Object.assign(window.I18N, {
         'ru': `Если начать новую партию, пока текущая ещё не окончена, сначала запрашивается подтверждение; если же вы отменяете, партия продолжается, а прерванный вынужденный ход мигает снова. Если партия уже окончена (в том числе пока вы её разбираете), новая начинается без подтверждения.`,
         'zh-cn': `对局进行中重新开始会先确认；取消后这一局继续，被打断的强制落子重新闪烁。对局已经结束（包括正在回顾时）重新开始不弹确认`,
         'zh-tw': `對局進行中重新開始會先確認；取消後這一局繼續，被打斷的強制落子重新閃爍。對局已經結束（包括正在回顧時）重新開始不彈確認`
+    },
+    'c-n-7': {
+        'de': `&bdquo;Rückgängig&ldquo; nimmt den letzten Zug, den ein Spieler selbst gewählt hat, zurück, mitsamt der Kettenreaktion, die er ausgelöst hat, und allem, was danach kam &mdash; gegen den Computer wird auch die Antwort des Computers zurückgenommen. Nach dem Klick blinken die Steine, Linien und Vorteilsränder, die dabei verschwinden werden, zuerst gemeinsam; endet das Blinken, wird die Stellung zurückgerollt, und der Rest der Änderung erscheint auf einmal. Das Spiel geht weiter; ein beendetes Spiel ist nach dem Zurücknehmen nicht mehr vorbei. Die Schaltfläche ist ausgegraut, wenn es nichts zurückzunehmen gibt oder während das Zurücknehmen läuft: wenn noch kein Zug gesetzt ist (gegen den Computer: noch keiner von dir), wenn eine Kettenreaktion noch gesetzt wird, wenn die Regelanleitung läuft oder eine Partie nachgespielt wird.`,
+        'en': `Undo takes back the last move a player chose, together with its chain reaction and everything after it &mdash; against the computer, the computer's reply is taken back too. After the click, the doomed pieces, lines and advantage borders blink together first; once the blinking ends, the position rolls back and the rest of the change appears at once. The game goes on; a finished game is no longer over after an undo. The button is grey when there is nothing to take back or while the undo is running: no move placed yet (against the computer: none of yours), a chain reaction still being placed, the rules tutorial or a review running.`,
+        'es': `Deshacer retira el último movimiento que eligió un jugador, junto con su reacción en cadena y todo lo que vino después &mdash;contra el ordenador, también se retira la respuesta del ordenador&mdash;. Después del clic, primero parpadean juntos las piezas, líneas y bordes de ventaja que van a desaparecer; cuando termina el parpadeo, la posición retrocede y el resto del cambio aparece de una vez. La partida continúa; una partida terminada deja de estarlo después de deshacer. El botón está en gris cuando no hay nada que retirar o mientras se está deshaciendo el movimiento: aún no se ha colocado ningún movimiento (contra el ordenador: ninguno tuyo), una reacción en cadena colocándose todavía, el tutorial de las reglas o un repaso en curso.`,
+        'fr': `&laquo; Annuler &raquo; reprend le dernier coup qu'un joueur a choisi lui-même, avec la réaction en chaîne qu'il a provoquée et tout ce qui a suivi &mdash; contre l'ordinateur, la réponse de l'ordinateur est reprise aussi. Après le clic, les pions, les lignes et les bordures d'avantage qui vont disparaître clignotent d'abord ensemble ; une fois le clignotement terminé, la position revient en arrière et le reste du changement apparaît tout à la fois. La partie continue ; une partie terminée ne l'est plus après une annulation. Le bouton est grisé quand il n'y a rien à reprendre ou pendant que l'annulation se déroule : aucun coup posé pour l'instant (contre l'ordinateur : aucun des vôtres), une réaction en chaîne encore en train de se poser, le tutoriel des règles ou une relecture en cours.`,
+        'it': `Annulla ritira l'ultima mossa scelta da un giocatore, insieme alla reazione a catena che ha provocato e a tutto ciò che è venuto dopo &mdash; contro il computer, viene ritirata anche la risposta del computer. Dopo il clic, i gettoni, le linee e i bordi di vantaggio destinati a sparire lampeggiano prima tutti insieme; quando il lampeggiamento finisce, la posizione torna indietro e il resto del cambiamento viene disegnato tutto in una volta. La partita continua; una partita finita, dopo un annullamento, non lo è più. Il pulsante è grigio quando non c'è niente da ritirare o mentre l'annullamento è in corso: ancora nessuna mossa posata (contro il computer: nessuna delle tue), una reazione a catena che si sta ancora posando, la guida alle regole o una revisione in corso.`,
+        'ja': `「取り消す」は、プレイヤーが自分で選んだ最後の手を、その手が引き起こした連鎖反応と、そのあとに打たれたすべての手とともに取り消します。コンピュータとの対戦では、コンピュータが直前に打った手も一緒に取り消されます。クリックすると、取り消しで消えることになる駒・ライン・優位の枠がまず一緒に点滅し、点滅が終わると、局面が巻き戻り、残りの変化が一度に描かれます。対局はそのまま続き、終わっていた対局も、取り消したあとはもう対局終了ではありません。取り消せる手がないときや、取り消しの点滅が進んでいる間は、ボタンはグレーで表示されます：まだ一つも手が打たれていないとき（コンピュータとの対戦では、自分の手がまだ一つも打たれていないとき）、連鎖反応がまだ打たれている途中のとき、ルールチュートリアルの実行中か対局の振り返りを行っているときです。`,
+        'ko': `무르기는 플레이어가 스스로 선택한 마지막 수를 그 연쇄 반응과 그 뒤의 모든 것과 함께 무릅니다 &mdash; 컴퓨터와 대국할 때는 컴퓨터가 방금 둔 응수도 함께 무릅니다. 클릭하면 없어지게 될 말, 줄, 어드밴티지 테두리가 먼저 함께 깜빡이고, 깜빡임이 끝나면 국면이 되돌아가며 나머지 변화가 한꺼번에 나타납니다. 게임은 계속되며, 이미 끝난 게임도 무르고 나면 더 이상 끝난 상태가 아닙니다. 무를 수가 없거나 무르기가 진행되는 동안에는 버튼이 회색으로 표시됩니다: 아직 놓인 수가 없을 때(컴퓨터와 대국할 때는 자신이 둔 수가 없을 때), 연쇄 반응이 아직 놓이고 있을 때, 규칙 튜토리얼이나 다시 보기가 진행 중일 때.`,
+        'pt': `O botão &ldquo;Desfazer&rdquo; retira a última jogada que um jogador escolheu, junto com a reação em cadeia que ela provocou e tudo o que veio depois &mdash; contra o computador, a resposta do computador também é retirada. Depois do clique, as peças, as linhas e as bordas de vantagem que serão desfeitas piscam juntas primeiro; quando o piscar termina, a posição reverte e o resto da mudança aparece de uma vez. A partida continua; uma partida que já tinha terminado deixa de estar terminada depois que uma jogada é desfeita. O botão fica cinza quando não há nada a retirar ou enquanto o desfazer está em andamento: nenhuma jogada colocada ainda (contra o computador: nenhuma sua), uma reação em cadeia ainda sendo colocada, o tutorial de regras ou uma revisão em andamento.`,
+        'ru': `&laquo;Отменить&raquo; возвращает последний ход, который игрок выбрал сам, вместе с его цепной реакцией и всем, что было после него, &mdash; при игре против компьютера возвращается и только что сделанный компьютером ход. После щелчка сначала вместе мигают фишки, линии и обводки блоков преимущества, которые исчезнут; когда мигание заканчивается, позиция откатывается назад, а остальные изменения появляются все сразу. Партия продолжается; если она уже была окончена, после отмены она больше не окончена. Кнопка серая, когда возвращать нечего или пока идёт отмена: ещё не сделано ни одного хода (при игре против компьютера &mdash; ни одного вашего), ещё идёт цепная реакция, идёт обучение правилам или разбор партии.`,
+        'zh-cn': `悔棋撤掉最近一手自己选的着（连同它引起的连锁反应），以及之后的一切&mdash;&mdash;人机对弈里电脑刚下的那一手和它的连锁反应也在内。点击后将失效的子、连线、优势边框先一起闪烁，闪烁结束后局面滚回、其余的变化一次画出（见&ldquo;二、画面上的标记&rdquo;的 5）。对局接着下；已经结束的，悔棋后不再是终局。没有可悔的着、或悔棋的闪烁正在进行时按钮置灰：还没落子、人机对弈里自己还没下过、连锁反应正在落子、规则引导或回顾棋局进行中`,
+        'zh-tw': `悔棋撤掉最近一手自己選的著（連同它引起的連鎖反應），以及之後的一切&mdash;&mdash;人機對弈裡電腦剛下的那一手和它的連鎖反應也在內。點擊後將失效的子、連線、優勢邊框先一起閃爍，閃爍結束後局面滾回、其餘的變化一次畫出（見「二、畫面上的標記」的 5）。對局接著下；已經結束的，悔棋後不再是終局。沒有可悔的著、或悔棋的閃爍正在進行時按鈕置灰：還沒落子、人機對弈裡自己還沒下過、連鎖反應正在落子、規則引導或回顧棋局進行中`
     },
     'c-n-2': {
         'de': `Die Tastenkürzel funktionieren nicht, solange Ctrl, Alt oder die Systemtaste (&#8984; / Win) gedrückt gehalten wird.`,
@@ -2654,6 +2914,19 @@ Object.assign(window.I18N, {
         'ru': `<strong>Новая партия</strong>: когда компьютер играет за красных, первый ход новой партии делает компьютер. Если нажать &laquo;Новая партия&raquo;, пока компьютер думает, то после подтверждения ход, о котором он думал, в новую партию не переносится.`,
         'zh-cn': `<strong>重新开始</strong>：电脑执红时，新一局的第一手由电脑先走。电脑正在想的时候点「重新开始」，确认后它原来想的那一手不落到新的一局上`,
         'zh-tw': `<strong>重新開始</strong>：電腦執紅時，新一局的第一手由電腦先走。電腦正在想的時候點「重新開始」，確認後它原來想的那一手不落到新的一局上`
+    },
+    's9-2-7': {
+        'de': `<strong>Rückgängig</strong>: nimmt deinen letzten selbst gewählten Zug mitsamt seiner Kettenreaktion zurück, zusammen mit der Antwort des Computers (mitsamt ihrer Kettenreaktion); klickst du auf &bdquo;Rückgängig&ldquo;, während der Computer nachdenkt, setzt er diesen Zug nicht mehr.`,
+        'en': `<strong>Undo</strong>: takes back your last chosen move together with its chain reaction, and the computer's reply (with its chain reaction) with it; undoing while the computer is thinking stops that move.`,
+        'es': `<strong>Deshacer</strong>: retira tu último movimiento elegido junto con su reacción en cadena, y con él la respuesta del ordenador (con su reacción en cadena); si haces clic en &laquo;Deshacer&raquo; mientras el ordenador está pensando, ese movimiento ya no se coloca.`,
+        'fr': `<strong>Annuler</strong> : reprend votre dernier coup choisi, avec la réaction en chaîne qu'il a provoquée, ainsi que la réponse de l'ordinateur (avec sa réaction en chaîne) ; annuler pendant que l'ordinateur réfléchit empêche ce coup d'être posé.`,
+        'it': `<strong>Annulla</strong>: ritira la tua ultima mossa scelta insieme alla reazione a catena che ha provocato, e insieme anche la risposta del computer (con la sua reazione a catena); se fai clic su &ldquo;Annulla&rdquo; mentre il computer sta pensando, quella mossa non viene più posata.`,
+        'ja': `<strong>取り消す</strong>：自分が最後に選んだ手を連鎖反応ごと取り消し、コンピュータが直前に打った手（連鎖反応ごと）も一緒に取り消します。コンピュータが考えている間に取り消すと、その手は打たれなくなります。`,
+        'ko': `<strong>무르기</strong>: 자신이 선택한 마지막 수를 연쇄 반응과 함께 무르고, 컴퓨터가 방금 둔 응수(연쇄 반응 포함)도 함께 무릅니다. 컴퓨터가 생각하는 동안 &lsquo;무르기&rsquo;를 클릭하면 컴퓨터는 그 수를 두지 않습니다.`,
+        'pt': `<strong>Desfazer</strong>: retira a última jogada que você escolheu junto com a reação em cadeia que ela provocou, e a resposta do computador (com a reação em cadeia dela) também; desfazer enquanto o computador está pensando faz com que a jogada em que ele estava pensando não seja feita.`,
+        'ru': `<strong>Отменить</strong>: возвращает ваш последний выбранный ход вместе с его цепной реакцией, а вместе с ним и ответный ход компьютера (с его цепной реакцией); если нажать &laquo;Отменить&raquo;, пока компьютер думает, этот ход больше не ставится.`,
+        'zh-cn': `<strong>悔棋</strong>：撤掉自己最近一手选的着（连同连锁反应），电脑刚下的那一手（连同连锁反应）也一起撤掉；电脑正在想的时候点「悔棋」，它这一手不再落下`,
+        'zh-tw': `<strong>悔棋</strong>：撤掉自己最近一手選的著（連同連鎖反應），電腦剛下的那一手（連同連鎖反應）也一起撤掉；電腦正在想的時候點「悔棋」，它這一手不再落下`
     },
     's9-3': {
         'de': `3. Den Spielmodus mitten im Spiel wechseln`,
@@ -3930,17 +4203,30 @@ Object.assign(window.I18N, {
         'zh-tw': `4. 與懸停預覽的區別`
     },
     's11-4-1': {
-        'de': `Die Vorschau beim Überfahren mit dem Mauszeiger und der blinkende erzwungene Zug sind ebenfalls halbtransparent (55% Deckkraft); sie sagen &bdquo;das passiert, wenn dieser Zug gesetzt wird&ldquo;, und sie verschwinden, sobald der Mauszeiger weg ist. Unausweichliche Ergebnisse haben 40% Deckkraft und bleiben, egal was der Mauszeiger tut; die Vorschau wird über sie gezeichnet.`,
-        'en': `The hover preview and the blinking forced move are translucent too (55% opacity); they say &ldquo;this is what happens if this move is played&rdquo;, and they go away when the mouse leaves. Inevitable results are at 40% opacity and stay whatever the mouse does; the preview is drawn on top of them.`,
-        'es': `La previsualización al pasar el puntero y el movimiento forzado que parpadea también son semitransparentes (con una opacidad del 55%); vienen a decir &laquo;esto es lo que pasa si se juega este movimiento&raquo;, y desaparecen cuando apartas el puntero. Los resultados inevitables tienen una opacidad del 40% y se quedan esté donde esté el puntero; la previsualización se dibuja encima de ellos.`,
-        'fr': `L'aperçu au survol et le coup forcé qui clignote sont translucides eux aussi (55 % d'opacité) ; ils disent &laquo; voici ce qui se passe si ce coup est joué &raquo;, et ils disparaissent quand la souris quitte la case. Les résultats inéluctables sont à 40 % d'opacité et restent quoi que fasse la souris ; l'aperçu est dessiné par-dessus.`,
-        'it': `Anche l'anteprima al passaggio del puntatore e la mossa forzata che lampeggia sono in trasparenza (opacità al 55%); dicono &ldquo;questo è ciò che succede se questa mossa viene giocata&rdquo; e spariscono quando il mouse si allontana. I risultati inevitabili hanno opacità al 40% e restano qualunque cosa faccia il mouse; l'anteprima viene disegnata sopra di loro.`,
-        'ja': `カーソルを合わせたときの先読み表示も、点滅している強制手も半透明です（不透明度 55%）。これらは「この手を打つとこうなる」ということを示すもので、マウスをどかすと消えます。必然の結果は不透明度 40% で、マウスがどこにあってもそのまま残ります。先読み表示はその上に重ねて描かれます。`,
-        'ko': `마우스를 올렸을 때의 미리 보기와 깜빡이는 강제 수도 반투명합니다(불투명도 55%). 이들은 &lsquo;이 수를 두면 이렇게 된다&rsquo;는 뜻이며, 마우스를 치우면 사라집니다. 필연적인 결과는 불투명도 40%이며 마우스가 어디에 있든 계속 표시됩니다. 미리 보기는 그 위에 그려집니다.`,
-        'pt': `A pré-visualização ao pairar o ponteiro e a jogada forçada piscando também são translúcidas (55% de opacidade); elas dizem &ldquo;é isto que acontece se esta jogada for feita&rdquo; e somem quando o mouse sai. Os resultados inevitáveis estão a 40% de opacidade e permanecem seja o que for que o mouse faça; a pré-visualização é desenhada por cima deles.`,
-        'ru': `Предпросмотр при наведении и мигающий вынужденный ход тоже полупрозрачны (непрозрачность 55%); они говорят: &laquo;вот что произойдёт, если сделать этот ход&raquo;, и исчезают, когда указатель уходит с клетки. Неизбежные результаты имеют непрозрачность 40% и остаются, где бы ни находился указатель; предпросмотр рисуется поверх них.`,
-        'zh-cn': `悬停预览和闪烁的强制落子也是半透明的（不透明度 55%），说的是&ldquo;这一手下去会怎样&rdquo;，鼠标移开就没有了。必然的结果不透明度 40%，一直在，与鼠标在哪里无关；预览画在它上面。`,
-        'zh-tw': `懸停預覽和閃爍的強制落子也是半透明的（不透明度 55%），說的是「這一手下去會怎樣」，滑鼠移開就沒有了。必然的結果不透明度 40%，一直在，與滑鼠在哪裡無關；預覽畫在它上面。`
+        'de': `Die Vorschau beim Überfahren mit dem Mauszeiger und der blinkende erzwungene Zug sind ebenfalls halbtransparent (55% Deckkraft); sie sagen &bdquo;das passiert, wenn dieser Zug gesetzt wird&ldquo;, und sie verschwinden, sobald der Mauszeiger weg ist. Unausweichliche Ergebnisse haben 40% Deckkraft und bleiben, egal was der Mauszeiger tut; die Vorschau wird über sie gezeichnet. Der halbtransparente grüne Rahmen der Vorschau beim Überfahren mit dem Mauszeiger und das &bdquo;&rightarrow; Blau&ldquo; neben der Farbe am Zug sind keine unausweichlichen Ergebnisse: Sie beschreiben die Stellung, sobald der Zug gesetzt ist, über dem der Mauszeiger ruht.`,
+        'en': `The hover preview and the blinking forced move are translucent too (55% opacity); they say &ldquo;this is what happens if this move is played&rdquo;, and they go away when the mouse leaves. Inevitable results are at 40% opacity and stay whatever the mouse does; the preview is drawn on top of them. The translucent green frame of the hover preview and the &ldquo;&rightarrow; Blue&rdquo; after the side to move are not inevitable results: they describe the position once the hovered move has landed.`,
+        'es': `La previsualización al pasar el puntero y el movimiento forzado que parpadea también son semitransparentes (con una opacidad del 55%); vienen a decir &laquo;esto es lo que pasa si se juega este movimiento&raquo;, y desaparecen cuando apartas el puntero. Los resultados inevitables tienen una opacidad del 40% y se quedan esté donde esté el puntero; la previsualización se dibuja encima de ellos. El marco verde semitransparente de la previsualización al pasar el puntero y el &laquo;&rightarrow; azules&raquo; que va después de quién tiene el turno no son resultados inevitables: describen la posición una vez que se ha colocado el movimiento sobre el que mantienes el puntero.`,
+        'fr': `L'aperçu au survol et le coup forcé qui clignote sont translucides eux aussi (55 % d'opacité) ; ils disent &laquo; voici ce qui se passe si ce coup est joué &raquo;, et ils disparaissent quand la souris quitte la case. Les résultats inéluctables sont à 40 % d'opacité et restent quoi que fasse la souris ; l'aperçu est dessiné par-dessus. Le cadre vert translucide de l'aperçu au survol et le &laquo; &rightarrow; Bleu &raquo; à la suite du trait ne sont pas des résultats inéluctables : ils décrivent la position une fois que le coup survolé est posé.`,
+        'it': `Anche l'anteprima al passaggio del puntatore e la mossa forzata che lampeggia sono in trasparenza (opacità al 55%); dicono &ldquo;questo è ciò che succede se questa mossa viene giocata&rdquo; e spariscono quando il mouse si allontana. I risultati inevitabili hanno opacità al 40% e restano qualunque cosa faccia il mouse; l'anteprima viene disegnata sopra di loro. La cornice verde in trasparenza dell'anteprima al passaggio del puntatore e il &ldquo;&rightarrow; blu&rdquo; dopo chi è di turno non sono risultati inevitabili: descrivono la posizione una volta posata la mossa su cui è fermo il puntatore.`,
+        'ja': `カーソルを合わせたときの先読み表示も、点滅している強制手も半透明です（不透明度 55%）。これらは「この手を打つとこうなる」ということを示すもので、マウスをどかすと消えます。必然の結果は不透明度 40% で、マウスがどこにあってもそのまま残ります。先読み表示はその上に重ねて描かれます。先読み表示の半透明の緑の枠と、手番の後ろの「&rightarrow; 青」は必然の結果ではありません。これらが示すのは、カーソルを合わせた一手が打ち終わったあとの局面です。`,
+        'ko': `마우스를 올렸을 때의 미리 보기와 깜빡이는 강제 수도 반투명합니다(불투명도 55%). 이들은 &lsquo;이 수를 두면 이렇게 된다&rsquo;는 뜻이며, 마우스를 치우면 사라집니다. 필연적인 결과는 불투명도 40%이며 마우스가 어디에 있든 계속 표시됩니다. 미리 보기는 그 위에 그려집니다. 마우스를 올렸을 때의 미리 보기에 나오는 반투명한 초록 테두리와 차례인 쪽 뒤의 &lsquo;&rightarrow; 파랑&rsquo;은 필연적인 결과가 아닙니다: 둘은 마우스를 올려 둔 이 수가 놓인 뒤의 국면을 말합니다.`,
+        'pt': `A pré-visualização ao pairar o ponteiro e a jogada forçada piscando também são translúcidas (55% de opacidade); elas dizem &ldquo;é isto que acontece se esta jogada for feita&rdquo; e somem quando o mouse sai. Os resultados inevitáveis estão a 40% de opacidade e permanecem seja o que for que o mouse faça; a pré-visualização é desenhada por cima deles. A moldura verde translúcida da pré-visualização ao pairar o ponteiro e o &ldquo;&rightarrow; azul&rdquo; depois do texto do turno não são resultados inevitáveis: descrevem a posição depois que a jogada sob o ponteiro tiver sido feita.`,
+        'ru': `Предпросмотр при наведении и мигающий вынужденный ход тоже полупрозрачны (непрозрачность 55%); они говорят: &laquo;вот что произойдёт, если сделать этот ход&raquo;, и исчезают, когда указатель уходит с клетки. Неизбежные результаты имеют непрозрачность 40% и остаются, где бы ни находился указатель; предпросмотр рисуется поверх них. Полупрозрачная зелёная рамка предпросмотра при наведении и &laquo;&rightarrow; Синие&raquo; после надписи об очереди хода &mdash; не неизбежные результаты: они описывают позицию, какой она станет, когда ход, на который наведён указатель, будет сделан.`,
+        'zh-cn': `悬停预览和闪烁的强制落子也是半透明的（不透明度 55%），说的是&ldquo;这一手下去会怎样&rdquo;，鼠标移开就没有了。必然的结果不透明度 40%，一直在，与鼠标在哪里无关；预览画在它上面。悬停预览里半透明的绿框和执子方旁边的&ldquo;&rightarrow; 某一方&rdquo;不属于必然的结果：它们说的是悬停的这一步落完之后的情形`,
+        'zh-tw': `懸停預覽和閃爍的強制落子也是半透明的（不透明度 55%），說的是「這一手下去會怎樣」，滑鼠移開就沒有了。必然的結果不透明度 40%，一直在，與滑鼠在哪裡無關；預覽畫在它上面。懸停預覽裡半透明的綠框和執子方旁邊的「&rightarrow; 某一方」不屬於必然的結果：它們說的是懸停的這一步落完之後的情形`
+    },
+    's11-4-2': {
+        'de': `Auch die Vorschau des Zurücknehmens ist kein unausweichliches Ergebnis: die verblassenden Steine, Linien und Ränder, der halbtransparente grüne Rahmen, der Doppelring auf dem letzten Stein und das &bdquo;−n&ldquo; hinter der Punktzahl beschreiben die Stellung, sobald der Zug zurückgenommen ist; sie verschwinden, sobald der Mauszeiger die Schaltfläche &bdquo;Rückgängig&ldquo; verlässt.`,
+        'en': `The undo preview is not an inevitable result either: the fading pieces, lines and borders, the translucent green frame, the double ring on the last piece and the &ldquo;&minus;n&rdquo; after the score describe the position once the move has been taken back; they go away when the mouse leaves the Undo button.`,
+        'es': `La previsualización al deshacer tampoco es un resultado inevitable: las piezas, líneas y bordes atenuados, el marco verde semitransparente, el anillo doble en la última pieza y el &laquo;−n&raquo; después de la puntuación describen la posición una vez que el movimiento se ha retirado; desaparecen cuando apartas el puntero del botón &laquo;Deshacer&raquo;.`,
+        'fr': `L'aperçu de l'annulation n'est pas non plus un résultat inéluctable : les pions, les lignes et les bordures qui s'estompent, le cadre vert translucide, le rond double du dernier pion et le &laquo; −n &raquo; après le score décrivent la position une fois le coup repris ; ils disparaissent quand la souris quitte le bouton &laquo; Annuler &raquo;.`,
+        'it': `Anche l'anteprima dell'annullamento non è un risultato inevitabile: i gettoni, le linee e i bordi che sbiadiscono, la cornice verde in trasparenza, il cerchio doppio sull'ultimo gettone e il &ldquo;−n&rdquo; dopo il punteggio descrivono la posizione una volta che la mossa è stata ritirata; spariscono quando il mouse si allontana dal pulsante &ldquo;Annulla&rdquo;.`,
+        'ja': `取り消しの先読み表示も必然の結果ではありません。薄くなる駒・ライン・枠、半透明の緑の枠、最後の駒の二重の輪、得点の後ろの「−n」が示すのは、この手を取り消したあとの局面です。マウスが「取り消す」ボタンから離れると、それらは消えます。`,
+        'ko': `무르기 미리 보기도 필연적인 결과는 아닙니다: 옅어지는 말, 줄, 테두리와 반투명한 초록 테두리, 마지막 말의 이중 원, 점수 뒤의 &lsquo;−n&rsquo;은 이 수를 무른 뒤의 국면을 말합니다. 마우스를 &lsquo;무르기&rsquo; 버튼에서 치우면 사라집니다.`,
+        'pt': `A pré-visualização do desfazer também não é um resultado inevitável: as peças, as linhas e as bordas que esmaecem, a moldura verde translúcida, o círculo duplo na última peça e o &ldquo;−n&rdquo; depois da pontuação descrevem a posição depois que a jogada foi retirada; eles somem quando o mouse sai do botão &ldquo;Desfazer&rdquo;.`,
+        'ru': `Предпросмотр отмены &mdash; тоже не неизбежный результат: бледнеющие фишки, линии и обводки, полупрозрачная зелёная рамка, двойное кольцо на последней фишке и &laquo;−n&raquo; после счёта описывают позицию, которая получится после возврата хода; они исчезают, когда указатель мыши уходит с кнопки &laquo;Отменить&raquo;.`,
+        'zh-cn': `悔棋的预览也不属于必然的结果：变淡的子、连线、边框，预览的绿框、最后一子的双环和得分后面的&ldquo;−n&rdquo;说的是这一手撤掉之后的情形；鼠标移开「悔棋」按钮就没了`,
+        'zh-tw': `悔棋的預覽也不屬於必然的結果：變淡的子、連線、邊框，預覽的綠框、最後一子的雙環和得分後面的「−n」說的是這一手撤掉之後的情形；滑鼠移開「悔棋」按鈕就沒了`
     },
     'see-also': {
         'de': `Siehe auch`,
